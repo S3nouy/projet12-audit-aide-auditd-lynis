@@ -204,7 +204,7 @@ cd evidence/<run> && sha256sum -c MANIFEST.sha256
 │   └── steps/                   Une étape de la mission par fichier
 ├── tools/report.py              Générateur du rapport (Python, bibliothèque standard)
 ├── tests/                       Tests unitaires + jeu de données d'exemple
-├── docs/                        Méthodologie, guide d'exécution, préparation à la soutenance
+├── docs/                        Méthodologie et captures d'écran
 ├── rapport/                     Rapport généré (versionné)
 └── evidence/                    Preuves exportées (versionnées)
 ```
@@ -229,9 +229,8 @@ cd evidence/<run> && sha256sum -c MANIFEST.sha256
 
 | Document | Contenu |
 |---|---|
-| [`docs/GUIDE_EXECUTION.md`](docs/GUIDE_EXECUTION.md) | Installation pas à pas (Windows, macOS, Linux), captures d'écran à réaliser, publication sur GitHub, dépannage |
 | [`docs/METHODOLOGIE.md`](docs/METHODOLOGIE.md) | Choix techniques justifiés : périmètre AIDE, attributs, catégories de règles auditd, critères de triage Lynis, référentiels |
-| [`docs/SOUTENANCE.md`](docs/SOUTENANCE.md) | Questions probables du jury et éléments de réponse |
+| [`docs/captures/`](docs/captures/) | Captures d'écran de l'exécution de référence |
 
 ---
 
