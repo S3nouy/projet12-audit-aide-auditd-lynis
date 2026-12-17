@@ -1,0 +1,3 @@
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully opened-file /opt/projet12/surveille/application.conf using bash
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully changed-file-permissions-of /opt/projet12/surveille/reference.txt to 0600 using /usr/lib/cargo/bin/coreutils/chmod
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully changed-file-permissions-of /opt/projet12/surveille/reference.txt to 0644 using /usr/lib/cargo/bin/coreutils/chmod

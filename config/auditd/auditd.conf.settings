@@ -1,0 +1,27 @@
+# =============================================================================
+#  Paramètres appliqués à /etc/audit/auditd.conf (clé = valeur)
+#  Objectif : conservation, rotation, horodatage, accès restreint, et
+#  comportement sûr en cas de saturation du disque.
+#  @MAX_LOG_FILE@ et @NUM_LOGS@ sont remplacés depuis config/projet12.conf.
+# =============================================================================
+# Format enrichi : UID/GID/syscalls traduits — preuves lisibles hors de l'hôte
+log_format = ENRICHED
+# Seul root peut lire les journaux d'audit (protection des preuves)
+log_group = root
+# Écriture : flush asynchrone incrémental (compromis intégrité / performance)
+flush = INCREMENTAL_ASYNC
+freq = 50
+# Nom de l'hôte dans chaque événement (corrélation multi-machines)
+name_format = HOSTNAME
+# Rotation : taille et nombre d'archives conservées
+max_log_file = @MAX_LOG_FILE@
+num_logs = @NUM_LOGS@
+max_log_file_action = ROTATE
+# Disque presque plein (Mo libres) : alerte syslog ; critique : suspendre l'écriture
+# plutôt que d'écraser des preuves
+space_left = 200
+space_left_action = SYSLOG
+admin_space_left = 100
+admin_space_left_action = SUSPEND
+disk_full_action = SUSPEND
+disk_error_action = SYSLOG

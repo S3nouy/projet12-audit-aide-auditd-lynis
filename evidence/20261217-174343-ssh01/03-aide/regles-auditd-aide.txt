@@ -1,0 +1,8 @@
+# Commande  : bash -c auditctl -l | grep -E 'aide'
+# Horodatage: 2026-12-17T17:46:23+0000
+# Hôte      : ssh01
+# ---------------------------------------------------------------
+-w /etc/aide -p wa -k aide_config
+-w /var/lib/aide -p wa -k aide_db
+-w /usr/bin/aide -p x -k aide_exec
+# --- code retour : 0 ---

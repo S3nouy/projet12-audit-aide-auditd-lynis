@@ -1,0 +1,60 @@
+# =============================================================================
+#  Intégration continue
+#   - qualite : à chaque push / pull request (rapide, déterministe)
+#   - mission : exécution COMPLÈTE de l'audit sur une VM Ubuntu GitHub,
+#               déclenchée manuellement (onglet Actions → « Run workflow »).
+#               Le rapport et les preuves sont publiés comme artefact.
+# =============================================================================
+name: CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      run_mission:
+        description: "Exécuter la mission d'audit complète (≈ 15 min)"
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+jobs:
+  qualite:
+    name: Analyse statique et tests unitaires
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Outils
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq shellcheck
+      - name: ShellCheck
+        run: shellcheck -x projet12.sh lib/common.sh lib/steps/*.sh
+      - name: Syntaxe des règles auditd
+        run: |
+          # Chaque ligne active doit être une option auditctl reconnue
+          ! grep -hvE '^\s*(#|$|-[abDfiwe]\s|--backlog_wait_time|--loginuid-immutable|-i$|-D$)' config/auditd/rules.d/*.rules
+      - name: Tests unitaires (générateur de rapport)
+        run: python3 -m unittest discover -s tests -v
+
+  mission:
+    name: Mission d'audit complète (VM Ubuntu 24.04)
+    if: github.event_name == 'workflow_dispatch' && inputs.run_mission
+    needs: qualite
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Exécution de la mission
+        run: sudo ./projet12.sh all
+      - name: Vérification du scellement
+        run: sudo ./projet12.sh verify-seal
+      - name: Publication du rapport et des preuves
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: rapport-et-preuves
+          path: |
+            rapport/
+            evidence/
+          if-no-files-found: warn

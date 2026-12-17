@@ -1,0 +1,39 @@
+# Commande  : aide --config /etc/aide/aide.conf --check
+# Horodatage: 2026-12-17T17:47:03+0000
+# Hôte      : ssh01
+# ---------------------------------------------------------------
+WARNING: /etc/aide/aide.conf:23: special characters in group names are DEPRECATED. Update your config and only use alphanumeric characters (A-Za-z0-9) (line: 'P12_CRITIQUE = p+i+n+u+g+s+m+c+acl+xattrs+sha512')
+WARNING: /etc/aide/aide.conf:25: special characters in group names are DEPRECATED. Update your config and only use alphanumeric characters (A-Za-z0-9) (line: 'P12_PERMS    = p+i+n+u+g+acl+xattrs+ftype')
+WARNING: /etc/aide/aide.conf:27: special characters in group names are DEPRECATED. Update your config and only use alphanumeric characters (A-Za-z0-9) (line: 'P12_JOURNAL  = p+u+g+n+S')
+WARNING: /etc/aide/aide.conf:60: Using 'S' attribute is DEPRECATED and will be removed in the release after next. Update your config and use 'growing+s' instead (line: '/var/log/auth.log             P12_JOURNAL')
+Start timestamp: 2026-12-17 17:47:03 +0000 (AIDE 0.19.2)
+AIDE found NO differences between database and filesystem. Looks okay!!
+
+Number of entries:	13586
+
+---------------------------------------------------
+The attributes of the (uncompressed) database(s):
+---------------------------------------------------
+
+/var/lib/aide/projet12/aide.db.gz
+ SHA256    : GSxvWqw2UYpvBL86S9j30LcCe+AQwLbW
+             8lHajwQEVQQ=
+ SHA512    : tUwhs4r8wMBH6PeKOfoVNgf4jFhwcLRN
+             jr0ukyoTr+Um18j3jMFxcAxMAuMm0ILw
+             mw2AhGXmhg3aQDoQgYsc8A==
+ STRIBOG256: N3kccigvyGCQr5TDJlR38rsKDwk6spQN
+             uC/SJs02AiA=
+ STRIBOG512: P7sDnzns06MsQfVyOxNRW+0prIefm6IV
+             5c83pE9BOh3pbiM5BVDb1k++L5ckodDk
+             tcTPLXmAGRu4Ogjjyk+rvQ==
+ SHA512/256: XnjsY8ukTgb3ZKTbY9ATJLuUjm7MIYff
+             oeCTdoVyBl4=
+ SHA3-256  : nxvEmmwInDCMwMDcbCyRPRb2sDCYXLb8
+             S7JKak8VuNI=
+ SHA3-512  : pckvimPnN9/0l+vIvdreaaDuV3l+AtAB
+             FhwRz0rPTwxYq1vkKnjDZgI7zUqdRhGs
+             NUouor6TIP2zT/PfmosIOA==
+
+
+End timestamp: 2026-12-17 17:47:04 +0000 (run time: 0m 1s)
+# --- code retour : 0 ---

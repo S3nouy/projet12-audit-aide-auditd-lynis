@@ -1,0 +1,5 @@
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:30.822:6144) : proctitle=cat /etc/shadow 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:30.822:6144) : item=0 name=/etc/shadow inode=525990 dev=fc:00 mode=file,640 ouid=root ogid=shadow rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:30.822:6144) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:30.822:6144) : arch=x86_64 syscall=openat success=no exit=EACCES(Permission denied) a0=AT_FDCWD a1=0x7ffe6ea6b0d0 a2=O_RDONLY|O_CLOEXEC a3=0x0 items=1 ppid=63879 pid=63880 auid=ser uid=p12_auditeur gid=p12_auditeur euid=p12_auditeur suid=p12_auditeur fsuid=p12_auditeur egid=p12_auditeur sgid=p12_auditeur fsgid=p12_auditeur tty=pts0 ses=1 comm=cat exe=/usr/lib/cargo/bin/coreutils/cat subj=unconfined key=p12_access_denied 

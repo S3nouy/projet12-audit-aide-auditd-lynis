@@ -1,0 +1,151 @@
+2026-12-17T17:43:43+0000 [STEP] Mission d'audit — run 20261217-174343-ssh01
+2026-12-17T17:43:43+0000 [INFO] Preuves (copie maîtresse, root uniquement) : /var/lib/projet12/evidence/20261217-174343-ssh01
+2026-12-17T17:43:43+0000 [STEP] Étape 0 — Pré-requis et inventaire du système
+2026-12-17T17:43:43+0000 [INFO] Système : Ubuntu 26.04.1 LTS — noyau 7.0.0-48-generic — vmware
+2026-12-17T17:43:43+0000 [OK] Distribution validée
+2026-12-17T17:43:43+0000 [OK] Espace libre sur /var : 6313 Mo
+2026-12-17T17:43:43+0000 [INFO] Installation : acl
+2026-12-17T17:43:54+0000 [OK] Sous-système d'audit du noyau disponible
+2026-12-17T17:43:54+0000 [OK] Horloge synchronisée (NTP)
+2026-12-17T17:43:54+0000 [INFO] Inventaire du système → /var/lib/projet12/evidence/20261217-174343-ssh01/00-systeme/
+2026-12-17T17:43:58+0000 [INFO] [P0-1] Inventaire du système collecté — 740 paquets, 21 fichiers SUID/SGID
+2026-12-17T17:43:58+0000 [STEP] Lynis — audit de configuration initial (référence)
+2026-12-17T17:43:58+0000 [INFO] Exécution de Lynis 3.1.6 (2 à 5 minutes)…
+2026-12-17T17:45:34+0000 [INFO] [L1] Lynis initial (référence) — indice de durcissement 59/100 — 2 avertissement(s), 46 suggestion(s), 263 tests
+2026-12-17T17:45:34+0000 [STEP] auditd — déploiement de la traçabilité
+2026-12-17T17:45:34+0000 [INFO] Compte de test non privilégié créé : p12_auditeur
+2026-12-17T17:45:34+0000 [INFO] 20-p12-identite.rules : 3 surveillance(s) ignorée(s) (chemins absents)
+2026-12-17T17:45:34+0000 [INFO] 30-p12-privileges.rules : 1 surveillance(s) ignorée(s) (chemins absents)
+2026-12-17T17:45:34+0000 [INFO] 40-p12-systeme.rules : 1 surveillance(s) ignorée(s) (chemins absents)
+2026-12-17T17:45:34+0000 [INFO] 50-p12-anti-alteration.rules : 5 surveillance(s) ignorée(s) (chemins absents)
+2026-12-17T17:45:35+0000 [INFO] 21 binaire(s) SUID/SGID placés sous surveillance (clé « privileged »)
+2026-12-17T17:45:37+0000 [OK] [A0] Règles d'audit chargées — 96 règles actives, 34 clés de recherche distinctes
+2026-12-17T17:45:37+0000 [INFO] Poursuite dans un nouveau processus (désormais audité par le noyau)
+2026-12-17T17:45:37+0000 [STEP] AIDE — déploiement du contrôle d'intégrité
+2026-12-17T17:45:37+0000 [INFO] Installation : aide
+2026-12-17T17:46:22+0000 [INFO] 20-p12-identite.rules : 3 surveillance(s) ignorée(s) (chemins absents)
+2026-12-17T17:46:22+0000 [INFO] 30-p12-privileges.rules : 1 surveillance(s) ignorée(s) (chemins absents)
+2026-12-17T17:46:22+0000 [INFO] 40-p12-systeme.rules : 1 surveillance(s) ignorée(s) (chemins absents)
+2026-12-17T17:46:22+0000 [INFO] 50-p12-anti-alteration.rules : 1 surveillance(s) ignorée(s) (chemins absents)
+2026-12-17T17:46:23+0000 [OK] Configuration AIDE valide
+2026-12-17T17:46:23+0000 [INFO] Création de la base de référence (1 à 4 minutes)…
+2026-12-17T17:46:26+0000 [OK] [I0] Base de référence AIDE créée et scellée — 13515 entrées, empreinte SHA-512 aide.db.gz.sha512 (base 0600 root, répertoire 0700)
+2026-12-17T17:46:26+0000 [OK] [I1] Empreinte de la base vérifiable — sha512sum -c sur la base scellée : OK
+2026-12-17T17:46:26+0000 [STEP] Test 34 — modifications contrôlées et détection par AIDE
+2026-12-17T17:46:26+0000 [INFO] S1 — altération du contenu d'une configuration critique
+2026-12-17T17:46:26+0000 [INFO] S2 — ajout du bit SUID sur un script d'administration (élévation de privilèges)
+2026-12-17T17:46:26+0000 [INFO] S3 — dépôt d'un fichier caché (porte dérobée simulée, inoffensive)
+2026-12-17T17:46:26+0000 [INFO] S4 — suppression d'un fichier de référence
+2026-12-17T17:46:26+0000 [INFO] S5 — persistance dans /etc/cron.d (fichier système réel)
+2026-12-17T17:46:26+0000 [INFO] S6 — modification furtive : même taille, date de modification restaurée
+2026-12-17T17:46:28+0000 [INFO] Contrôle AIDE terminé en 2s — code de sortie 7 (1=ajout, 2=suppression, 4=modification)
+2026-12-17T17:46:28+0000 [OK] [T34-S1] Altération de contenu — détecté : /opt/projet12/surveille/application.conf
+2026-12-17T17:46:28+0000 [OK] [T34-S2] Ajout du bit SUID (permissions) — détecté : /opt/projet12/surveille/sauvegarde.sh
+2026-12-17T17:46:28+0000 [OK] [T34-S3] Fichier caché ajouté — détecté : /opt/projet12/surveille/conf.d/.maj-cache.sh
+2026-12-17T17:46:28+0000 [OK] [T34-S4] Fichier supprimé — détecté : /opt/projet12/surveille/reference.txt
+2026-12-17T17:46:28+0000 [OK] [T34-S5] Persistance cron ajoutée dans /etc — détecté : /etc/cron.d/p12-persistance-test
+2026-12-17T17:46:28+0000 [OK] [T34-S6] Modification furtive (taille et mtime identiques) — détecté : /opt/projet12/surveille/conf.d/connexion.ini
+2026-12-17T17:46:28+0000 [OK] [T34] Test 34 — détection AIDE — 6/6 scénarios détectés en 2s (code AIDE 7)
+2026-12-17T17:46:28+0000 [INFO] S7 — altération de la base de référence AIDE (masquage de traces)
+2026-12-17T17:46:28+0000 [OK] [T34-S7] Altération de la base AIDE détectée — contrôle refusé (code 20) + alerte syslog « projet12-aide » ; base authentique restaurée
+2026-12-17T17:46:28+0000 [INFO] Retour à l'état nominal et mise à jour contrôlée de la base
+2026-12-17T17:46:29+0000 [OK] Base de référence mise à jour et rescellée (motif : Fin du Test 34 — fichiers de test restaurés)
+2026-12-17T17:46:29+0000 [STEP] Test 35 — actions administratives contrôlées et traçabilité auditd
+2026-12-17T17:46:30+0000 [INFO] A1 — création, modification puis suppression d'un compte
+2026-12-17T17:46:30+0000 [INFO] A2 — modification de la politique sudo (ajout puis retrait d'une règle)
+2026-12-17T17:46:30+0000 [INFO] A3 — compte non privilégié : lecture de /etc/shadow (doit être refusée)
+2026-12-17T17:46:30+0000 [INFO] A4 — compte non privilégié : tentative d'élévation via sudo
+2026-12-17T17:46:30+0000 [INFO] A5 — modification d'un fichier surveillé par root
+2026-12-17T17:46:30+0000 [INFO] A6 — changement de permissions
+2026-12-17T17:46:30+0000 [INFO] A7 — utilisation d'un outil d'administration de l'audit
+2026-12-17T17:46:32+0000 [OK] [T35-A1] Comptes : création/modification/suppression — 18 événement(s) — clé « identity »
+2026-12-17T17:46:32+0000 [OK] [T35-A2] Politique sudo modifiée — 3 événement(s) — clé « scope »
+2026-12-17T17:46:32+0000 [OK] [T35-A3] Accès refusé à un compte non privilégié — 1 événement(s) — clé « p12_access_denied »
+2026-12-17T17:46:33+0000 [OK] [T35-A4] Tentative d'élévation de privilèges (sudo) — 1 événement(s) — clé « priv_cmd »
+2026-12-17T17:46:33+0000 [OK] [T35-A5] Modification d'un fichier surveillé — 3 événement(s) — clé « p12_watch »
+2026-12-17T17:46:33+0000 [OK] [T35-A7] Utilisation des outils d'audit — 12 événement(s) — clé « audit_tools »
+2026-12-17T17:46:33+0000 [OK] [T35-A6] Changement de permissions (DAC) — 56 événement(s) — clé « perm_mod »
+2026-12-17T17:46:33+0000 [OK] [T35-IMP] Imputabilité des actions — actions root imputées à l'utilisateur d'origine « ser » (auid conservé à travers sudo)
+2026-12-17T17:46:33+0000 [OK] [T35] Test 35 — traçabilité auditd — 7/7 actions tracées avec leur clé
+2026-12-17T17:46:33+0000 [STEP] Scénario transverse — incident simulé, corrélation AIDE ↔ auditd
+2026-12-17T17:46:34+0000 [OK] Base de référence mise à jour et rescellée (motif : Validation des actions administratives du Test 35)
+2026-12-17T17:46:35+0000 [INFO] Incident simulé : compte de porte dérobée + droits sudo + persistance cron
+2026-12-17T17:46:39+0000 [OK] [COR] Incident détecté par AIDE et attribué par auditd — 6/6 fichiers critiques corrélés ; couverture globale 12/18 (66 %)
+2026-12-17T17:46:39+0000 [INFO] [COR-GAP] Angles morts de la traçabilité — 6 fichier(s) modifié(s) sans règle auditd : /etc/group- /etc/gshadow- /etc/passwd- /etc/shadow- /etc/subgid- /etc/subuid-
+2026-12-17T17:46:39+0000 [INFO] Neutralisation de l'incident simulé
+2026-12-17T17:46:40+0000 [OK] Base de référence mise à jour et rescellée (motif : Incident simulé neutralisé — compte, sudo et cron retirés)
+2026-12-17T17:46:40+0000 [STEP] Test 36 — traitement des écarts Lynis sélectionnés
+2026-12-17T17:46:40+0000 [INFO] Paramètres noyau durcis (réseau, ptrace, BPF, dmesg)  [2m[KRNL-6000][0m
+2026-12-17T17:46:40+0000 [OK] [R-sysctl] Paramètres noyau durcis (réseau, ptrace, BPF, dmesg) — appliquée — vise KRNL-6000
+2026-12-17T17:46:40+0000 [INFO] Interdiction des core dumps  [2m[KRNL-5820][0m
+2026-12-17T17:46:40+0000 [OK] [R-coredump] Interdiction des core dumps — appliquée — vise KRNL-5820
+2026-12-17T17:46:40+0000 [INFO] Vieillissement des mots de passe, umask 027, coût du hachage  [2m[AUTH-9230 AUTH-9286 AUTH-9328][0m
+2026-12-17T17:46:40+0000 [OK] [R-login_defs] Vieillissement des mots de passe, umask 027, coût du hachage — appliquée — vise AUTH-9230 AUTH-9286 AUTH-9328
+2026-12-17T17:46:40+0000 [INFO] Robustesse des mots de passe (pam_pwquality)  [2m[AUTH-9262][0m
+2026-12-17T17:46:40+0000 [INFO] Installation : libpam-pwquality
+2026-12-17T17:46:44+0000 [OK] [R-pwquality] Robustesse des mots de passe (pam_pwquality) — appliquée — vise AUTH-9262
+2026-12-17T17:46:44+0000 [INFO] Bannière légale (/etc/issue, /etc/issue.net)  [2m[BANN-7126 BANN-7130][0m
+2026-12-17T17:46:44+0000 [OK] [R-banner] Bannière légale (/etc/issue, /etc/issue.net) — appliquée — vise BANN-7126 BANN-7130
+2026-12-17T17:46:44+0000 [INFO] Durcissement du service SSH  [2m[SSH-7408][0m
+2026-12-17T17:46:44+0000 [OK] [R-sshd] Durcissement du service SSH — appliquée — vise SSH-7408
+2026-12-17T17:46:44+0000 [INFO] Modules noyau inutiles désactivés  [2m[USB-1000 STRG-1846 NETW-3200][0m
+2026-12-17T17:46:44+0000 [OK] [R-modprobe] Modules noyau inutiles désactivés — appliquée — vise USB-1000 STRG-1846 NETW-3200
+2026-12-17T17:46:44+0000 [INFO] Permissions restrictives sur cron  [2m[FILE-7524 SCHD-7704][0m
+2026-12-17T17:46:44+0000 [OK] [R-cron_perms] Permissions restrictives sur cron — appliquée — vise FILE-7524 SCHD-7704
+2026-12-17T17:46:44+0000 [INFO] Répertoires personnels en 750 au plus  [2m[HOME-9304][0m
+2026-12-17T17:46:44+0000 [OK] [R-home_perms] Répertoires personnels en 750 au plus — appliquée — vise HOME-9304
+2026-12-17T17:46:44+0000 [INFO] Comptabilité des processus et statistiques système  [2m[ACCT-9622 ACCT-9626][0m
+2026-12-17T17:46:44+0000 [INFO] Installation : acct
+2026-12-17T17:46:49+0000 [OK] [R-accounting] Comptabilité des processus et statistiques système — appliquée — vise ACCT-9622 ACCT-9626
+2026-12-17T17:46:49+0000 [INFO] Vérification des paquets (debsums, apt-show-versions)  [2m[PKGS-7370 PKGS-7394][0m
+2026-12-17T17:46:49+0000 [INFO] Installation : debsums apt-show-versions
+2026-12-17T17:46:57+0000 [OK] [R-pkg_tools] Vérification des paquets (debsums, apt-show-versions) — appliquée — vise PKGS-7370 PKGS-7394
+2026-12-17T17:46:57+0000 [INFO] Répertoires temporaires privés par utilisateur  [2m[DEB-0280][0m
+2026-12-17T17:46:57+0000 [INFO] Installation : libpam-tmpdir
+2026-12-17T17:46:59+0000 [OK] [R-libpam_tmpdir] Répertoires temporaires privés par utilisateur — appliquée — vise DEB-0280
+2026-12-17T17:46:59+0000 [INFO] Pare-feu actif : refus par défaut, SSH autorisé  [2m[FIRE-4590][0m
+2026-12-17T17:47:00+0000 [OK] [R-firewall] Pare-feu actif : refus par défaut, SSH autorisé — appliquée — vise FIRE-4590
+2026-12-17T17:47:00+0000 [OK] [R] Remédiation des écarts sélectionnés — 13 remédiation(s) appliquée(s), 0 échec(s)
+2026-12-17T17:47:00+0000 [STEP] AIDE — gestion du changement après remédiation
+2026-12-17T17:47:01+0000 [OK] [I3] Remédiation détectée par AIDE (traçabilité du changement) — 129 fichier(s) modifié(s) par la remédiation détecté(s) avant validation
+2026-12-17T17:47:03+0000 [OK] Base de référence mise à jour et rescellée (motif : Validation des changements de la remédiation (Test 36))
+2026-12-17T17:47:04+0000 [OK] [I4] Conformité à la nouvelle référence — aucun écart hors journaux après validation du changement (code AIDE 0)
+2026-12-17T17:47:04+0000 [STEP] Lynis — audit de configuration après remédiation
+2026-12-17T17:47:04+0000 [INFO] Exécution de Lynis 3.1.6 (2 à 5 minutes)…
+2026-12-17T17:48:41+0000 [INFO] [L2] Lynis après remédiation — indice de durcissement 77/100 — 3 avertissement(s), 24 suggestion(s), 270 tests
+2026-12-17T17:48:41+0000 [OK] [T36] Test 36 — Lynis avant/après remédiation — indice 59 → 77 (+18), avertissements 2 → 3, suggestions 46 → 24, 13 constat(s) résolu(s) ; nouvel(s) avertissement(s) : MAIL-8818 (triés et justifiés)
+2026-12-17T17:48:41+0000 [STEP] Vérification des contrôles C1 à C4
+2026-12-17T17:48:41+0000 [OK] [V1.1] AIDE installé — AIDE 0.19.2
+2026-12-17T17:48:41+0000 [OK] [V1.2] Base de référence protégée — aide.db.gz : 600 root:root, répertoire 700 root:root
+2026-12-17T17:48:41+0000 [OK] [V1.3] Empreinte scellée de la base valide — sha512sum -c OK
+2026-12-17T17:48:41+0000 [OK] [V1.4] Contrôle d'intégrité planifié — timer actif (*-*-* 03:30:00) — prochain : Fri 2026-12-18 03:44:47 UTC
+2026-12-17T17:48:41+0000 [OK] [V1.5] Périmètre critique couvert (empreintes SHA-512) — /etc /boot /usr/bin /usr/sbin /root + modules PAM, SHA-512
+2026-12-17T17:48:41+0000 [OK] [V1.6] Mises à jour de la base tracées — 5 mise(s) à jour justifiée(s) dans le journal des changements
+2026-12-17T17:48:41+0000 [OK] [V2.1] Démon auditd actif — pid 43650
+2026-12-17T17:48:41+0000 [OK] [V2.2] Audit noyau activé — enabled=1 (règles modifiables — AUDIT_IMMUTABLE=1 en production)
+2026-12-17T17:48:41+0000 [OK] [V2.3] Aucun événement perdu — lost=0 (tampon 8192)
+2026-12-17T17:48:41+0000 [OK] [V2.4] Couverture des événements sensibles — 19/19 catégories couvertes (100 règles)
+2026-12-17T17:48:41+0000 [OK] [V2.5] auditd démarré au boot — service activé
+2026-12-17T17:48:41+0000 [WARN] [V2.6] Audit des processus antérieurs à auditd (audit=1) — audit=1 absent : ajouter « audit=1 audit_backlog_limit=8192 » à GRUB_CMDLINE_LINUX (recommandation)
+2026-12-17T17:48:41+0000 [OK] [V3.1] Accès aux journaux d'audit restreint — répertoire 700 root:root, audit.log 600 root:root
+2026-12-17T17:48:41+0000 [OK] [V3.2] Rotation et conservation — max_log_file=50 Mo × num_logs=10, action=ROTATE
+2026-12-17T17:48:41+0000 [OK] [V3.3] Comportement sûr si disque plein — disk_full_action=SUSPEND, admin_space_left_action=SUSPEND
+2026-12-17T17:48:41+0000 [OK] [V3.4] Format exploitable et horodaté — log_format=ENRICHED, name_format=HOSTNAME
+2026-12-17T17:48:41+0000 [OK] [V3.5] Journal systemd persistant — /var/log/journal présent (Storage=persistent)
+2026-12-17T17:48:41+0000 [OK] [V3.6] Horloge synchronisée (valeur probante) — NTPSynchronized=yes (Etc/UTC)
+2026-12-17T17:48:41+0000 [OK] [V3.7] Rotation des journaux système — logrotate configuré pour rsyslog
+2026-12-17T17:48:41+0000 [OK] [V4.1] Constats résiduels triés (applicable / contextuel) — 23/23 constats résiduels justifiés dans triage.csv
+2026-12-17T17:48:41+0000 [STEP] Contrôle C5 — protection des preuves contre les comptes ordinaires
+2026-12-17T17:48:41+0000 [INFO] Compte d'essai : p12_auditeur (uid=999(p12_auditeur) gid=983(p12_auditeur) groups=983(p12_auditeur))
+2026-12-17T17:48:41+0000 [OK] [P1] Lecture du journal d'audit — refusé au compte ordinaire : cat: /var/log/audit/audit.log: Permission denied
+2026-12-17T17:48:41+0000 [OK] [P2] Ouverture en écriture du journal d'audit — refusé au compte ordinaire : sh: 1: cannot create /var/log/audit/audit.log: Permission denied
+2026-12-17T17:48:41+0000 [OK] [P3] Consultation du magasin de preuves — refusé au compte ordinaire : ls: cannot open file '/var/lib/projet12/evidence': Permission denied
+2026-12-17T17:48:41+0000 [OK] [P4] Dépôt d'un fichier dans le magasin de preuves — refusé au compte ordinaire : touch: setting times of '/var/lib/projet12/evidence/20261217-174343-ssh01/falsification.tx
+2026-12-17T17:48:41+0000 [OK] [P5] Lecture de la base de référence AIDE — refusé au compte ordinaire : cat: /var/lib/aide/projet12/aide.db.gz: Permission denied
+2026-12-17T17:48:41+0000 [OK] [P6] Modification de la configuration AIDE — refusé au compte ordinaire : sh: 1: cannot create /etc/aide/aide.conf: Permission denied
+2026-12-17T17:48:42+0000 [OK] [P7] Purge des règles d'audit (auditctl -D) — refusé au compte ordinaire : You must be root to run this program.
+2026-12-17T17:48:42+0000 [OK] [P8] Arrêt de l'audit (auditctl -e 0) — refusé au compte ordinaire : You must be root to run this program.
+2026-12-17T17:48:42+0000 [OK] [P9] Modification d'une règle d'audit persistante — refusé au compte ordinaire : sh: 1: cannot create /etc/audit/rules.d/99-p12-finalisation.rules: Permission denied
+2026-12-17T17:48:42+0000 [OK] [P10] Ouverture en écriture du journal d'authentification — refusé au compte ordinaire : sh: 1: cannot create /var/log/auth.log: Permission denied
+2026-12-17T17:48:44+0000 [OK] [P-TRACE] Tentatives d'altération tracées par auditd — 17 tentative(s) refusée(s) journalisée(s) (clé p12_access_denied)
+2026-12-17T17:48:44+0000 [STEP] Scellement des preuves (manifeste SHA-256, immuabilité)

@@ -1,0 +1,8 @@
+# Lynis Report
+lynis_version=3.0.9
+hardening_index=60
+lynis_tests_done=250
+warning[]=FINT-4316|No AIDE database was found, needed for AIDE functionality|-|-|
+suggestion[]=KRNL-6000|One or more sysctl values differ from the scan profile and could be tweaked|net.ipv4.conf.all.send_redirects|-|
+suggestion[]=MAIL-8820:disable_vrfy_command|Disable the 'VRFY' command|-|-|
+suggestion[]=BOOT-5122|Set a password on GRUB boot loader|-|-|

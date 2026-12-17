@@ -1,0 +1,101 @@
+# Commande  : auditctl -l
+# Horodatage: 2026-12-17T17:45:37+0000
+# Hôte      : ssh01
+# ---------------------------------------------------------------
+-w /opt/projet12/surveille -p wa -k p12_watch
+-a always,exit -F arch=b64 -S truncate,ftruncate,openat -F exit=-EACCES -F uid=999 -F key=p12_access_denied
+-a always,exit -F arch=b64 -S truncate,ftruncate,openat -F exit=-EPERM -F uid=999 -F key=p12_access_denied
+-a always,exit -F arch=b64 -S open,creat -F exit=-EACCES -F uid=999 -F key=p12_access_denied
+-w /var/lib/projet12 -p wa -k p12_evidence
+-w /etc/passwd -p wa -k identity
+-w /etc/shadow -p wa -k identity
+-w /etc/group -p wa -k identity
+-w /etc/gshadow -p wa -k identity
+-w /etc/security/opasswd -p wa -k identity
+-w /etc/nsswitch.conf -p wa -k identity
+-w /etc/pam.d -p wa -k pam_config
+-w /etc/security -p wa -k pam_config
+-w /etc/login.defs -p wa -k login_config
+-w /var/log/lastlog -p wa -k logins
+-w /var/log/wtmp -p wa -k session
+-w /var/log/btmp -p wa -k session
+-w /etc/ssh/sshd_config -p wa -k sshd_config
+-w /etc/ssh/sshd_config.d -p wa -k sshd_config
+-w /etc/sudoers -p wa -k scope
+-w /etc/sudoers.d -p wa -k scope
+-w /usr/lib/cargo/bin/sudo -p x -k priv_cmd
+-w /usr/bin/su -p x -k priv_cmd
+-a always,exit -F arch=b64 -S execve -C uid!=euid -F auid!=-1 -F key=user_emulation
+-a always,exit -F arch=b32 -S execve -C uid!=euid -F auid!=-1 -F key=user_emulation
+-a always,exit -F arch=b64 -S fchmod,fchmodat -F auid>=1000 -F auid!=-1 -F key=perm_mod
+-a always,exit -F arch=b64 -S chmod -F auid>=1000 -F auid!=-1 -F key=perm_mod
+-a always,exit -F arch=b64 -S fchown,fchownat -F auid>=1000 -F auid!=-1 -F key=perm_mod
+-a always,exit -F arch=b64 -S chown,lchown -F auid>=1000 -F auid!=-1 -F key=perm_mod
+-a always,exit -F arch=b64 -S setxattr,lsetxattr,fsetxattr,removexattr,lremovexattr,fremovexattr -F auid>=1000 -F auid!=-1 -F key=perm_mod
+-a always,exit -F arch=b32 -S chmod,fchmod,fchmodat -F auid>=1000 -F auid!=-1 -F key=perm_mod
+-a always,exit -F arch=b32 -S lchown,fchown,chown,fchownat -F auid>=1000 -F auid!=-1 -F key=perm_mod
+-a always,exit -S all -F path=/usr/bin/chage -F perm=x -F auid>=1000 -F auid!=-1 -F key=privileged
+-a always,exit -S all -F path=/usr/bin/chfn -F perm=x -F auid>=1000 -F auid!=-1 -F key=privileged
+-a always,exit -S all -F path=/usr/bin/chsh -F perm=x -F auid>=1000 -F auid!=-1 -F key=privileged
+-a always,exit -S all -F path=/usr/bin/crontab -F perm=x -F auid>=1000 -F auid!=-1 -F key=privileged
+-a always,exit -S all -F path=/usr/bin/expiry -F perm=x -F auid>=1000 -F auid!=-1 -F key=privileged
+-a always,exit -S all -F path=/usr/bin/fusermount3 -F perm=x -F auid>=1000 -F auid!=-1 -F key=privileged
+-a always,exit -S all -F path=/usr/bin/gpasswd -F perm=x -F auid>=1000 -F auid!=-1 -F key=privileged
+-a always,exit -S all -F path=/usr/bin/mount -F perm=x -F auid>=1000 -F auid!=-1 -F key=privileged
+-a always,exit -S all -F path=/usr/bin/newgrp -F perm=x -F auid>=1000 -F auid!=-1 -F key=privileged
+-a always,exit -S all -F path=/usr/bin/ntfs-3g -F perm=x -F auid>=1000 -F auid!=-1 -F key=privileged
+-a always,exit -S all -F path=/usr/bin/passwd -F perm=x -F auid>=1000 -F auid!=-1 -F key=privileged
+-a always,exit -S all -F path=/usr/bin/ssh-agent -F perm=x -F auid>=1000 -F auid!=-1 -F key=privileged
+-a always,exit -S all -F path=/usr/bin/su -F perm=x -F auid>=1000 -F auid!=-1 -F key=privileged
+-a always,exit -S all -F path=/usr/bin/sudo.ws -F perm=x -F auid>=1000 -F auid!=-1 -F key=privileged
+-a always,exit -S all -F path=/usr/bin/umount -F perm=x -F auid>=1000 -F auid!=-1 -F key=privileged
+-a always,exit -S all -F path=/usr/lib/cargo/bin/su -F perm=x -F auid>=1000 -F auid!=-1 -F key=privileged
+-a always,exit -S all -F path=/usr/lib/cargo/bin/sudo -F perm=x -F auid>=1000 -F auid!=-1 -F key=privileged
+-a always,exit -S all -F path=/usr/lib/dbus-1.0/dbus-daemon-launch-helper -F perm=x -F auid>=1000 -F auid!=-1 -F key=privileged
+-a always,exit -S all -F path=/usr/lib/openssh/ssh-keysign -F perm=x -F auid>=1000 -F auid!=-1 -F key=privileged
+-a always,exit -S all -F path=/usr/sbin/pam_extrausers_chkpwd -F perm=x -F auid>=1000 -F auid!=-1 -F key=privileged
+-a always,exit -S all -F path=/usr/sbin/unix_chkpwd -F perm=x -F auid>=1000 -F auid!=-1 -F key=privileged
+-a always,exit -F arch=b64 -S truncate,ftruncate,openat -F exit=-EACCES -F auid>=1000 -F auid!=-1 -F key=access
+-a always,exit -F arch=b64 -S truncate,ftruncate,openat -F exit=-EPERM -F auid>=1000 -F auid!=-1 -F key=access
+-a always,exit -F arch=b64 -S open,creat -F exit=-EACCES -F auid>=1000 -F auid!=-1 -F key=access
+-a always,exit -F arch=b64 -S open,creat -F exit=-EPERM -F auid>=1000 -F auid!=-1 -F key=access
+-a always,exit -F arch=b64 -S unlinkat,renameat2 -F auid>=1000 -F auid!=-1 -F key=delete
+-a always,exit -F arch=b64 -S rename,unlink,renameat -F auid>=1000 -F auid!=-1 -F key=delete
+-a always,exit -F arch=b64 -S mount,umount2 -F auid>=1000 -F auid!=-1 -F key=mounts
+-a always,exit -F arch=b64 -S init_module,delete_module,finit_module -F key=modules
+-w /usr/bin/kmod -p x -k modules
+-w /etc/modprobe.d -p wa -k modules
+-a always,exit -F arch=b64 -S adjtimex,settimeofday,clock_settime -F key=time-change
+-w /usr/share/zoneinfo/Etc/UTC -p wa -k time-change
+-a always,exit -F arch=b64 -S sethostname,setdomainname -F key=system-locale
+-w /etc/hosts -p wa -k system-locale
+-w /etc/hostname -p wa -k system-locale
+-w /etc/issue -p wa -k system-locale
+-w /etc/issue.net -p wa -k system-locale
+-w /etc/netplan -p wa -k system-locale
+-w /etc/apparmor -p wa -k MAC-policy
+-w /etc/apparmor.d -p wa -k MAC-policy
+-w /etc/crontab -p wa -k cron
+-w /etc/cron.d -p wa -k cron
+-w /var/spool/cron -p wa -k cron
+-w /etc/systemd/system -p wa -k systemd_units
+-w /etc/sysctl.d -p wa -k sysctl
+-w /etc/audit -p wa -k audit_config
+-w /etc/libaudit.conf -p wa -k audit_config
+-w /var/log/audit -p wa -k audit_log_tamper
+-w /usr/sbin/auditctl -p x -k audit_tools
+-w /usr/sbin/auditd -p x -k audit_tools
+-w /usr/sbin/augenrules -p x -k audit_tools
+-w /usr/sbin/ausearch -p x -k audit_tools
+-w /usr/sbin/aureport -p x -k audit_tools
+-w /etc/rsyslog.conf -p wa -k log_config
+-w /etc/rsyslog.d -p wa -k log_config
+-w /etc/systemd/journald.conf -p wa -k log_config
+-w /etc/logrotate.d -p wa -k log_config
+-w /etc/passwd -p wa -k users_changes
+-w /etc/group -p wa -k groups_changes
+-w /etc/ssh/sshd_config -p wa -k ssh_changes
+-w /etc/ssh/sshd_config.d -p wa -k ssh_changes
+-w /etc/sudoers -p wa -k sudo_changes
+-w /etc/hosts -p wa -k hosts_changes
+# --- code retour : 0 ---

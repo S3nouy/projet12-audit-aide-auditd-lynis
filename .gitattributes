@@ -1,0 +1,8 @@
+# Fins de ligne Unix obligatoires : les scripts doivent s'exécuter dans la VM
+# même si le dépôt est cloné sous Windows.
+* text=auto eol=lf
+*.sh  text eol=lf
+*.py  text eol=lf
+*.rules text eol=lf
+*.html linguist-generated
+evidence/** linguist-generated

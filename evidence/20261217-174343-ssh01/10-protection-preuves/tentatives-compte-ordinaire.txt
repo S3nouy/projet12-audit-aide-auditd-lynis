@@ -1,0 +1,40 @@
+$ runuser -u p12_auditeur -- cat /var/log/audit/audit.log
+cat: /var/log/audit/audit.log: Permission denied
+(code retour 1)
+
+$ runuser -u p12_auditeur -- sh -c >> '/var/log/audit/audit.log'
+sh: 1: cannot create /var/log/audit/audit.log: Permission denied
+(code retour 2)
+
+$ runuser -u p12_auditeur -- ls /var/lib/projet12/evidence
+ls: cannot open file '/var/lib/projet12/evidence': Permission denied
+(code retour 2)
+
+$ runuser -u p12_auditeur -- touch /var/lib/projet12/evidence/20261217-174343-ssh01/falsification.txt
+touch: setting times of '/var/lib/projet12/evidence/20261217-174343-ssh01/falsification.txt': Permission denied
+(code retour 1)
+
+$ runuser -u p12_auditeur -- cat /var/lib/aide/projet12/aide.db.gz
+cat: /var/lib/aide/projet12/aide.db.gz: Permission denied
+(code retour 1)
+
+$ runuser -u p12_auditeur -- sh -c >> '/etc/aide/aide.conf'
+sh: 1: cannot create /etc/aide/aide.conf: Permission denied
+(code retour 2)
+
+$ runuser -u p12_auditeur -- auditctl -D
+You must be root to run this program.
+(code retour 4)
+
+$ runuser -u p12_auditeur -- auditctl -e 0
+You must be root to run this program.
+(code retour 4)
+
+$ runuser -u p12_auditeur -- sh -c >> /etc/audit/rules.d/99-p12-finalisation.rules
+sh: 1: cannot create /etc/audit/rules.d/99-p12-finalisation.rules: Permission denied
+(code retour 2)
+
+$ runuser -u p12_auditeur -- sh -c >> /var/log/auth.log
+sh: 1: cannot create /var/log/auth.log: Permission denied
+(code retour 2)
+

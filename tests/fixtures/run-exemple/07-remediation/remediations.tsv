@@ -1,0 +1,2 @@
+remediation	lynis	description	statut	note
+sysctl	KRNL-6000	Paramètres noyau durcis	PASS	appliquée

@@ -1,0 +1,17 @@
+On ssh01 at 17:45:36 12/17/26 system, acting as root, successfully add_rule p12_access_denied using /usr/sbin/auditctl
+On ssh01 at 17:45:36 12/17/26 system, acting as root, successfully add_rule p12_access_denied using /usr/sbin/auditctl
+On ssh01 at 17:45:36 12/17/26 ser, acting as root, successfully add_rule p12_access_denied using /usr/sbin/auditctl
+On ssh01 at 17:45:36 12/17/26 ser, acting as root, successfully add_rule p12_access_denied using /usr/sbin/auditctl
+On ssh01 at 17:45:36 12/17/26 ser, acting as root, successfully add_rule p12_access_denied using /usr/sbin/auditctl
+On ssh01 at 17:45:36 12/17/26 system, acting as root, successfully add_rule p12_access_denied using /usr/sbin/auditctl
+On ssh01 at 17:46:22 12/17/26 ser, acting as root, successfully remove_rule p12_access_denied using /usr/sbin/auditctl
+On ssh01 at 17:46:23 12/17/26 ser, acting as root, successfully remove_rule p12_access_denied using /usr/sbin/auditctl
+On ssh01 at 17:46:23 12/17/26 ser, acting as root, successfully remove_rule p12_access_denied using /usr/sbin/auditctl
+On ssh01 at 17:46:23 12/17/26 ser, acting as root, successfully add_rule p12_access_denied using /usr/sbin/auditctl
+On ssh01 at 17:46:23 12/17/26 ser, acting as root, successfully add_rule p12_access_denied using /usr/sbin/auditctl
+On ssh01 at 17:46:23 12/17/26 ser, acting as root, successfully add_rule p12_access_denied using /usr/sbin/auditctl
+On ssh01 at 17:46:30 12/17/26 ser, acting as p12_auditeur, unsuccessfully opened-file /etc/shadow using /usr/lib/cargo/bin/coreutils/cat
+On ssh01 at 17:48:41 12/17/26 ser, acting as p12_auditeur, unsuccessfully opened-file /var/log/audit/audit.log using /usr/bin/dash
+On ssh01 at 17:48:41 12/17/26 ser, acting as p12_auditeur, unsuccessfully opened-file /etc/aide/aide.conf using /usr/bin/dash
+On ssh01 at 17:48:42 12/17/26 ser, acting as p12_auditeur, unsuccessfully opened-file /etc/audit/rules.d/99-p12-finalisation.rules using /usr/bin/dash
+On ssh01 at 17:48:42 12/17/26 ser, acting as p12_auditeur, unsuccessfully opened-file /var/log/auth.log using /usr/bin/dash

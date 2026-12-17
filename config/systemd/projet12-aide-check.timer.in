@@ -1,0 +1,10 @@
+[Unit]
+Description=Projet 12 - Planification du contrôle d'intégrité AIDE
+
+[Timer]
+OnCalendar=@ONCALENDAR@
+RandomizedDelaySec=15min
+Persistent=true
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,42 @@
+On ssh01 at 17:46:34 12/17/26 ser, acting as root, unsuccessfully renamed using /usr/bin/gnumv
+On ssh01 at 17:46:35 12/17/26 ser, acting as root, successfully deleted /etc/passwd.64026 using /usr/sbin/useradd
+On ssh01 at 17:46:35 12/17/26 ser, acting as root, successfully opened-file /etc/passwd using /usr/sbin/useradd
+On ssh01 at 17:46:35 12/17/26 ser, acting as root, successfully deleted /etc/group.64026 using /usr/sbin/useradd
+On ssh01 at 17:46:35 12/17/26 ser, acting as root, successfully opened-file /etc/group using /usr/sbin/useradd
+On ssh01 at 17:46:35 12/17/26 ser, acting as root, successfully deleted /etc/gshadow.64026 using /usr/sbin/useradd
+On ssh01 at 17:46:35 12/17/26 ser, acting as root, successfully opened-file /etc/gshadow using /usr/sbin/useradd
+On ssh01 at 17:46:35 12/17/26 ser, acting as root, successfully deleted /etc/subuid.64026 using /usr/sbin/useradd
+On ssh01 at 17:46:35 12/17/26 ser, acting as root, successfully deleted /etc/subgid.64026 using /usr/sbin/useradd
+On ssh01 at 17:46:35 12/17/26 ser, acting as root, successfully deleted /etc/shadow.64026 using /usr/sbin/useradd
+On ssh01 at 17:46:35 12/17/26 ser, acting as root, successfully opened-file /etc/shadow using /usr/sbin/useradd
+On ssh01 at 17:46:35 12/17/26 ser, acting as root, successfully added-group-account-to svc_maint using /usr/sbin/useradd
+On ssh01 at 17:46:35 12/17/26 ser, acting as root, successfully added-user-account svc_maint using /usr/sbin/useradd
+On ssh01 at 17:46:35 12/17/26 ser, acting as root, successfully changed-file-ownership-of to 0x0 using /usr/sbin/useradd
+On ssh01 at 17:46:35 12/17/26 ser, acting as root, successfully changed-file-ownership-of to 0x0 using /usr/sbin/useradd
+On ssh01 at 17:46:35 12/17/26 ser, acting as root, successfully renamed /etc/passwd+ to /etc/passwd using /usr/sbin/useradd
+On ssh01 at 17:46:35 12/17/26 ser, acting as root, successfully changed-file-ownership-of to 0x0 using /usr/sbin/useradd
+On ssh01 at 17:46:35 12/17/26 ser, acting as root, successfully changed-file-ownership-of to 0x0 using /usr/sbin/useradd
+On ssh01 at 17:46:35 12/17/26 ser, acting as root, successfully renamed /etc/shadow+ to /etc/shadow using /usr/sbin/useradd
+On ssh01 at 17:46:35 12/17/26 ser, acting as root, successfully changed-file-ownership-of to 0x0 using /usr/sbin/useradd
+On ssh01 at 17:46:35 12/17/26 ser, acting as root, successfully changed-file-ownership-of to 0x0 using /usr/sbin/useradd
+On ssh01 at 17:46:35 12/17/26 ser, acting as root, successfully renamed /etc/group+ to /etc/group using /usr/sbin/useradd
+On ssh01 at 17:46:35 12/17/26 ser, acting as root, successfully changed-file-ownership-of to 0x0 using /usr/sbin/useradd
+On ssh01 at 17:46:35 12/17/26 ser, acting as root, successfully changed-file-ownership-of to 0x0 using /usr/sbin/useradd
+On ssh01 at 17:46:35 12/17/26 ser, acting as root, successfully renamed /etc/gshadow+ to /etc/gshadow using /usr/sbin/useradd
+On ssh01 at 17:46:35 12/17/26 ser, acting as root, successfully changed-file-ownership-of to 0x0 using /usr/sbin/useradd
+On ssh01 at 17:46:35 12/17/26 ser, acting as root, successfully changed-file-ownership-of to 0x0 using /usr/sbin/useradd
+On ssh01 at 17:46:35 12/17/26 ser, acting as root, successfully renamed /etc/subuid+ to /etc/subuid using /usr/sbin/useradd
+On ssh01 at 17:46:35 12/17/26 ser, acting as root, successfully changed-file-ownership-of to 0x0 using /usr/sbin/useradd
+On ssh01 at 17:46:35 12/17/26 ser, acting as root, successfully changed-file-ownership-of to 0x0 using /usr/sbin/useradd
+On ssh01 at 17:46:35 12/17/26 ser, acting as root, successfully renamed /etc/subgid+ to /etc/subgid using /usr/sbin/useradd
+On ssh01 at 17:46:35 12/17/26 ser, acting as root, successfully deleted /etc/shadow.lock using /usr/sbin/useradd
+On ssh01 at 17:46:35 12/17/26 ser, acting as root, successfully deleted /etc/passwd.lock using /usr/sbin/useradd
+On ssh01 at 17:46:35 12/17/26 ser, acting as root, successfully deleted /etc/group.lock using /usr/sbin/useradd
+On ssh01 at 17:46:35 12/17/26 ser, acting as root, successfully deleted /etc/gshadow.lock using /usr/sbin/useradd
+On ssh01 at 17:46:35 12/17/26 ser, acting as root, successfully deleted /etc/subuid.lock using /usr/sbin/useradd
+On ssh01 at 17:46:35 12/17/26 ser, acting as root, successfully deleted /etc/subgid.lock using /usr/sbin/useradd
+On ssh01 at 17:46:35 12/17/26 ser, acting as root, successfully opened-file /etc/sudoers.d/90-svc-maint using bash
+On ssh01 at 17:46:35 12/17/26 ser, acting as root, successfully changed-file-permissions-of /etc/sudoers.d/90-svc-maint to 0440 using /usr/lib/cargo/bin/coreutils/chmod
+On ssh01 at 17:46:35 12/17/26 ser, acting as root, successfully opened-file /etc/cron.d/svc-maint using bash
+On ssh01 at 17:46:35 12/17/26 ser, acting as root, successfully changed-file-permissions-of /etc/cron.d/svc-maint to 0644 using /usr/lib/cargo/bin/coreutils/chmod
+On ssh01 at 17:46:37 12/17/26 ser, acting as root, unsuccessfully created-directory using /usr/lib/cargo/bin/coreutils/mkdir

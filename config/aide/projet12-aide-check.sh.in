@@ -1,0 +1,33 @@
+#!/usr/bin/env bash
+# =============================================================================
+#  projet12-aide-check — contrôle d'intégrité planifié (systemd timer)
+#  1. vérifie que la base de référence AIDE n'a pas été altérée (SHA-512)
+#  2. exécute « aide --check » et conserve le rapport horodaté
+#  3. publie un résumé dans syslog/journald (tag projet12-aide)
+# =============================================================================
+set -o nounset -o pipefail
+CONF="@AIDE_CONF@"
+DB="@AIDE_DB_DIR@/aide.db.gz"
+SEAL="@AIDE_DB_DIR@/aide.db.gz.sha512"
+LOGDIR="@AIDE_LOG_DIR@"
+STAMP="$(date '+%Y%m%d-%H%M%S')"
+REPORT="$LOGDIR/check-$STAMP.log"
+
+umask 077
+mkdir -p "$LOGDIR"
+
+if ! sha512sum --status -c "$SEAL" 2>/dev/null; then
+  logger -p authpriv.crit -t projet12-aide "ALERTE : la base de référence AIDE ne correspond plus à son empreinte scellée ($DB)"
+  echo "ALERTE : base de référence AIDE altérée ou absente" > "$REPORT"
+  exit 20
+fi
+
+aide --config "$CONF" --check > "$REPORT" 2>&1
+rc=$?
+
+case $rc in
+  0)  logger -p authpriv.info    -t projet12-aide "Contrôle d'intégrité OK — aucune modification (rapport $REPORT)" ;;
+  [1-7]) logger -p authpriv.warning -t projet12-aide "Modifications détectées (code $rc : 1=ajout 2=suppression 4=modification) — rapport $REPORT" ;;
+  *)  logger -p authpriv.err     -t projet12-aide "Erreur AIDE (code $rc) — rapport $REPORT" ;;
+esac
+exit "$rc"

@@ -1,0 +1,26 @@
+# Commande  : find / -xdev -type f -perm /6000 -printf %M %u:%g %p\n
+# Horodatage: 2026-12-17T17:43:54+0000
+# Hôte      : ssh01
+# ---------------------------------------------------------------
+-rwsr-xr-x root:root /usr/bin/mount
+-rwsr-xr-x root:root /usr/bin/ntfs-3g
+-rwsr-xr-x root:root /usr/bin/sudo.ws
+-rwxr-sr-x root:shadow /usr/bin/chage
+-rwxr-sr-x root:_ssh /usr/bin/ssh-agent
+-rwsr-xr-x root:root /usr/bin/gpasswd
+-rwsr-xr-x root:root /usr/bin/umount
+-rwsr-xr-x root:root /usr/bin/passwd
+-rwsr-xr-x root:root /usr/bin/newgrp
+-rwsr-xr-x root:root /usr/bin/fusermount3
+-rwsr-xr-x root:root /usr/bin/su
+-rwxr-sr-x root:crontab /usr/bin/crontab
+-rwsr-xr-x root:root /usr/bin/chsh
+-rwsr-xr-x root:root /usr/bin/chfn
+-rwxr-sr-x root:shadow /usr/bin/expiry
+-rwxr-sr-x root:shadow /usr/sbin/pam_extrausers_chkpwd
+-rwxr-sr-x root:shadow /usr/sbin/unix_chkpwd
+-rwsr-xr-x root:root /usr/lib/openssh/ssh-keysign
+-rwsr-xr-x root:root /usr/lib/cargo/bin/sudo
+-rwsr-xr-x root:root /usr/lib/cargo/bin/su
+-rwsr-xr-- root:messagebus /usr/lib/dbus-1.0/dbus-daemon-launch-helper
+# --- code retour : 0 ---

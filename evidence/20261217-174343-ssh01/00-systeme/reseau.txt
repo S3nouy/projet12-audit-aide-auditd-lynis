@@ -1,0 +1,8 @@
+# Commande  : ip -brief address
+# Horodatage: 2026-12-17T17:43:54+0000
+# Hôte      : ssh01
+# ---------------------------------------------------------------
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+ens33            UP             192.168.1.21/24 metric 1024 fe80::20c:29ff:fe2a:aa30/64 
+ens37            UP             192.168.10.20/24 fe80::20c:29ff:fe2a:aa3a/64 
+# --- code retour : 0 ---

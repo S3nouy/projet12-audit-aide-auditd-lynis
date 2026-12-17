@@ -1,0 +1,13 @@
+{
+  "run_id": "20261217-174343-ssh01",
+  "host": "ssh01.ismagi.ma",
+  "os": "Ubuntu 26.04.1 LTS",
+  "kernel": "7.0.0-48-generic",
+  "arch": "x86_64",
+  "virtualisation": "vmware",
+  "auditeur": "ser",
+  "organisation": "Laboratoire — Module Audit de Sécurité",
+  "debut": "2026-12-17T17:43:43+0000",
+  "version_outil": "1.2.0",
+  "fin": "2026-12-17T17:48:44+0000"
+}

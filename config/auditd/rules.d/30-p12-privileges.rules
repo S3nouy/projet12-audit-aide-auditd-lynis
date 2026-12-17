@@ -1,0 +1,25 @@
+## =============================================================================
+##  Changements et usage de privilèges
+## =============================================================================
+## Politique sudo (qui peut devenir administrateur)
+-w /etc/sudoers           -p wa -k scope
+-w /etc/sudoers.d/        -p wa -k scope
+
+## Exécution des outils d'élévation de privilèges
+-w /usr/bin/sudo          -p x  -k priv_cmd
+-w /usr/bin/su            -p x  -k priv_cmd
+-w /usr/bin/pkexec        -p x  -k priv_cmd
+
+## Commande exécutée sous une autre identité que celle de l'utilisateur
+## (sudo, su, binaire SUID…) par un utilisateur authentifié
+-a always,exit -F arch=b64 -C euid!=uid -F auid!=unset -S execve -k user_emulation
+-a always,exit -F arch=b32 -C euid!=uid -F auid!=unset -S execve -k user_emulation
+
+## Modifications des permissions et propriétaires (DAC) par un utilisateur
+-a always,exit -F arch=b64 -S fchmod,fchmodat -F auid>=1000 -F auid!=unset -k perm_mod
+-a always,exit -F arch=b64 -S chmod           -F auid>=1000 -F auid!=unset -k perm_mod
+-a always,exit -F arch=b64 -S fchown,fchownat -F auid>=1000 -F auid!=unset -k perm_mod
+-a always,exit -F arch=b64 -S chown,lchown    -F auid>=1000 -F auid!=unset -k perm_mod
+-a always,exit -F arch=b64 -S setxattr,lsetxattr,fsetxattr,removexattr,lremovexattr,fremovexattr -F auid>=1000 -F auid!=unset -k perm_mod
+-a always,exit -F arch=b32 -S chmod,fchmod,fchmodat -F auid>=1000 -F auid!=unset -k perm_mod
+-a always,exit -F arch=b32 -S chown,fchown,lchown,fchownat -F auid>=1000 -F auid!=unset -k perm_mod

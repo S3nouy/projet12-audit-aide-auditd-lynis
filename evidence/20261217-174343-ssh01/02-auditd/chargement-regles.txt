@@ -1,0 +1,141 @@
+# Commande  : augenrules --load
+# Horodatage: 2026-12-17T17:45:36+0000
+# Hôte      : ssh01
+# ---------------------------------------------------------------
+/usr/sbin/augenrules: No change
+Error sending add rule data request (Rule exists)
+There was an error in line 8 of /etc/audit/audit.rules
+Error sending add rule data request (Rule exists)
+There was an error in line 9 of /etc/audit/audit.rules
+Error sending add rule data request (Rule exists)
+There was an error in line 10 of /etc/audit/audit.rules
+Old style watch rules are slower
+Old style watch rules are slower
+Old style watch rules are slower
+Old style watch rules are slower
+Old style watch rules are slower
+Old style watch rules are slower
+Old style watch rules are slower
+Old style watch rules are slower
+Old style watch rules are slower
+Old style watch rules are slower
+Old style watch rules are slower
+Old style watch rules are slower
+Old style watch rules are slower
+Old style watch rules are slower
+Old style watch rules are slower
+Old style watch rules are slower
+Old style watch rules are slower
+Old style watch rules are slower
+Old style watch rules are slower
+Error sending add rule data request (Rule exists)
+There was an error in line 40 of /etc/audit/audit.rules
+Error sending add rule data request (Rule exists)
+There was an error in line 41 of /etc/audit/audit.rules
+Error sending add rule data request (Rule exists)
+There was an error in line 42 of /etc/audit/audit.rules
+Error sending add rule data request (Rule exists)
+There was an error in line 43 of /etc/audit/audit.rules
+Error sending add rule data request (Rule exists)
+There was an error in line 44 of /etc/audit/audit.rules
+Error sending add rule data request (Rule exists)
+There was an error in line 45 of /etc/audit/audit.rules
+Error sending add rule data request (Rule exists)
+There was an error in line 46 of /etc/audit/audit.rules
+Error sending add rule data request (Rule exists)
+There was an error in line 47 of /etc/audit/audit.rules
+Error sending add rule data request (Rule exists)
+There was an error in line 48 of /etc/audit/audit.rules
+Error sending add rule data request (Rule exists)
+There was an error in line 49 of /etc/audit/audit.rules
+Error sending add rule data request (Rule exists)
+There was an error in line 50 of /etc/audit/audit.rules
+Error sending add rule data request (Rule exists)
+There was an error in line 51 of /etc/audit/audit.rules
+Error sending add rule data request (Rule exists)
+There was an error in line 52 of /etc/audit/audit.rules
+Error sending add rule data request (Rule exists)
+There was an error in line 53 of /etc/audit/audit.rules
+Error sending add rule data request (Rule exists)
+There was an error in line 54 of /etc/audit/audit.rules
+Error sending add rule data request (Rule exists)
+There was an error in line 55 of /etc/audit/audit.rules
+Error sending add rule data request (Rule exists)
+There was an error in line 56 of /etc/audit/audit.rules
+Error sending add rule data request (Rule exists)
+There was an error in line 57 of /etc/audit/audit.rules
+Error sending add rule data request (Rule exists)
+There was an error in line 58 of /etc/audit/audit.rules
+Error sending add rule data request (Rule exists)
+There was an error in line 59 of /etc/audit/audit.rules
+Old style watch rules are slower
+Old style watch rules are slower
+Old style watch rules are slower
+Old style watch rules are slower
+Old style watch rules are slower
+Old style watch rules are slower
+Old style watch rules are slower
+Old style watch rules are slower
+Old style watch rules are slower
+Old style watch rules are slower
+Old style watch rules are slower
+Old style watch rules are slower
+Old style watch rules are slower
+Old style watch rules are slower
+Old style watch rules are slower
+Old style watch rules are slower
+Old style watch rules are slower
+Old style watch rules are slower
+Old style watch rules are slower
+Old style watch rules are slower
+Old style watch rules are slower
+Old style watch rules are slower
+Old style watch rules are slower
+Old style watch rules are slower
+Old style watch rules are slower
+Old style watch rules are slower
+Old style watch rules are slower
+Old style watch rules are slower
+Old style watch rules are slower
+Old style watch rules are slower
+Old style watch rules are slower
+Old style watch rules are slower
+Old style watch rules are slower
+No rules
+enabled 1
+failure 1
+pid 43650
+rate_limit 0
+backlog_limit 8192
+lost 0
+backlog 0
+backlog_wait_time 60000
+backlog_wait_time_actual 0
+enabled 1
+failure 1
+pid 43650
+rate_limit 0
+backlog_limit 8192
+lost 0
+backlog 0
+backlog_wait_time 60000
+backlog_wait_time_actual 0
+enabled 1
+failure 1
+pid 43650
+rate_limit 0
+backlog_limit 8192
+lost 0
+backlog 4
+backlog_wait_time 60000
+backlog_wait_time_actual 0
+enabled 1
+failure 1
+pid 43650
+rate_limit 0
+backlog_limit 8192
+lost 0
+backlog 500
+backlog_wait_time 60000
+backlog_wait_time_actual 0
+# --- code retour : 0 ---

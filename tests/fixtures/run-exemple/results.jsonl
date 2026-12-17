@@ -1,0 +1,6 @@
+{"id":"T34","controle":"C1 — AIDE","statut":"FAIL","titre":"Test 34 — détection AIDE","detail":"premier essai","preuve":""}
+{"id":"T34","controle":"C1 — AIDE","statut":"PASS","titre":"Test 34 — détection AIDE","detail":"6/6 scénarios détectés","preuve":"04-test34-aide/rapport-aide.txt"}
+{"id":"T35","controle":"C2 — auditd","statut":"PASS","titre":"Test 35 — traçabilité auditd","detail":"7/7 actions tracées","preuve":""}
+{"id":"T36","controle":"C4 — Lynis","statut":"PASS","titre":"Test 36 — Lynis","detail":"indice 60 → 78","preuve":""}
+{"id":"P1","controle":"C5 — Preuves","statut":"PASS","titre":"Lecture du journal d'audit","detail":"refusé","preuve":""}
+{"id":"V2.6","controle":"C2 — auditd","statut":"WARN","titre":"audit=1","detail":"absent","preuve":""}

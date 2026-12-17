@@ -1,0 +1,1 @@
+Dec 17 17:46:28 ssh01 projet12-aide[63809]: ALERTE : la base de référence AIDE ne correspond plus à son empreinte scellée (/var/lib/aide/projet12/aide.db.gz)

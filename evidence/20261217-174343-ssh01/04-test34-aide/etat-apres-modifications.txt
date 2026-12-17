@@ -1,0 +1,21 @@
+# Commande  : bash -c ls -la --time-style=full-iso '/opt/projet12/surveille' '/opt/projet12/surveille/conf.d' /etc/cron.d/p12-persistance-test
+# Horodatage: 2026-12-17T17:46:26+0000
+# Hôte      : ssh01
+# ---------------------------------------------------------------
+-rw-r--r-- 1 root root 81 2026-12-17 17:46:26.927668400 +0000 /etc/cron.d/p12-persistance-test
+
+/opt/projet12/surveille:
+total 20
+drwxr-xr-x 3 root root 4096 2026-12-17 17:46:26.922668385 +0000 .
+drwxr-xr-x 3 root root 4096 2026-12-17 17:45:34.481539194 +0000 ..
+-rw-r--r-- 1 root root  183 2026-12-17 17:46:26.903436660 +0000 application.conf
+drwxr-xr-x 2 root root 4096 2026-12-17 17:46:26.942788912 +0000 conf.d
+-rwsr-xr-x 1 root root  159 2026-12-17 17:46:23.647658551 +0000 sauvegarde.sh
+
+/opt/projet12/surveille/conf.d:
+total 16
+drwxr-xr-x 2 root root 4096 2026-12-17 17:46:26.942788912 +0000 .
+drwxr-xr-x 3 root root 4096 2026-12-17 17:46:26.922668385 +0000 ..
+-rwxr-xr-x 1 root root   70 2026-12-17 17:46:26.914668361 +0000 .maj-cache.sh
+-rw-r----- 1 root root   39 2026-12-17 17:46:23.648658554 +0000 connexion.ini
+# --- code retour : 0 ---

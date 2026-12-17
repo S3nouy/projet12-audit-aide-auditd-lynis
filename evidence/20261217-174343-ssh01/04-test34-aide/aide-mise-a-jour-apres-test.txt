@@ -1,0 +1,135 @@
+# Commande  : aide --config /etc/aide/aide.conf --update
+# Horodatage: 2026-12-17T17:46:28+0000
+# Hôte      : ssh01
+# ---------------------------------------------------------------
+WARNING: /etc/aide/aide.conf:23: special characters in group names are DEPRECATED. Update your config and only use alphanumeric characters (A-Za-z0-9) (line: 'P12_CRITIQUE = p+i+n+u+g+s+m+c+acl+xattrs+sha512')
+WARNING: /etc/aide/aide.conf:25: special characters in group names are DEPRECATED. Update your config and only use alphanumeric characters (A-Za-z0-9) (line: 'P12_PERMS    = p+i+n+u+g+acl+xattrs+ftype')
+WARNING: /etc/aide/aide.conf:27: special characters in group names are DEPRECATED. Update your config and only use alphanumeric characters (A-Za-z0-9) (line: 'P12_JOURNAL  = p+u+g+n+S')
+WARNING: /etc/aide/aide.conf:60: Using 'S' attribute is DEPRECATED and will be removed in the release after next. Update your config and use 'growing+s' instead (line: '/var/log/auth.log             P12_JOURNAL')
+Start timestamp: 2026-12-17 17:46:28 +0000 (AIDE 0.19.2)
+AIDE found differences between database and filesystem!!
+New AIDE database written to /var/lib/aide/projet12/aide.db.new.gz
+
+Summary:
+  Total number of entries:	13519
+  Added entries:		4
+  Removed entries:		0
+  Changed entries:		10
+
+---------------------------------------------------
+Added entries:
+---------------------------------------------------
+
+f++++++++++++++++++: /etc/systemd/system/projet12-aide-check.service
+f++++++++++++++++++: /etc/systemd/system/projet12-aide-check.timer
+l++++++++++++++++++: /etc/systemd/system/timers.target.wants/projet12-aide-check.timer
+f++++++++++++++++++: /usr/local/sbin/projet12-aide-check
+
+---------------------------------------------------
+Changed entries:
+---------------------------------------------------
+
+d = ... mc.. ..    : /etc/cron.d
+d = ... mc.. ..    : /etc/systemd/system
+d = ... mc.. ..    : /etc/systemd/system/timers.target.wants
+d = ... mc.. ..    : /opt/projet12/surveille
+f = ... mci....    : /opt/projet12/surveille/application.conf
+d = ... mc.. ..    : /opt/projet12/surveille/conf.d
+f = ... mci....    : /opt/projet12/surveille/conf.d/connexion.ini
+f = ... mci....    : /opt/projet12/surveille/reference.txt
+f = ... mc.....    : /opt/projet12/surveille/sauvegarde.sh
+d = ... mc.. ..    : /usr/local/sbin
+
+---------------------------------------------------
+Detailed information about changes:
+---------------------------------------------------
+
+Directory: /etc/cron.d
+ Mtime     : 2026-08-26 05:01:42 +0000        | 2026-12-17 17:46:28 +0000
+ Ctime     : 2026-12-08 19:49:45 +0000        | 2026-12-17 17:46:28 +0000
+
+Directory: /etc/systemd/system
+ Mtime     : 2026-12-11 13:06:33 +0000        | 2026-12-17 17:46:26 +0000
+ Ctime     : 2026-12-11 13:06:33 +0000        | 2026-12-17 17:46:26 +0000
+
+Directory: /etc/systemd/system/timers.target.wants
+ Mtime     : 2026-12-17 17:46:22 +0000        | 2026-12-17 17:46:26 +0000
+ Ctime     : 2026-12-17 17:46:22 +0000        | 2026-12-17 17:46:26 +0000
+
+Directory: /opt/projet12/surveille
+ Mtime     : 2026-12-17 17:46:23 +0000        | 2026-12-17 17:46:28 +0000
+ Ctime     : 2026-12-17 17:46:23 +0000        | 2026-12-17 17:46:28 +0000
+
+File: /opt/projet12/surveille/application.conf
+ Mtime     : 2026-12-17 17:46:23 +0000        | 2026-12-17 17:46:28 +0000
+ Ctime     : 2026-12-17 17:46:23 +0000        | 2026-12-17 17:46:28 +0000
+ Inode     : 404445                           | 404449
+
+Directory: /opt/projet12/surveille/conf.d
+ Mtime     : 2026-12-17 17:46:23 +0000        | 2026-12-17 17:46:28 +0000
+ Ctime     : 2026-12-17 17:46:23 +0000        | 2026-12-17 17:46:28 +0000
+
+File: /opt/projet12/surveille/conf.d/connexion.ini
+ Mtime     : 2026-12-17 17:46:23 +0000        | 2026-12-17 17:46:28 +0000
+ Ctime     : 2026-12-17 17:46:23 +0000        | 2026-12-17 17:46:28 +0000
+ Inode     : 404447                           | 404448
+
+File: /opt/projet12/surveille/reference.txt
+ Mtime     : 2026-12-17 17:46:23 +0000        | 2026-12-17 17:46:28 +0000
+ Ctime     : 2026-12-17 17:46:23 +0000        | 2026-12-17 17:46:28 +0000
+ Inode     : 404448                           | 404445
+
+File: /opt/projet12/surveille/sauvegarde.sh
+ Mtime     : 2026-12-17 17:46:23 +0000        | 2026-12-17 17:46:28 +0000
+ Ctime     : 2026-12-17 17:46:23 +0000        | 2026-12-17 17:46:28 +0000
+
+Directory: /usr/local/sbin
+ Mtime     : 2026-08-26 04:45:12 +0000        | 2026-12-17 17:46:26 +0000
+ Ctime     : 2026-12-08 19:50:18 +0000        | 2026-12-17 17:46:26 +0000
+
+
+---------------------------------------------------
+The attributes of the (uncompressed) database(s):
+---------------------------------------------------
+
+/var/lib/aide/projet12/aide.db.gz
+ SHA256    : jSa+v+97qtfuVyXIIKaPnWP30nyn2p72
+             kHQpQLiBj/4=
+ SHA512    : zsoxEdZZaKd2tQwkyo4GMAD+BkJYuOBu
+             ZIcZjREVP5/3KSegmPM1k4yw28AHcAoj
+             ACUAx8eG24+YgMDtXmcotw==
+ STRIBOG256: JukcbhYCrcV701TgRphC8lu1aMPhuBXe
+             GUjcn959k60=
+ STRIBOG512: wCXum62XCNhufeIWZkwkcR5zvZOG6ZDA
+             ixY0TVKBhTEtnNJx4y5lwS91OyDAhJYc
+             i6uFDk+882lgarebX/kELQ==
+ SHA512/256: bKWNgWUUurGASaN1f6kBdUzPqXQ8s16t
+             s/X5CcWWCf0=
+ SHA3-256  : UV0CuT6JTrRBM8hCbGBEpRbupwavR9Vt
+             MHM4hsLAn7M=
+ SHA3-512  : 5CO0wHhyz6sSsLlU4hqdShpm+YvoO26s
+             6c/RPjobpSlzAb74S1Y8KQJ6jJ34YxEG
+             MKrv/yNJEi7vL6SqJlOd7Q==
+
+/var/lib/aide/projet12/aide.db.new.gz
+ SHA256    : KZkhxL1JBHrt6d28kT4gtUufjp3w0IEF
+             OmxiybSuAb4=
+ SHA512    : DzoanYEsr4DUZb3rpbD2FyU6dEWH+dJo
+             j4YrNv7EfVcCAqJYsCpR6fPDJl2u8/5G
+             APOVQbiKcjzOoEZpbpGo9A==
+ STRIBOG256: V9mZ0WQLRVUjsvsWgqNA4rGRI35unYcH
+             glc1uwnwBMM=
+ STRIBOG512: U9JDqh/kZcQEkd6KSxa7RbdK2IpkBoOP
+             KHsOKtoYhaTsU3oJ3YEUqBeWcXvnpVd5
+             3U83CmPQwFEzXPQwDKcbAg==
+ SHA512/256: 3k9o3asya4oLS58UxhUijOhFj0pX9xIH
+             iU/l1C6lau4=
+ SHA3-256  : hbEn6YY6MQymD+ozbBmksZ555KDRz1at
+             CLtzpMYJzVw=
+ SHA3-512  : GJHtO3R+H1nM59nrMPVbgZDAhzKxoX92
+             QOD9Mjcn3kHuFpZFfdJxi+oZoKp4AsGt
+             JidwkGWmppUXFdyLAAxo8g==
+
+
+End timestamp: 2026-12-17 17:46:29 +0000 (run time: 0m 1s)
+# --- code retour : 5 ---

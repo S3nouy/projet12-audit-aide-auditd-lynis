@@ -1,0 +1,7 @@
+# Projet 12 — paramètres appliqués à /etc/security/pwquality.conf (AUTH-9262)
+minlen = 12
+minclass = 3
+maxrepeat = 3
+dictcheck = 1
+usercheck = 1
+enforce_for_root

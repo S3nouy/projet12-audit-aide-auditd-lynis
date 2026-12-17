@@ -1,0 +1,18 @@
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully opened-file /etc/passwd using /usr/sbin/useradd
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully opened-file /etc/group using /usr/sbin/useradd
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully opened-file /etc/gshadow using /usr/sbin/useradd
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully opened-file /etc/shadow using /usr/sbin/useradd
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully renamed /etc/passwd+ to /etc/passwd using /usr/sbin/useradd
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully renamed /etc/shadow+ to /etc/shadow using /usr/sbin/useradd
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully renamed /etc/group+ to /etc/group using /usr/sbin/useradd
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully renamed /etc/gshadow+ to /etc/gshadow using /usr/sbin/useradd
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully opened-file /etc/passwd using /usr/sbin/usermod
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully opened-file /etc/shadow using /usr/sbin/usermod
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully renamed /etc/passwd+ to /etc/passwd using /usr/sbin/usermod
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully opened-file /etc/shadow using /usr/sbin/userdel
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully opened-file /etc/group using /usr/sbin/userdel
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully opened-file /etc/gshadow using /usr/sbin/userdel
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully renamed /etc/passwd+ to /etc/passwd using /usr/sbin/userdel
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully renamed /etc/shadow+ to /etc/shadow using /usr/sbin/userdel
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully renamed /etc/group+ to /etc/group using /usr/sbin/userdel
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully renamed /etc/gshadow+ to /etc/gshadow using /usr/sbin/userdel

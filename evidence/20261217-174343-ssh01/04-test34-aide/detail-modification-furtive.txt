@@ -1,0 +1,7 @@
+File: /opt/projet12/surveille/conf.d/connexion.ini
+ Ctime     : 2026-12-17 17:46:23 +0000        | 2026-12-17 17:46:26 +0000
+ Inode     : 404447                           | 404448
+ SHA512    : 4XkNLSfzEsvTnZ6XjriP73wmQjcYyHIG | qv902he5Bas5Rtg8+WpxZ6rt8ENFBiGV
+             e+K/aI588c52ZtPkOcMMPbF6RJRfexsY | l9UI4U8gLcW3sdKfc+JXB28Z2rzQ54r7
+             UXMPaknnMBNaW22M3vTOiw==         | kfrfbPVt9HQyqaq5X4GAIA==
+

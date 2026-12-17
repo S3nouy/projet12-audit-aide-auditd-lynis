@@ -1,0 +1,6 @@
+# Commande  : auditctl -v
+# Horodatage: 2026-12-17T17:45:37+0000
+# Hôte      : ssh01
+# ---------------------------------------------------------------
+auditctl version 4.1.2
+# --- code retour : 0 ---

@@ -1,0 +1,14 @@
+# Commande  : stat -c %A %U:%G %n /var/log/audit /var/log/audit/audit.log /var/lib/projet12 /var/lib/projet12/evidence /var/lib/aide/projet12 /var/lib/aide/projet12/aide.db.gz /etc/aide/aide.conf /etc/audit /etc/audit/auditd.conf
+# Horodatage: 2026-12-17T17:48:42+0000
+# Hôte      : ssh01
+# ---------------------------------------------------------------
+drwx------ root:root /var/log/audit
+-rw------- root:root /var/log/audit/audit.log
+drwx------ root:root /var/lib/projet12
+drwx------ root:root /var/lib/projet12/evidence
+drwx------ root:root /var/lib/aide/projet12
+-rw------- root:root /var/lib/aide/projet12/aide.db.gz
+-rw------- root:root /etc/aide/aide.conf
+drwxr-x--- root:root /etc/audit
+-rw-r----- root:root /etc/audit/auditd.conf
+# --- code retour : 0 ---

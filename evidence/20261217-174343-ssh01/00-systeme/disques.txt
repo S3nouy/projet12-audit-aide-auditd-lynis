@@ -1,0 +1,8 @@
+# Commande  : df -hT -x tmpfs -x devtmpfs
+# Horodatage: 2026-12-17T17:43:54+0000
+# Hôte      : ssh01
+# ---------------------------------------------------------------
+Filesystem                        Type  Size  Used Avail Use% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv ext4  9.8G  3.1G  6.2G  34% /
+/dev/sda2                         ext4  1.8G  101M  1.6G   7% /boot
+# --- code retour : 0 ---

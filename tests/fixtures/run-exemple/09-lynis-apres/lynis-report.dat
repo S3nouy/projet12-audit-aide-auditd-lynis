@@ -1,0 +1,4 @@
+lynis_version=3.0.9
+hardening_index=78
+lynis_tests_done=250
+suggestion[]=BOOT-5122|Set a password on GRUB boot loader|-|-|

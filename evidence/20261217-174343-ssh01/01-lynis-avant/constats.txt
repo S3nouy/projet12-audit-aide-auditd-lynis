@@ -1,0 +1,51 @@
+# Avertissements
+NAME-4210|Found BIND version in banner
+PKGS-7392|Found one or more vulnerable packages.
+
+# Suggestions
+DEB-0280|Install libpam-tmpdir to set $TMP and $TMPDIR for PAM sessions
+DEB-0810|Install apt-listbugs to display a list of critical bugs prior to each APT installation.
+DEB-0811|Install apt-listchanges to display any significant changes prior to any upgrade via APT.
+BOOT-5122|Set a password on GRUB boot loader to prevent altering boot configuration (e.g. boot in single user mode without password)
+BOOT-5180|Determine runlevel and services at startup
+BOOT-5264|Consider hardening system services
+AUTH-9229|Check PAM configuration, add rounds if applicable and expire passwords to encrypt with new values
+AUTH-9230|Configure password hashing rounds in /etc/login.defs
+AUTH-9262|Install a PAM module for password strength testing like pam_cracklib or pam_passwdqc or libpam-passwdqc
+AUTH-9282|When possible set expire dates for all password protected accounts
+AUTH-9286|Configure minimum password age in /etc/login.defs
+AUTH-9286|Configure maximum password age in /etc/login.defs
+AUTH-9328|Default umask in /etc/login.defs could not be found and defaults usually to 022, which could be more strict like 027
+FILE-6310|To decrease the impact of a full /home file system, place /home on a separate partition
+FILE-6310|To decrease the impact of a full /var file system, place /var on a separate partition
+USB-1000|Disable drivers like USB storage when not used, to prevent unauthorized storage or data theft
+NAME-4210|The version in BIND can be masked by defining 'version none' in the configuration file
+NAME-4404|Add the IP name and FQDN to /etc/hosts for proper name resolving
+PKGS-7346|Purge old/removed packages (3 found) with aptitude purge or dpkg --purge command. This will cleanup old configuration files, cron jobs and startup scripts.
+PKGS-7370|Install debsums utility for the verification of packages with known good database.
+PKGS-7392|Update your system with apt-get update, apt-get upgrade, apt-get dist-upgrade and/or unattended-upgrades
+PKGS-7394|Install package apt-show-versions for patch management purposes
+NETW-3200|Determine if protocol 'dccp' is really needed on this system
+NETW-3200|Determine if protocol 'sctp' is really needed on this system
+NETW-3200|Determine if protocol 'rds' is really needed on this system
+NETW-3200|Determine if protocol 'tipc' is really needed on this system
+FIRE-4590|Configure a firewall/packet filter to filter incoming and outgoing traffic
+SSH-7408|Consider hardening SSH configuration
+SSH-7408|Consider hardening SSH configuration
+SSH-7408|Consider hardening SSH configuration
+SSH-7408|Consider hardening SSH configuration
+SSH-7408|Consider hardening SSH configuration
+SSH-7408|Consider hardening SSH configuration
+SSH-7408|Consider hardening SSH configuration
+SSH-7408|Consider hardening SSH configuration
+LOGG-2154|Enable logging to an external logging host for archiving purposes and additional protection
+LOGG-2190|Check what deleted files are still in use and why.
+BANN-7126|Add a legal banner to /etc/issue, to warn unauthorized users
+BANN-7130|Add legal banner to /etc/issue.net, to warn unauthorized users
+ACCT-9622|Enable process accounting
+FINT-4350|Install a file integrity tool to monitor changes to critical and sensitive files
+TOOL-5002|Determine if automation tools are present for system management
+FILE-7524|Consider restricting file permissions
+KRNL-6000|One or more sysctl values differ from the scan profile and could be tweaked
+HRDN-7222|Harden compilers like restricting access to root user only
+HRDN-7230|Harden the system by installing at least one malware scanner, to perform periodic file system scans

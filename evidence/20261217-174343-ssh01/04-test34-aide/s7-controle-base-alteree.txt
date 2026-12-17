@@ -1,0 +1,5 @@
+# Commande  : /usr/local/sbin/projet12-aide-check
+# Horodatage: 2026-12-17T17:46:28+0000
+# Hôte      : ssh01
+# ---------------------------------------------------------------
+# --- code retour : 20 ---

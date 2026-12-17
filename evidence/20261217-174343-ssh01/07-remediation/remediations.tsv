@@ -1,0 +1,14 @@
+remediation	lynis	description	statut	note
+sysctl	KRNL-6000	Paramètres noyau durcis (réseau, ptrace, BPF, dmesg)	PASS	appliquée
+coredump	KRNL-5820	Interdiction des core dumps	PASS	appliquée
+login_defs	AUTH-9230 AUTH-9286 AUTH-9328	Vieillissement des mots de passe, umask 027, coût du hachage	PASS	appliquée
+pwquality	AUTH-9262	Robustesse des mots de passe (pam_pwquality)	PASS	appliquée
+banner	BANN-7126 BANN-7130	Bannière légale (/etc/issue, /etc/issue.net)	PASS	appliquée
+sshd	SSH-7408	Durcissement du service SSH	PASS	appliquée
+modprobe	USB-1000 STRG-1846 NETW-3200	Modules noyau inutiles désactivés	PASS	appliquée
+cron_perms	FILE-7524 SCHD-7704	Permissions restrictives sur cron	PASS	appliquée
+home_perms	HOME-9304	Répertoires personnels en 750 au plus	PASS	appliquée
+accounting	ACCT-9622 ACCT-9626	Comptabilité des processus et statistiques système	PASS	appliquée
+pkg_tools	PKGS-7370 PKGS-7394	Vérification des paquets (debsums, apt-show-versions)	PASS	appliquée
+libpam_tmpdir	DEB-0280	Répertoires temporaires privés par utilisateur	PASS	appliquée
+firewall	FIRE-4590	Pare-feu actif : refus par défaut, SSH autorisé	PASS	appliquée

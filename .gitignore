@@ -1,0 +1,12 @@
+# Vagrant
+.vagrant/
+*.log.tmp
+# Python
+__pycache__/
+*.pyc
+# Éditeurs
+.vscode/
+.idea/
+*.swp
+.DS_Store
+# NB : evidence/ et rapport/ sont VOLONTAIREMENT versionnés (livrables).

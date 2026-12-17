@@ -1,0 +1,24 @@
+# Commande  : bash -c ls -la --time-style=full-iso '/opt/projet12/surveille' '/opt/projet12/surveille/conf.d'; sha256sum '/opt/projet12/surveille'/*.* '/opt/projet12/surveille'/conf.d/*
+# Horodatage: 2026-12-17T17:46:26+0000
+# Hôte      : ssh01
+# ---------------------------------------------------------------
+/opt/projet12/surveille:
+total 24
+drwxr-xr-x 3 root root 4096 2026-12-17 17:46:23.648658554 +0000 .
+drwxr-xr-x 3 root root 4096 2026-12-17 17:45:34.481539194 +0000 ..
+-rw-r--r-- 1 root root  174 2026-12-17 17:46:23.645658545 +0000 application.conf
+drwxr-xr-x 2 root root 4096 2026-12-17 17:46:23.648658554 +0000 conf.d
+-rw-r--r-- 1 root root   44 2026-12-17 17:46:23.648658554 +0000 reference.txt
+-rwxr-x--- 1 root root  159 2026-12-17 17:46:23.647658551 +0000 sauvegarde.sh
+
+/opt/projet12/surveille/conf.d:
+total 12
+drwxr-xr-x 2 root root 4096 2026-12-17 17:46:23.648658554 +0000 .
+drwxr-xr-x 3 root root 4096 2026-12-17 17:46:23.648658554 +0000 ..
+-rw-r----- 1 root root   39 2026-12-17 17:46:23.648658554 +0000 connexion.ini
+da8b52aa289bdcdc2a96bc3e6326c7ea00741ed30ac79ba3a03eb7d29e698cfb  /opt/projet12/surveille/application.conf
+sha256sum: /opt/projet12/surveille/conf.d: Is a directory
+acb6b09841c91e31b774c1614029105b08f9c73b4eb80ff24dc20fb9ff7edcd5  /opt/projet12/surveille/reference.txt
+50cc9cdbb10caeff724e6aa0ea8e10aecf5d34b15ba474b7951ed28827902376  /opt/projet12/surveille/sauvegarde.sh
+85c33b0fe3ecb493da0e3709a7b738e69bbd4eff797a19737ac4aa46a28ca210  /opt/projet12/surveille/conf.d/connexion.ini
+# --- code retour : 1 ---

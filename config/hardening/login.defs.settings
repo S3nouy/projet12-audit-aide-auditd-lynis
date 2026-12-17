@@ -1,0 +1,10 @@
+# Projet 12 — paramètres appliqués à /etc/login.defs (clé valeur)
+# Vieillissement des mots de passe (AUTH-9286) — nouveaux comptes
+PASS_MAX_DAYS 365
+PASS_MIN_DAYS 1
+PASS_WARN_AGE 14
+# Masque de création par défaut plus strict (AUTH-9328)
+UMASK 027
+# Coût du hachage des mots de passe (AUTH-9230)
+SHA_CRYPT_MIN_ROUNDS 5000
+SHA_CRYPT_MAX_ROUNDS 50000

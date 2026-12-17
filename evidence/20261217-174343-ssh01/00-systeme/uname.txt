@@ -1,0 +1,6 @@
+# Commande  : uname -a
+# Horodatage: 2026-12-17T17:43:54+0000
+# Hôte      : ssh01
+# ---------------------------------------------------------------
+Linux ssh01 7.0.0-48-generic #48-Ubuntu SMP PREEMPT_DYNAMIC Wed Dec  2 13:12:37 UTC 2026 x86_64 GNU/Linux
+# --- code retour : 0 ---

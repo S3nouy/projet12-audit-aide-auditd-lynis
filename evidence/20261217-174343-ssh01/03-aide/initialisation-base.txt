@@ -1,0 +1,40 @@
+# Commande  : aide --config /etc/aide/aide.conf --init
+# Horodatage: 2026-12-17T17:46:23+0000
+# Hôte      : ssh01
+# ---------------------------------------------------------------
+WARNING: /etc/aide/aide.conf:23: special characters in group names are DEPRECATED. Update your config and only use alphanumeric characters (A-Za-z0-9) (line: 'P12_CRITIQUE = p+i+n+u+g+s+m+c+acl+xattrs+sha512')
+WARNING: /etc/aide/aide.conf:25: special characters in group names are DEPRECATED. Update your config and only use alphanumeric characters (A-Za-z0-9) (line: 'P12_PERMS    = p+i+n+u+g+acl+xattrs+ftype')
+WARNING: /etc/aide/aide.conf:27: special characters in group names are DEPRECATED. Update your config and only use alphanumeric characters (A-Za-z0-9) (line: 'P12_JOURNAL  = p+u+g+n+S')
+WARNING: /etc/aide/aide.conf:60: Using 'S' attribute is DEPRECATED and will be removed in the release after next. Update your config and use 'growing+s' instead (line: '/var/log/auth.log             P12_JOURNAL')
+Start timestamp: 2026-12-17 17:46:23 +0000 (AIDE 0.19.2)
+AIDE successfully initialized database.
+New AIDE database written to /var/lib/aide/projet12/aide.db.new.gz
+
+Number of entries:	13515
+
+---------------------------------------------------
+The attributes of the (uncompressed) database(s):
+---------------------------------------------------
+
+/var/lib/aide/projet12/aide.db.new.gz
+ SHA256    : jSa+v+97qtfuVyXIIKaPnWP30nyn2p72
+             kHQpQLiBj/4=
+ SHA512    : zsoxEdZZaKd2tQwkyo4GMAD+BkJYuOBu
+             ZIcZjREVP5/3KSegmPM1k4yw28AHcAoj
+             ACUAx8eG24+YgMDtXmcotw==
+ STRIBOG256: JukcbhYCrcV701TgRphC8lu1aMPhuBXe
+             GUjcn959k60=
+ STRIBOG512: wCXum62XCNhufeIWZkwkcR5zvZOG6ZDA
+             ixY0TVKBhTEtnNJx4y5lwS91OyDAhJYc
+             i6uFDk+882lgarebX/kELQ==
+ SHA512/256: bKWNgWUUurGASaN1f6kBdUzPqXQ8s16t
+             s/X5CcWWCf0=
+ SHA3-256  : UV0CuT6JTrRBM8hCbGBEpRbupwavR9Vt
+             MHM4hsLAn7M=
+ SHA3-512  : 5CO0wHhyz6sSsLlU4hqdShpm+YvoO26s
+             6c/RPjobpSlzAb74S1Y8KQJ6jJ34YxEG
+             MKrv/yNJEi7vL6SqJlOd7Q==
+
+
+End timestamp: 2026-12-17 17:46:26 +0000 (run time: 0m 3s)
+# --- code retour : 0 ---

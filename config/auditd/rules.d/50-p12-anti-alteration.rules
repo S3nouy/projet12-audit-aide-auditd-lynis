@@ -1,0 +1,31 @@
+## =============================================================================
+##  Protection de la chaîne d'audit elle-même (anti-altération)
+##  Toute tentative de modifier la traçabilité ou le contrôle d'intégrité
+##  laisse une trace — y compris lorsqu'elle est faite par root.
+## =============================================================================
+## Configuration et règles auditd
+-w /etc/audit/            -p wa -k audit_config
+-w /etc/libaudit.conf     -p wa -k audit_config
+-w /etc/audisp/           -p wa -k audit_config
+
+## Journaux d'audit : lecture ou modification hors du démon auditd
+-w /var/log/audit/        -p wa -k audit_log_tamper
+
+## Outils d'administration de l'audit (désactivation, purge des règles)
+-w /usr/sbin/auditctl     -p x  -k audit_tools
+-w /usr/sbin/auditd       -p x  -k audit_tools
+-w /usr/sbin/augenrules   -p x  -k audit_tools
+-w /usr/sbin/ausearch     -p x  -k audit_tools
+-w /usr/sbin/aureport     -p x  -k audit_tools
+
+## AIDE : configuration, base de référence et binaire
+-w /etc/aide/             -p wa -k aide_config
+-w /var/lib/aide/         -p wa -k aide_db
+-w /usr/bin/aide          -p x  -k aide_exec
+
+## Journaux système
+-w /etc/rsyslog.conf      -p wa -k log_config
+-w /etc/rsyslog.d/        -p wa -k log_config
+-w /etc/systemd/journald.conf   -p wa -k log_config
+-w /etc/systemd/journald.conf.d/ -p wa -k log_config
+-w /etc/logrotate.d/      -p wa -k log_config

@@ -1,0 +1,22 @@
+## =============================================================================
+##  Projet 12 — Configuration de base du sous-système d'audit
+## =============================================================================
+## Supprimer les règles existantes (rechargement propre et reproductible)
+-D
+
+## Tampon noyau : dimensionné pour absorber les rafales d'événements
+-b 8192
+--backlog_wait_time 60000
+
+## Mode d'échec : 1 = message noyau (printk). 2 = panic (production critique).
+-f 1
+
+## Ignorer une règle invalide plutôt que d'abandonner tout le chargement
+## (ex. appel système absent sur une architecture ARM). Les règles réellement
+## chargées sont vérifiées par « ./projet12.sh verify ».
+-i
+
+## Le loginuid (auid) ne peut plus être modifié une fois défini :
+## l'imputabilité d'une action à l'utilisateur d'origine est garantie,
+## même après « sudo » ou « su ».
+--loginuid-immutable

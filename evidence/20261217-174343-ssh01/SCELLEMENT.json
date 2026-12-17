@@ -1,0 +1,8 @@
+{
+  "run_id": "20261217-174343-ssh01",
+  "scelle_le": "2026-12-17T17:48:44+0000",
+  "fichiers": 91,
+  "sha256_manifeste": "187da27e7277ebfda15cc8fc4a791a7d7993302571807fe198438fb50b80e4f6",
+  "attribut_immuable": "oui",
+  "modification_par_root_bloquee": "oui"
+}

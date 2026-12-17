@@ -1,0 +1,84 @@
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:30.860:6159) : proctitle=auditctl -l 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:30.860:6159) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=1195 dev=fc:00 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:30.860:6159) : item=0 name=/usr/sbin/auditctl inode=986 dev=fc:00 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:30.860:6159) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=EXECVE msg=audit(12/17/26 17:46:30.860:6159) : argc=2 a0=auditctl a1=-l 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:30.860:6159) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x5991552693a0 a1=0x5991552698a0 a2=0x59915527b650 a3=0x21 items=2 ppid=43775 pid=63890 auid=ser uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=1 comm=auditctl exe=/usr/sbin/auditctl subj=unconfined key=audit_tools 
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:32.880:6162) : proctitle=ausearch --input-logs -ts 12/17/26 17:46:29 -k identity -i 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:32.880:6162) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=1195 dev=fc:00 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:32.880:6162) : item=0 name=/usr/sbin/ausearch inode=990 dev=fc:00 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:32.880:6162) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=EXECVE msg=audit(12/17/26 17:46:32.880:6162) : argc=8 a0=ausearch a1=--input-logs a2=-ts a3=12/17/26 a4=17:46:29 a5=-k a6=identity a7=-i 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:32.880:6162) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x599155287a70 a1=0x599155288340 a2=0x59915527b650 a3=0x21 items=2 ppid=63895 pid=63898 auid=ser uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=1 comm=ausearch exe=/usr/sbin/ausearch subj=unconfined key=audit_tools 
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:32.889:6164) : proctitle=ausearch --input-logs -ts 12/17/26 17:46:29 -k identity --format text 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:32.889:6164) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=1195 dev=fc:00 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:32.889:6164) : item=0 name=/usr/sbin/ausearch inode=990 dev=fc:00 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:32.889:6164) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=EXECVE msg=audit(12/17/26 17:46:32.889:6164) : argc=9 a0=ausearch a1=--input-logs a2=-ts a3=12/17/26 a4=17:46:29 a5=-k a6=identity a7=--format a8=text 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:32.889:6164) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x5991552885f0 a1=0x599155276ce0 a2=0x59915527b650 a3=0x21 items=2 ppid=63895 pid=63899 auid=ser uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=1 comm=ausearch exe=/usr/sbin/ausearch subj=unconfined key=audit_tools 
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:32.917:6169) : proctitle=ausearch --input-logs -ts 12/17/26 17:46:29 -k scope -i 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:32.917:6169) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=1195 dev=fc:00 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:32.917:6169) : item=0 name=/usr/sbin/ausearch inode=990 dev=fc:00 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:32.917:6169) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=EXECVE msg=audit(12/17/26 17:46:32.917:6169) : argc=8 a0=ausearch a1=--input-logs a2=-ts a3=12/17/26 a4=17:46:29 a5=-k a6=scope a7=-i 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:32.917:6169) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x59915528a170 a1=0x5991552869f0 a2=0x59915527b650 a3=0x21 items=2 ppid=63904 pid=63907 auid=ser uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=1 comm=ausearch exe=/usr/sbin/ausearch subj=unconfined key=audit_tools 
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:32.924:6171) : proctitle=ausearch --input-logs -ts 12/17/26 17:46:29 -k scope --format text 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:32.924:6171) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=1195 dev=fc:00 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:32.924:6171) : item=0 name=/usr/sbin/ausearch inode=990 dev=fc:00 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:32.924:6171) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=EXECVE msg=audit(12/17/26 17:46:32.924:6171) : argc=9 a0=ausearch a1=--input-logs a2=-ts a3=12/17/26 a4=17:46:29 a5=-k a6=scope a7=--format a8=text 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:32.924:6171) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x599155288a50 a1=0x5991552792c0 a2=0x59915527b650 a3=0x21 items=2 ppid=63904 pid=63908 auid=ser uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=1 comm=ausearch exe=/usr/sbin/ausearch subj=unconfined key=audit_tools 
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:32.950:6176) : proctitle=ausearch --input-logs -ts 12/17/26 17:46:29 -k p12_access_denied -i 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:32.950:6176) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=1195 dev=fc:00 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:32.950:6176) : item=0 name=/usr/sbin/ausearch inode=990 dev=fc:00 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:32.950:6176) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=EXECVE msg=audit(12/17/26 17:46:32.950:6176) : argc=8 a0=ausearch a1=--input-logs a2=-ts a3=12/17/26 a4=17:46:29 a5=-k a6=p12_access_denied a7=-i 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:32.950:6176) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x599155289640 a1=0x5991552897e0 a2=0x59915527b650 a3=0x21 items=2 ppid=63913 pid=63916 auid=ser uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=1 comm=ausearch exe=/usr/sbin/ausearch subj=unconfined key=audit_tools 
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:32.957:6178) : proctitle=ausearch --input-logs -ts 12/17/26 17:46:29 -k p12_access_denied --format text 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:32.957:6178) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=1195 dev=fc:00 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:32.957:6178) : item=0 name=/usr/sbin/ausearch inode=990 dev=fc:00 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:32.957:6178) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=EXECVE msg=audit(12/17/26 17:46:32.957:6178) : argc=9 a0=ausearch a1=--input-logs a2=-ts a3=12/17/26 a4=17:46:29 a5=-k a6=p12_access_denied a7=--format a8=text 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:32.957:6178) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x599155287010 a1=0x59915527a750 a2=0x59915527b650 a3=0x21 items=2 ppid=63913 pid=63917 auid=ser uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=1 comm=ausearch exe=/usr/sbin/ausearch subj=unconfined key=audit_tools 
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:32.983:6183) : proctitle=ausearch --input-logs -ts 12/17/26 17:46:29 -k priv_cmd -i 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:32.983:6183) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=1195 dev=fc:00 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:32.983:6183) : item=0 name=/usr/sbin/ausearch inode=990 dev=fc:00 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:32.983:6183) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=EXECVE msg=audit(12/17/26 17:46:32.983:6183) : argc=8 a0=ausearch a1=--input-logs a2=-ts a3=12/17/26 a4=17:46:29 a5=-k a6=priv_cmd a7=-i 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:32.983:6183) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x59915528c180 a1=0x599155289960 a2=0x59915527b650 a3=0x21 items=2 ppid=63922 pid=63925 auid=ser uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=1 comm=ausearch exe=/usr/sbin/ausearch subj=unconfined key=audit_tools 
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:32.990:6185) : proctitle=ausearch --input-logs -ts 12/17/26 17:46:29 -k priv_cmd --format text 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:32.990:6185) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=1195 dev=fc:00 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:32.990:6185) : item=0 name=/usr/sbin/ausearch inode=990 dev=fc:00 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:32.990:6185) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=EXECVE msg=audit(12/17/26 17:46:32.990:6185) : argc=9 a0=ausearch a1=--input-logs a2=-ts a3=12/17/26 a4=17:46:29 a5=-k a6=priv_cmd a7=--format a8=text 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:32.990:6185) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x5991552854b0 a1=0x59915527a750 a2=0x59915527b650 a3=0x21 items=2 ppid=63922 pid=63926 auid=ser uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=1 comm=ausearch exe=/usr/sbin/ausearch subj=unconfined key=audit_tools 
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:33.017:6190) : proctitle=ausearch --input-logs -ts 12/17/26 17:46:29 -k p12_watch -i 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:33.017:6190) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=1195 dev=fc:00 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:33.017:6190) : item=0 name=/usr/sbin/ausearch inode=990 dev=fc:00 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:33.017:6190) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=EXECVE msg=audit(12/17/26 17:46:33.017:6190) : argc=8 a0=ausearch a1=--input-logs a2=-ts a3=12/17/26 a4=17:46:29 a5=-k a6=p12_watch a7=-i 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:33.017:6190) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x59915528a130 a1=0x599155279020 a2=0x59915527b650 a3=0x21 items=2 ppid=63931 pid=63934 auid=ser uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=1 comm=ausearch exe=/usr/sbin/ausearch subj=unconfined key=audit_tools 
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:33.024:6192) : proctitle=ausearch --input-logs -ts 12/17/26 17:46:29 -k p12_watch --format text 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:33.024:6192) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=1195 dev=fc:00 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:33.024:6192) : item=0 name=/usr/sbin/ausearch inode=990 dev=fc:00 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:33.024:6192) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=EXECVE msg=audit(12/17/26 17:46:33.024:6192) : argc=9 a0=ausearch a1=--input-logs a2=-ts a3=12/17/26 a4=17:46:29 a5=-k a6=p12_watch a7=--format a8=text 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:33.024:6192) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x599155286480 a1=0x599155276ce0 a2=0x59915527b650 a3=0x21 items=2 ppid=63931 pid=63935 auid=ser uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=1 comm=ausearch exe=/usr/sbin/ausearch subj=unconfined key=audit_tools 
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:33.051:6197) : proctitle=ausearch --input-logs -ts 12/17/26 17:46:29 -k audit_tools -i 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:33.051:6197) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=1195 dev=fc:00 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:33.051:6197) : item=0 name=/usr/sbin/ausearch inode=990 dev=fc:00 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:33.051:6197) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=EXECVE msg=audit(12/17/26 17:46:33.051:6197) : argc=8 a0=ausearch a1=--input-logs a2=-ts a3=12/17/26 a4=17:46:29 a5=-k a6=audit_tools a7=-i 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:33.051:6197) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x59915528bd20 a1=0x59915528b0d0 a2=0x59915527b650 a3=0x21 items=2 ppid=63940 pid=63943 auid=ser uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=1 comm=ausearch exe=/usr/sbin/ausearch subj=unconfined key=audit_tools 

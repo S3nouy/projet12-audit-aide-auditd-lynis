@@ -1,0 +1,187 @@
+# Commande  : aide --config /etc/aide/aide.conf --update
+# Horodatage: 2026-12-17T17:46:33+0000
+# Hôte      : ssh01
+# ---------------------------------------------------------------
+WARNING: /etc/aide/aide.conf:23: special characters in group names are DEPRECATED. Update your config and only use alphanumeric characters (A-Za-z0-9) (line: 'P12_CRITIQUE = p+i+n+u+g+s+m+c+acl+xattrs+sha512')
+WARNING: /etc/aide/aide.conf:25: special characters in group names are DEPRECATED. Update your config and only use alphanumeric characters (A-Za-z0-9) (line: 'P12_PERMS    = p+i+n+u+g+acl+xattrs+ftype')
+WARNING: /etc/aide/aide.conf:27: special characters in group names are DEPRECATED. Update your config and only use alphanumeric characters (A-Za-z0-9) (line: 'P12_JOURNAL  = p+u+g+n+S')
+WARNING: /etc/aide/aide.conf:60: Using 'S' attribute is DEPRECATED and will be removed in the release after next. Update your config and use 'growing+s' instead (line: '/var/log/auth.log             P12_JOURNAL')
+Start timestamp: 2026-12-17 17:46:33 +0000 (AIDE 0.19.2)
+AIDE found differences between database and filesystem!!
+New AIDE database written to /var/lib/aide/projet12/aide.db.new.gz
+
+Summary:
+  Total number of entries:	13519
+  Added entries:		0
+  Removed entries:		0
+  Changed entries:		16
+
+---------------------------------------------------
+Changed entries:
+---------------------------------------------------
+
+d > ... mc.. ..    : /etc
+f = ... mci....    : /etc/group
+f > ... mc..H..    : /etc/group-
+f = ... mci....    : /etc/gshadow
+f > ... mc..H..    : /etc/gshadow-
+f = ... mci....    : /etc/passwd
+f > ... mc..H..    : /etc/passwd-
+f = ... mci....    : /etc/shadow
+f > ... mc..H..    : /etc/shadow-
+f = ... mci....    : /etc/subgid
+f > ... mc..H..    : /etc/subgid-
+f = ... mci....    : /etc/subuid
+f > ... mc..H..    : /etc/subuid-
+d = ... mc.. ..    : /etc/sudoers.d
+f > ... mc..H..    : /opt/projet12/surveille/application.conf
+f = ... .c.....    : /opt/projet12/surveille/reference.txt
+
+---------------------------------------------------
+Detailed information about changes:
+---------------------------------------------------
+
+Directory: /etc
+ Size      : 4096                             | 12288
+ Mtime     : 2026-12-17 17:46:20 +0000        | 2026-12-17 17:46:30 +0000
+ Ctime     : 2026-12-17 17:46:20 +0000        | 2026-12-17 17:46:30 +0000
+
+File: /etc/group
+ Mtime     : 2026-12-17 17:46:13 +0000        | 2026-12-17 17:46:30 +0000
+ Ctime     : 2026-12-17 17:46:13 +0000        | 2026-12-17 17:46:30 +0000
+ Inode     : 526578                           | 526577
+
+File: /etc/group-
+ Size      : 924                              | 963
+ Mtime     : 2026-12-17 17:46:13 +0000        | 2026-12-17 17:46:30 +0000
+ Ctime     : 2026-12-17 17:46:13 +0000        | 2026-12-17 17:46:30 +0000
+ SHA512    : 815SO2tv2U+14EYHOVaSu8vzZyLruxjk | DNLjCT+pwVnImm8O9YNeLeWedqDeAB/r
+             kYupMuU6hbw3bdpid/JDp4ZDNxeZbo6j | 9h5vV+Behs9OMW2BpKsimuRV/tVXeRy/
+             wYog+dcZruhzAjyjkUTDlg==         | JnQ4XlN8wDkU0G1sPU48NQ==
+
+File: /etc/gshadow
+ Mtime     : 2026-12-17 17:46:13 +0000        | 2026-12-17 17:46:30 +0000
+ Ctime     : 2026-12-17 17:46:13 +0000        | 2026-12-17 17:46:30 +0000
+ Inode     : 526569                           | 526570
+
+File: /etc/gshadow-
+ Size      : 778                              | 810
+ Mtime     : 2026-12-17 17:46:13 +0000        | 2026-12-17 17:46:30 +0000
+ Ctime     : 2026-12-17 17:46:13 +0000        | 2026-12-17 17:46:30 +0000
+ SHA512    : gCkZsUoYOh+c7NI7oPnwc8jOIriG5d+R | +gabqXjYqp99EXTS/mSDFWUNhL/JvVk3
+             W7ZQaaGHs/7BOborLQ+wvvTK2ENgYRt5 | 1YQAsZ3WKLExxdij6GSJakieZG58NGqP
+             EbUJa10Cs0Ob2drd4HIBAg==         | JEhyXf3nhcXtQYJnkmimUw==
+
+File: /etc/passwd
+ Mtime     : 2026-12-17 17:46:13 +0000        | 2026-12-17 17:46:30 +0000
+ Ctime     : 2026-12-17 17:46:13 +0000        | 2026-12-17 17:46:30 +0000
+ Inode     : 526577                           | 526597
+
+File: /etc/passwd-
+ Size      : 2119                             | 2233
+ Mtime     : 2026-12-17 17:46:13 +0000        | 2026-12-17 17:46:30 +0000
+ Ctime     : 2026-12-17 17:46:13 +0000        | 2026-12-17 17:46:30 +0000
+ SHA512    : EFhYsc96wXET2UQYkHHjfEv4wSxJIRcK | T7vhsEGOrMs8v9p9qP2pYdFZMzeWqApX
+             48B7OBifL6xVl3tfH3ysDWLh8K2LVKz9 | EgUgEa9qEjezuBXNlugkphobbzRkq2k4
+             7d28KAmhfDCFWOwjUaSm7A==         | dZB6R2RafJbymo4uvqBQ8g==
+
+File: /etc/shadow
+ Mtime     : 2026-12-17 17:46:13 +0000        | 2026-12-17 17:46:30 +0000
+ Ctime     : 2026-12-17 17:46:13 +0000        | 2026-12-17 17:46:30 +0000
+ Inode     : 526570                           | 525990
+
+File: /etc/shadow-
+ Size      : 1206                             | 1264
+ Mtime     : 2026-12-17 17:46:11 +0000        | 2026-12-17 17:46:30 +0000
+ Ctime     : 2026-12-17 17:46:13 +0000        | 2026-12-17 17:46:30 +0000
+ SHA512    : sDrL5qVoqInbgeqTVydbq7/igw544Oe1 | EyyQQE8jvSuwMyyTHzqvBOnw5UiKwkBH
+             BueFxS9wTj/VqJF947MMSyMWzQURLTfb | UMtRsAafnTctHxmXS/4WSVto9HxhCGbT
+             ygvy0Ok6D/ZGWkK+0+AnKQ==         | olprX7xx67NLxbh+78bj7Q==
+
+File: /etc/subgid
+ Mtime     : 2026-12-08 22:09:50 +0000        | 2026-12-17 17:46:30 +0000
+ Ctime     : 2026-12-08 22:09:50 +0000        | 2026-12-17 17:46:30 +0000
+ Inode     : 525990                           | 526569
+
+File: /etc/subgid-
+ Size      : 79                               | 83
+ Mtime     : 2026-12-08 22:09:28 +0000        | 2026-12-17 17:46:30 +0000
+ Ctime     : 2026-12-08 22:09:50 +0000        | 2026-12-17 17:46:30 +0000
+ SHA512    : MlYTbPtcBgbO/YBFE7b0NYEpJxpTn7DP | 7dSHM+w9+izfh0fTsgh8hV4RTdRVhheh
+             U3IitWhzIiAs/LVxh4aGkVWmn8m/40qP | LDw9OwGlTnHEicIXBGJ3LAgnD8J9L2As
+             JrrLtaag6VJDfnmQmhuX+w==         | vLcwiDxVMuVm8KmOKvdecw==
+
+File: /etc/subuid
+ Mtime     : 2026-12-08 22:09:50 +0000        | 2026-12-17 17:46:30 +0000
+ Ctime     : 2026-12-08 22:09:50 +0000        | 2026-12-17 17:46:30 +0000
+ Inode     : 526273                           | 526578
+
+File: /etc/subuid-
+ Size      : 79                               | 83
+ Mtime     : 2026-12-08 22:09:28 +0000        | 2026-12-17 17:46:30 +0000
+ Ctime     : 2026-12-08 22:09:50 +0000        | 2026-12-17 17:46:30 +0000
+ SHA512    : MlYTbPtcBgbO/YBFE7b0NYEpJxpTn7DP | 7dSHM+w9+izfh0fTsgh8hV4RTdRVhheh
+             U3IitWhzIiAs/LVxh4aGkVWmn8m/40qP | LDw9OwGlTnHEicIXBGJ3LAgnD8J9L2As
+             JrrLtaag6VJDfnmQmhuX+w==         | vLcwiDxVMuVm8KmOKvdecw==
+
+Directory: /etc/sudoers.d
+ Mtime     : 2026-08-26 04:46:13 +0000        | 2026-12-17 17:46:30 +0000
+ Ctime     : 2026-12-08 19:49:45 +0000        | 2026-12-17 17:46:30 +0000
+
+File: /opt/projet12/surveille/application.conf
+ Size      : 174                              | 246
+ Mtime     : 2026-12-17 17:46:28 +0000        | 2026-12-17 17:46:30 +0000
+ Ctime     : 2026-12-17 17:46:28 +0000        | 2026-12-17 17:46:30 +0000
+ SHA512    : pAJTg+5DQKvVBnHIas2Pffsd9kiDfISU | 0JTd1FYSvCleZG3zLfSzbCJf6lX8nGxP
+             Hj8ffFS+fX0XNn3/b4m75XU7+6cN/+IM | xRPZbjAYVPxomxMVwkVIg+yg9+FTASb0
+             lAl5hGjZiLqvfWYSlp4ovA==         | aLfBPR+N9gw7S6p22Eb9zg==
+
+File: /opt/projet12/surveille/reference.txt
+ Ctime     : 2026-12-17 17:46:28 +0000        | 2026-12-17 17:46:30 +0000
+
+
+---------------------------------------------------
+The attributes of the (uncompressed) database(s):
+---------------------------------------------------
+
+/var/lib/aide/projet12/aide.db.gz
+ SHA256    : KZkhxL1JBHrt6d28kT4gtUufjp3w0IEF
+             OmxiybSuAb4=
+ SHA512    : DzoanYEsr4DUZb3rpbD2FyU6dEWH+dJo
+             j4YrNv7EfVcCAqJYsCpR6fPDJl2u8/5G
+             APOVQbiKcjzOoEZpbpGo9A==
+ STRIBOG256: V9mZ0WQLRVUjsvsWgqNA4rGRI35unYcH
+             glc1uwnwBMM=
+ STRIBOG512: U9JDqh/kZcQEkd6KSxa7RbdK2IpkBoOP
+             KHsOKtoYhaTsU3oJ3YEUqBeWcXvnpVd5
+             3U83CmPQwFEzXPQwDKcbAg==
+ SHA512/256: 3k9o3asya4oLS58UxhUijOhFj0pX9xIH
+             iU/l1C6lau4=
+ SHA3-256  : hbEn6YY6MQymD+ozbBmksZ555KDRz1at
+             CLtzpMYJzVw=
+ SHA3-512  : GJHtO3R+H1nM59nrMPVbgZDAhzKxoX92
+             QOD9Mjcn3kHuFpZFfdJxi+oZoKp4AsGt
+             JidwkGWmppUXFdyLAAxo8g==
+
+/var/lib/aide/projet12/aide.db.new.gz
+ SHA256    : 3wMgS9g8Z2R0vmLBhwLitxmKSuuxMLS0
+             vcp+oxADUfc=
+ SHA512    : l8tDTmZP75a0Is3691M6FvLE5wMQaWq1
+             21df4gE++L8OHzTOGNKMoXNtk46T2hy1
+             ahozvX6wvXpBDOMO65/FmQ==
+ STRIBOG256: 6+wJE0jT2TTrwSKDSn1iup40xW96vEV3
+             iCTAAN58bis=
+ STRIBOG512: IFRNpUke43MMgs9cSmWo0PxQqoKqn9i/
+             1vqZEnHZo8lqbdYyaxlZ+W/R2w+YgeH3
+             Vg7aUc/9/7+Jp4hFQmpKsA==
+ SHA512/256: SHLU3bAqqRKt4VHM3A7yWHiAHkfhGHxV
+             KagyTI1x7qc=
+ SHA3-256  : qGcKPVjz3uMWapXfpBQqxNG/y8ORZWFW
+             p7YoH9kuLts=
+ SHA3-512  : DjmTH/f/Qf5tquDIFnS2d4uuLYLdHM7r
+             /nUH/2JGPxEqIscyxZKHh1YbwKCP8KBH
+             dMEC1EWMTH8n3gb0W7a43g==
+
+
+End timestamp: 2026-12-17 17:46:34 +0000 (run time: 0m 1s)
+# --- code retour : 4 ---

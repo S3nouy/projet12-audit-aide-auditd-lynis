@@ -1,0 +1,69 @@
+identifiant;decision;justification;remediation
+ACCT-9622;CORRIGÉ;Comptabilité des processus activée (paquet acct).;accounting
+ACCT-9626;CORRIGÉ;Collecte sysstat activée.;accounting
+ACCT-9628;CORRIGÉ;auditd déployé et actif (objet même du projet).;auditd
+ACCT-9630;CORRIGÉ;Jeu de règles auditd complet déployé (CIS + anti-altération).;auditd
+AUTH-9229;À PLANIFIER;Méthode de hachage des mots de passe : yescrypt par défaut (robuste). Les comptes hachés avec un ancien algorithme seront re-hachés au prochain changement de mot de passe.;
+AUTH-9230;CORRIGÉ;Coût du hachage des mots de passe défini dans login.defs.;login_defs
+AUTH-9262;CORRIGÉ;pam_pwquality installé et paramétré (12 caractères, 3 classes).;pwquality
+AUTH-9282;CONTEXTUEL;Comptes existants authentifiés par clé SSH (compte vagrant / cloud) : l'expiration d'un mot de passe inutilisé n'apporte pas de gain. Appliquer chage aux comptes à mot de passe en production.;
+AUTH-9284;À ANALYSER;Comptes verrouillés détectés : vérifier qu'il s'agit bien de comptes système ou désactivés volontairement.;
+AUTH-9286;CORRIGÉ;PASS_MAX_DAYS / PASS_MIN_DAYS définis pour les nouveaux comptes.;login_defs
+AUTH-9328;CORRIGÉ;UMASK 027 dans login.defs.;login_defs
+BANN-7126;CORRIGÉ;Bannière légale dans /etc/issue.;banner
+BANN-7130;CORRIGÉ;Bannière légale dans /etc/issue.net (affichée par SSH).;banner
+BOOT-5122;À PLANIFIER;Mot de passe GRUB recommandé en production ; non appliqué en laboratoire (risque de blocage au démarrage, console de l'hyperviseur sous contrôle).;
+BOOT-5180;CONTEXTUEL;Test informatif (niveau d'exécution) : systemd utilise des cibles, pas de runlevels SysV.;
+BOOT-5264;À PLANIFIER;Durcissement des unités systemd (systemd-analyze security) : travail service par service, hors périmètre du test.;
+CRYP-7902;À ANALYSER;Vérifier la date d'expiration des certificats signalés.;
+CRYP-8004;CONTEXTUEL;Machine virtuelle sans générateur matériel exposé ; l'entropie est fournie par le noyau (jitter entropy).;
+DEB-0280;CORRIGÉ;libpam-tmpdir installé.;libpam_tmpdir
+DEB-0510;CONTEXTUEL;apt-listbugs propre à Debian (non disponible sur Ubuntu).;
+DEB-0810;CONTEXTUEL;apt-listbugs propre à Debian (non disponible sur Ubuntu).;
+DEB-0811;À PLANIFIER;apt-listchanges utile pour la revue des mises à jour en production.;
+DEB-0831;CONTEXTUEL;needrestart : utile en production, sans effet sur l'objet de l'audit.;
+DEB-0880;À PLANIFIER;fail2ban recommandé si SSH est exposé à Internet ; le laboratoire est isolé.;
+FILE-6310;CONTEXTUEL;Partitions séparées (/home, /tmp, /var) définies à l'installation ; recommandées en production (montage nodev,nosuid,noexec).;
+FILE-7524;CORRIGÉ;Permissions de fichiers sensibles (cron) restreintes.;cron_perms
+FINT-4310;CORRIGÉ;Configuration AIDE présente à l'emplacement standard et valide (aide --config-check).;aide
+FINT-4316;CORRIGÉ;Base de référence AIDE présente, non vide et scellée (SHA-512).;aide
+FINT-4350;CORRIGÉ;AIDE déployé avec base de référence scellée (objet même du projet).;aide
+FINT-4402;CORRIGÉ;Empreintes SHA-512 configurées dans AIDE.;aide
+FIRE-4512;CORRIGÉ;Règles de pare-feu actives (ufw).;firewall
+FIRE-4513;CONTEXTUEL;Règles de pare-feu inutilisées générées par ufw (chaînes par défaut).;
+FIRE-4590;CORRIGÉ;Pare-feu ufw actif : refus par défaut en entrée, SSH autorisé.;firewall
+HOME-9304;CORRIGÉ;Répertoires personnels ramenés à 750 au plus.;home_perms
+HOME-9306;À ANALYSER;Vérifier que chaque répertoire personnel appartient bien à son utilisateur (comptes créés par l'image cloud).;
+HRDN-7222;À PLANIFIER;Restreindre l'accès aux compilateurs en production ; nécessaire en laboratoire (compilation d'outils).;
+HRDN-7230;À PLANIFIER;Scanner de logiciels malveillants (rkhunter, ClamAV) complémentaire d'AIDE.;
+KRNL-5788;CONTEXTUEL;Lien /vmlinuz absent : propre aux images cloud, sans incidence sécurité.;
+KRNL-5820;CORRIGÉ;Core dumps interdits (limits.d + systemd-coredump).;coredump
+KRNL-5830;À PLANIFIER;Redémarrage requis après mise à jour du noyau ; à planifier dans une fenêtre de maintenance.;
+KRNL-6000;CORRIGÉ;Paramètres sysctl durcis (réseau, ptrace, BPF, dmesg).;sysctl
+LOGG-2130;CONTEXTUEL;Aucun démon syslog dans un conteneur ; sur la VM, rsyslog est actif et journald persistant.;
+LOGG-2138;CONTEXTUEL;Messages noyau collectés par journald (pas de klogd distinct sur les systèmes systemd).;
+LOGG-2154;À PLANIFIER;Centralisation des journaux (rsyslog/SIEM) : traitée dans le Projet 13 (audit global).;
+LOGG-2190;CONTEXTUEL;Fichiers supprimés encore ouverts : journaux en rotation, comportement normal.;
+LYNIS;CONTEXTUEL;Version Lynis de la distribution : choix de reproductibilité (paquet signé).;
+MACF-6208;À ANALYSER;Vérifier les profils AppArmor non chargés ou en mode complain.;
+MAIL-8818;CONTEXTUEL;Pas de serveur SMTP exposé sur la machine auditée.;
+MAIL-8820;CONTEXTUEL;Serveur de messagerie local installé comme dépendance (alertes) ; non exposé sur le réseau.;
+NAME-4028;CONTEXTUEL;Pas de domaine DNS en laboratoire.;
+NAME-4210;CONTEXTUEL;Pas de serveur DNS cache dédié : la résolution locale est assurée par systemd-resolved.;
+NAME-4404;CONTEXTUEL;Nom d'hôte résolu par systemd-resolved / nss-myhostname ; une entrée /etc/hosts est facultative en laboratoire.;
+NETW-2705;CONTEXTUEL;Un seul résolveur DNS (résolveur local systemd-resolved) en laboratoire.;
+NETW-3200;CORRIGÉ;Protocoles réseau peu courants désactivés (dccp, sctp, rds, tipc).;modprobe
+PKGS-7346;À PLANIFIER;Purge des paquets désinstallés (dpkg --purge) lors de la maintenance.;
+PKGS-7370;CORRIGÉ;debsums installé (vérification de l'intégrité des paquets).;pkg_tools
+PKGS-7392;À PLANIFIER;Mises à jour de sécurité disponibles : à appliquer (non faites ici pour garder un audit reproductible).;
+PKGS-7394;CORRIGÉ;apt-show-versions installé.;pkg_tools
+PKGS-7420;À PLANIFIER;unattended-upgrades recommandé pour les correctifs de sécurité.;
+SCHD-7704;CORRIGÉ;Permissions des tâches planifiées restreintes.;cron_perms
+SSH-7408;CORRIGÉ;sshd durci (racine interdite, transferts désactivés, journalisation VERBOSE). Changement de port et désactivation des mots de passe laissés au contexte (voir rapport).;sshd
+SSH-7440;À PLANIFIER;Restreindre les comptes autorisés (AllowGroups) selon l'annuaire de l'organisation.;
+STRG-1846;CORRIGÉ;Pilote FireWire désactivé.;modprobe
+TIME-3185;CONTEXTUEL;Synchronisation par systemd-timesyncd suffisante en laboratoire.;
+TOOL-5002;CONTEXTUEL;Pas d'outil de gestion de configuration requis pour une machine de laboratoire.;
+TOOL-5190;CONTEXTUEL;IDS/IPS réseau traité dans le Projet 11 (pfSense/Suricata).;
+USB-1000;CORRIGÉ;Stockage USB désactivé.;modprobe
+USB-3000;CONTEXTUEL;USBGuard sans objet sur une machine virtuelle sans port USB exposé.;

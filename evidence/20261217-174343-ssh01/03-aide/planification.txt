@@ -1,0 +1,10 @@
+# Commande  : systemctl list-timers projet12-aide-check.timer --no-pager
+# Horodatage: 2026-12-17T17:46:26+0000
+# Hôte      : ssh01
+# ---------------------------------------------------------------
+NEXT                        LEFT LAST PASSED UNIT                      ACTIVATES
+Fri 2026-12-18 03:40:57 UTC   9h -         - projet12-aide-check.timer projet12-aide-check.service
+
+1 timers listed.
+Pass --all to see loaded but inactive timers, too.
+# --- code retour : 0 ---

@@ -1,0 +1,3 @@
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully opened-file /etc/sudoers.d/p12-test using bash
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully changed-file-permissions-of /etc/sudoers.d/p12-test to 0440 using /usr/lib/cargo/bin/coreutils/chmod
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully deleted /etc/sudoers.d/p12-test using /usr/bin/gnurm

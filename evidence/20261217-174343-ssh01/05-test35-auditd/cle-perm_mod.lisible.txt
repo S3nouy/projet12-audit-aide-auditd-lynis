@@ -1,0 +1,56 @@
+On ssh01 at 17:46:29 12/17/26 ser, acting as root, successfully changed-file-ownership-of /var/lib/aide/projet12/aide.db.gz to root using /usr/lib/cargo/bin/coreutils/chown
+On ssh01 at 17:46:29 12/17/26 ser, acting as root, successfully changed-file-permissions-of /var/lib/aide/projet12/aide.db.gz to 0600 using /usr/lib/cargo/bin/coreutils/chmod
+On ssh01 at 17:46:29 12/17/26 ser, acting as root, successfully changed-file-permissions-of /var/lib/aide/projet12/aide.db.gz.sha512 to 0600 using /usr/lib/cargo/bin/coreutils/chmod
+On ssh01 at 17:46:29 12/17/26 ser, acting as root, successfully changed-file-permissions-of /var/lib/aide/projet12/journal-des-mises-a-jour.log to 0600 using /usr/lib/cargo/bin/coreutils/chmod
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully changed-file-ownership-of to 0x0 using /usr/sbin/useradd
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully changed-file-permissions-of /home/ser/projet12-audit-aide-auditd-lynis/(null) to 0644 using /usr/sbin/useradd
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully changed-file-ownership-of to 0x0 using /usr/sbin/useradd
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully changed-file-permissions-of /home/ser/projet12-audit-aide-auditd-lynis/(null) to 0644 using /usr/sbin/useradd
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully changed-file-ownership-of to 0x0 using /usr/sbin/useradd
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully changed-file-permissions-of /home/ser/projet12-audit-aide-auditd-lynis/(null) to 0640 using /usr/sbin/useradd
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully changed-file-ownership-of to 0x0 using /usr/sbin/useradd
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully changed-file-permissions-of /home/ser/projet12-audit-aide-auditd-lynis/(null) to 0640 using /usr/sbin/useradd
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully changed-file-ownership-of to 0x0 using /usr/sbin/useradd
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully changed-file-permissions-of /home/ser/projet12-audit-aide-auditd-lynis/(null) to 0644 using /usr/sbin/useradd
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully changed-file-ownership-of to 0x0 using /usr/sbin/useradd
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully changed-file-permissions-of /home/ser/projet12-audit-aide-auditd-lynis/(null) to 0644 using /usr/sbin/useradd
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully changed-file-ownership-of to 0x0 using /usr/sbin/useradd
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully changed-file-permissions-of /home/ser/projet12-audit-aide-auditd-lynis/(null) to 0640 using /usr/sbin/useradd
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully changed-file-ownership-of to 0x0 using /usr/sbin/useradd
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully changed-file-permissions-of /home/ser/projet12-audit-aide-auditd-lynis/(null) to 0640 using /usr/sbin/useradd
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully changed-file-ownership-of to 0x0 using /usr/sbin/useradd
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully changed-file-permissions-of /home/ser/projet12-audit-aide-auditd-lynis/(null) to 0644 using /usr/sbin/useradd
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully changed-file-ownership-of to 0x0 using /usr/sbin/useradd
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully changed-file-permissions-of /home/ser/projet12-audit-aide-auditd-lynis/(null) to 0644 using /usr/sbin/useradd
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully changed-file-ownership-of to 0x0 using /usr/sbin/useradd
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully changed-file-permissions-of /home/ser/projet12-audit-aide-auditd-lynis/(null) to 0644 using /usr/sbin/useradd
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully changed-file-ownership-of to 0x0 using /usr/sbin/useradd
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully changed-file-permissions-of /home/ser/projet12-audit-aide-auditd-lynis/(null) to 0644 using /usr/sbin/useradd
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully changed-file-ownership-of to 0x0 using /usr/sbin/usermod
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully changed-file-permissions-of /home/ser/projet12-audit-aide-auditd-lynis/(null) to 0644 using /usr/sbin/usermod
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully changed-file-ownership-of to 0x0 using /usr/sbin/usermod
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully changed-file-permissions-of /home/ser/projet12-audit-aide-auditd-lynis/(null) to 0644 using /usr/sbin/usermod
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully changed-file-ownership-of to 0x0 using /usr/sbin/userdel
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully changed-file-permissions-of /home/ser/projet12-audit-aide-auditd-lynis/(null) to 0644 using /usr/sbin/userdel
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully changed-file-ownership-of to 0x0 using /usr/sbin/userdel
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully changed-file-permissions-of /home/ser/projet12-audit-aide-auditd-lynis/(null) to 0644 using /usr/sbin/userdel
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully changed-file-ownership-of to 0x0 using /usr/sbin/userdel
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully changed-file-permissions-of /home/ser/projet12-audit-aide-auditd-lynis/(null) to 0640 using /usr/sbin/userdel
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully changed-file-ownership-of to 0x0 using /usr/sbin/userdel
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully changed-file-permissions-of /home/ser/projet12-audit-aide-auditd-lynis/(null) to 0640 using /usr/sbin/userdel
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully changed-file-ownership-of to 0x0 using /usr/sbin/userdel
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully changed-file-permissions-of /home/ser/projet12-audit-aide-auditd-lynis/(null) to 0644 using /usr/sbin/userdel
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully changed-file-ownership-of to 0x0 using /usr/sbin/userdel
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully changed-file-permissions-of /home/ser/projet12-audit-aide-auditd-lynis/(null) to 0644 using /usr/sbin/userdel
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully changed-file-ownership-of to 0x0 using /usr/sbin/userdel
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully changed-file-permissions-of /home/ser/projet12-audit-aide-auditd-lynis/(null) to 0640 using /usr/sbin/userdel
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully changed-file-ownership-of to 0x0 using /usr/sbin/userdel
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully changed-file-permissions-of /home/ser/projet12-audit-aide-auditd-lynis/(null) to 0640 using /usr/sbin/userdel
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully changed-file-ownership-of to 0x0 using /usr/sbin/userdel
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully changed-file-permissions-of /home/ser/projet12-audit-aide-auditd-lynis/(null) to 0644 using /usr/sbin/userdel
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully changed-file-ownership-of to 0x0 using /usr/sbin/userdel
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully changed-file-permissions-of /home/ser/projet12-audit-aide-auditd-lynis/(null) to 0644 using /usr/sbin/userdel
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully changed-file-ownership-of to 0x0 using /usr/sbin/userdel
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully changed-file-permissions-of /home/ser/projet12-audit-aide-auditd-lynis/(null) to 0644 using /usr/sbin/userdel
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully changed-file-ownership-of to 0x0 using /usr/sbin/userdel
+On ssh01 at 17:46:30 12/17/26 ser, acting as root, successfully changed-file-permissions-of /home/ser/projet12-audit-aide-auditd-lynis/(null) to 0644 using /usr/sbin/userdel

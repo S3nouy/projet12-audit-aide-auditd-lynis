@@ -1,0 +1,7 @@
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:30.833:6150) : proctitle=sudo -n true 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:30.833:6150) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=1195 dev=fc:00 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:30.833:6150) : item=0 name=/usr/bin/sudo inode=1004 dev=fc:00 mode=file,suid,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:30.833:6150) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=EXECVE msg=audit(12/17/26 17:46:30.833:6150) : argc=3 a0=sudo a1=-n a2=true 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:30.833:6150) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd9253aee0 a1=0x7ffd9253b5d8 a2=0x7ffd9253b5f8 a3=0x191 items=2 ppid=63882 pid=63883 auid=ser uid=p12_auditeur gid=p12_auditeur euid=root suid=root fsuid=root egid=p12_auditeur sgid=p12_auditeur fsgid=p12_auditeur tty=pts0 ses=1 comm=sudo exe=/usr/lib/cargo/bin/sudo subj=unconfined key=priv_cmd 

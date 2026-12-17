@@ -1,0 +1,15 @@
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:30.846:6154) : proctitle=bash /home/ser/projet12-audit-aide-auditd-lynis/projet12.sh __suite auditd 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:30.846:6154) : item=0 name=/opt/projet12/surveille/application.conf inode=404449 dev=fc:00 mode=file,644 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:30.846:6154) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:30.846:6154) : arch=x86_64 syscall=openat success=yes exit=3 a0=AT_FDCWD a1=0x599155269d90 a2=O_WRONLY|O_CREAT|O_APPEND a3=0x1b6 items=1 ppid=2380 pid=43775 auid=ser uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=1 comm=bash exe=/usr/bin/bash subj=unconfined key=p12_watch 
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:30.852:6156) : proctitle=chmod 0600 /opt/projet12/surveille/reference.txt 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:30.852:6156) : item=0 name=/opt/projet12/surveille/reference.txt inode=404445 dev=fc:00 mode=file,644 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:30.852:6156) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:30.852:6156) : arch=x86_64 syscall=chmod success=yes exit=0 a0=0x7ffdabd8a5e8 a1=0600 a2=0x26 a3=0x0 items=1 ppid=43775 pid=63887 auid=ser uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=1 comm=chmod exe=/usr/lib/cargo/bin/coreutils/chmod subj=unconfined key=p12_watch 
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:30.855:6157) : proctitle=chmod 0644 /opt/projet12/surveille/reference.txt 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:30.855:6157) : item=0 name=/opt/projet12/surveille/reference.txt inode=404445 dev=fc:00 mode=file,600 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:30.855:6157) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:30.855:6157) : arch=x86_64 syscall=chmod success=yes exit=0 a0=0x7ffca3e896f8 a1=0644 a2=0x26 a3=0x0 items=1 ppid=43775 pid=63888 auid=ser uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=1 comm=chmod exe=/usr/lib/cargo/bin/coreutils/chmod subj=unconfined key=p12_watch 

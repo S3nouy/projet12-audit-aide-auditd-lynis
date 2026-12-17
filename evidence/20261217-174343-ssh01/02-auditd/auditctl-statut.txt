@@ -1,0 +1,15 @@
+# Commande  : auditctl -s
+# Horodatage: 2026-12-17T17:45:37+0000
+# Hôte      : ssh01
+# ---------------------------------------------------------------
+enabled 1
+failure 1
+pid 43650
+rate_limit 0
+backlog_limit 8192
+lost 0
+backlog 0
+backlog_wait_time 60000
+backlog_wait_time_actual 0
+loginuid_immutable 1 locked
+# --- code retour : 0 ---

@@ -1,0 +1,19 @@
+fichier	detecte_par_aide	evenements_auditd	premier_evenement
+/etc	oui	26	On ssh01 at 17:46:35 12/17/26 ser, acting as root, successfully deleted /etc/passwd.64026 using /usr/sbin/useradd
+/etc/cron.d	oui	2	On ssh01 at 17:46:35 12/17/26 ser, acting as root, successfully opened-file /etc/cron.d/svc-maint using bash
+/etc/cron.d/svc-maint	oui	2	On ssh01 at 17:46:35 12/17/26 ser, acting as root, successfully opened-file /etc/cron.d/svc-maint using bash
+/etc/group	oui	4	On ssh01 at 17:46:35 12/17/26 ser, acting as root, successfully deleted /etc/group.64026 using /usr/sbin/useradd
+/etc/group-	oui	0	—
+/etc/gshadow	oui	4	On ssh01 at 17:46:35 12/17/26 ser, acting as root, successfully deleted /etc/gshadow.64026 using /usr/sbin/useradd
+/etc/gshadow-	oui	0	—
+/etc/passwd	oui	4	On ssh01 at 17:46:35 12/17/26 ser, acting as root, successfully deleted /etc/passwd.64026 using /usr/sbin/useradd
+/etc/passwd-	oui	0	—
+/etc/shadow	oui	4	On ssh01 at 17:46:35 12/17/26 ser, acting as root, successfully deleted /etc/shadow.64026 using /usr/sbin/useradd
+/etc/shadow-	oui	0	—
+/etc/subgid	oui	3	On ssh01 at 17:46:35 12/17/26 ser, acting as root, successfully deleted /etc/subgid.64026 using /usr/sbin/useradd
+/etc/subgid-	oui	0	—
+/etc/subuid	oui	3	On ssh01 at 17:46:35 12/17/26 ser, acting as root, successfully deleted /etc/subuid.64026 using /usr/sbin/useradd
+/etc/subuid-	oui	0	—
+/etc/sudoers.d	oui	2	On ssh01 at 17:46:35 12/17/26 ser, acting as root, successfully opened-file /etc/sudoers.d/90-svc-maint using bash
+/etc/sudoers.d/90-svc-maint	oui	2	On ssh01 at 17:46:35 12/17/26 ser, acting as root, successfully opened-file /etc/sudoers.d/90-svc-maint using bash
+/opt/projet12/surveille/sauvegarde.sh	oui	1	On ssh01 at 17:46:35 12/17/26 ser, acting as root, successfully opened-file /opt/projet12/surveille/sauvegarde.sh using bash

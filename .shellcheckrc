@@ -1,0 +1,4 @@
+# SC2016 : expressions volontairement littérales (awk, dpkg-query)
+# SC2015 : « A && B || C » utilisé sciemment pour des messages informatifs
+disable=SC2016,SC2015
+external-sources=true

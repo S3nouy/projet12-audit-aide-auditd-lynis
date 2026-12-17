@@ -1,0 +1,8 @@
+# Commande  : getent group sudo adm root wheel
+# Horodatage: 2026-12-17T17:43:54+0000
+# Hôte      : ssh01
+# ---------------------------------------------------------------
+sudo:x:27:ser
+adm:x:4:syslog,ser
+root:x:0:
+# --- code retour : 2 ---

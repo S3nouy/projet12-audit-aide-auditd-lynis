@@ -1,0 +1,542 @@
+# Commande  : aide --config /etc/aide/aide.conf --check
+# Horodatage: 2026-12-17T17:47:00+0000
+# Hôte      : ssh01
+# ---------------------------------------------------------------
+WARNING: /etc/aide/aide.conf:23: special characters in group names are DEPRECATED. Update your config and only use alphanumeric characters (A-Za-z0-9) (line: 'P12_CRITIQUE = p+i+n+u+g+s+m+c+acl+xattrs+sha512')
+WARNING: /etc/aide/aide.conf:25: special characters in group names are DEPRECATED. Update your config and only use alphanumeric characters (A-Za-z0-9) (line: 'P12_PERMS    = p+i+n+u+g+acl+xattrs+ftype')
+WARNING: /etc/aide/aide.conf:27: special characters in group names are DEPRECATED. Update your config and only use alphanumeric characters (A-Za-z0-9) (line: 'P12_JOURNAL  = p+u+g+n+S')
+WARNING: /etc/aide/aide.conf:60: Using 'S' attribute is DEPRECATED and will be removed in the release after next. Update your config and use 'growing+s' instead (line: '/var/log/auth.log             P12_JOURNAL')
+Start timestamp: 2026-12-17 17:47:00 +0000 (AIDE 0.19.2)
+AIDE found differences between database and filesystem!!
+
+Summary:
+  Total number of entries:	13586
+  Added entries:		67
+  Removed entries:		0
+  Changed entries:		62
+
+---------------------------------------------------
+Added entries:
+---------------------------------------------------
+
+d++++++++++++++++++: /etc/acct
+d++++++++++++++++++: /etc/acct/hooks.d
+f++++++++++++++++++: /etc/apt/apt.conf.d/20apt-show-versions
+d++++++++++++++++++: /etc/cracklib
+f++++++++++++++++++: /etc/cracklib/cracklib.conf
+f++++++++++++++++++: /etc/cron.daily/apt-show-versions
+f++++++++++++++++++: /etc/cron.daily/debsums
+f++++++++++++++++++: /etc/cron.monthly/acct
+f++++++++++++++++++: /etc/cron.monthly/debsums
+f++++++++++++++++++: /etc/cron.weekly/debsums
+f++++++++++++++++++: /etc/default/acct
+f++++++++++++++++++: /etc/default/debsums
+f++++++++++++++++++: /etc/init.d/acct
+d++++++++++++++++++: /etc/logcheck/ignore.d.paranoid
+f++++++++++++++++++: /etc/logcheck/ignore.d.paranoid/cracklib-runtime
+f++++++++++++++++++: /etc/logrotate.d/acct
+f++++++++++++++++++: /etc/modprobe.d/60-projet12.conf
+l++++++++++++++++++: /etc/rc0.d/K01acct
+l++++++++++++++++++: /etc/rc1.d/K01acct
+l++++++++++++++++++: /etc/rc2.d/S01acct
+l++++++++++++++++++: /etc/rc3.d/S01acct
+l++++++++++++++++++: /etc/rc4.d/S01acct
+l++++++++++++++++++: /etc/rc5.d/S01acct
+l++++++++++++++++++: /etc/rc6.d/K01acct
+f++++++++++++++++++: /etc/security/limits.d/60-projet12.conf
+f++++++++++++++++++: /etc/security/pwquality.conf
+f++++++++++++++++++: /etc/ssh/sshd_config.d/01-projet12.conf
+f++++++++++++++++++: /etc/sysctl.d/60-projet12-hardening.conf
+d++++++++++++++++++: /etc/systemd/coredump.conf.d
+f++++++++++++++++++: /etc/systemd/coredump.conf.d/60-projet12.conf
+l++++++++++++++++++: /etc/systemd/system/multi-user.target.wants/acct.service
+l++++++++++++++++++: /etc/systemd/system/timers.target.wants/acct-monthly-report.timer
+l++++++++++++++++++: /etc/systemd/system/timers.target.wants/apt-show-versions.timer
+f++++++++++++++++++: /usr/bin/ac
+f++++++++++++++++++: /usr/bin/apt-show-versions
+l++++++++++++++++++: /usr/bin/bunzip2
+l++++++++++++++++++: /usr/bin/bzcat
+l++++++++++++++++++: /usr/bin/bzcmp
+f++++++++++++++++++: /usr/bin/bzdiff
+l++++++++++++++++++: /usr/bin/bzegrep
+f++++++++++++++++++: /usr/bin/bzexe
+l++++++++++++++++++: /usr/bin/bzfgrep
+f++++++++++++++++++: /usr/bin/bzgrep
+f++++++++++++++++++: /usr/bin/bzip2
+f++++++++++++++++++: /usr/bin/bzip2recover
+l++++++++++++++++++: /usr/bin/bzless
+f++++++++++++++++++: /usr/bin/bzmore
+f++++++++++++++++++: /usr/bin/debsums
+f++++++++++++++++++: /usr/bin/lastcomm
+f++++++++++++++++++: /usr/bin/rdebsums
+f++++++++++++++++++: /usr/lib/systemd/system/acct-monthly-report.service
+f++++++++++++++++++: /usr/lib/systemd/system/acct-monthly-report.timer
+f++++++++++++++++++: /usr/lib/systemd/system/acct.service
+f++++++++++++++++++: /usr/lib/systemd/system/apt-show-versions.service
+f++++++++++++++++++: /usr/lib/systemd/system/apt-show-versions.timer
+f++++++++++++++++++: /usr/lib/x86_64-linux-gnu/security/pam_pwquality.so
+f++++++++++++++++++: /usr/lib/x86_64-linux-gnu/security/pam_tmpdir.so
+f++++++++++++++++++: /usr/sbin/accton
+f++++++++++++++++++: /usr/sbin/cracklib-check
+f++++++++++++++++++: /usr/sbin/cracklib-format
+f++++++++++++++++++: /usr/sbin/cracklib-packer
+f++++++++++++++++++: /usr/sbin/cracklib-unpacker
+f++++++++++++++++++: /usr/sbin/create-cracklib-dict
+f++++++++++++++++++: /usr/sbin/dump-acct
+f++++++++++++++++++: /usr/sbin/dump-utmp
+f++++++++++++++++++: /usr/sbin/sa
+f++++++++++++++++++: /usr/sbin/update-cracklib
+
+---------------------------------------------------
+Changed entries:
+---------------------------------------------------
+
+d = ... mc.n ..    : /etc
+d = ... mc.. ..    : /etc/alternatives
+d = ... mc.. ..    : /etc/apt/apt.conf.d
+d = p.. .c.. A.    : /etc/cron.d
+d = p.. mc.. A.    : /etc/cron.daily
+d = p.. .c.. A.    : /etc/cron.hourly
+d = p.. mc.. A.    : /etc/cron.monthly
+d = p.. mc.. A.    : /etc/cron.weekly
+f = p.. .c...A.    : /etc/crontab
+d = ... mc.. ..    : /etc/default
+f = ... mci....    : /etc/default/sysstat
+f = ... mc.....    : /etc/default/ufw
+d = ... mc.. ..    : /etc/dpkg
+d = ... mc.. ..    : /etc/init.d
+f > ... mc..H..    : /etc/issue
+f > ... mc..H..    : /etc/issue.net
+d = ... mc.n ..    : /etc/logcheck
+f > ... mc..H..    : /etc/login.defs
+d = ... mc.. ..    : /etc/logrotate.d
+d = ... mc.. ..    : /etc/modprobe.d
+d = ... mc.. ..    : /etc/pam.d
+f = ... mci....    : /etc/pam.d/common-account
+f = ... mci....    : /etc/pam.d/common-auth
+f > ... mci.H..    : /etc/pam.d/common-password
+f > ... mci.H..    : /etc/pam.d/common-session
+f > ... mci.H..    : /etc/pam.d/common-session-noninteractive
+d = ... mc.. ..    : /etc/rc0.d
+d = ... mc.. ..    : /etc/rc1.d
+d = ... mc.. ..    : /etc/rc2.d
+d = ... mc.. ..    : /etc/rc3.d
+d = ... mc.. ..    : /etc/rc4.d
+d = ... mc.. ..    : /etc/rc5.d
+d = ... mc.. ..    : /etc/rc6.d
+d = ... mc.. ..    : /etc/security
+d = ... mc.. ..    : /etc/security/limits.d
+d = ... mc.. ..    : /etc/ssh/sshd_config.d
+d = ... mc.. ..    : /etc/sysctl.d
+d = ... mc.n ..    : /etc/systemd
+d = ... mc.. ..    : /etc/systemd/system/multi-user.target.wants
+d = ... mc.. ..    : /etc/systemd/system/timers.target.wants
+f = ... mc.....    : /etc/ufw/after.rules
+f = ... mc.....    : /etc/ufw/after6.rules
+f > ... mc..H..    : /etc/ufw/ufw.conf
+f > ... mc..H..    : /etc/ufw/user.rules
+f > ... mc..H..    : /etc/ufw/user6.rules
+d = ... mc.. ..    : /usr/bin
+f = ... mci.H..    : /usr/bin/dpkg
+f = ... mci.H..    : /usr/bin/dpkg-deb
+f = ... mci.H..    : /usr/bin/dpkg-divert
+f = ... mci....    : /usr/bin/dpkg-maintscript-helper
+f = ... mci.H..    : /usr/bin/dpkg-query
+f = ... mci.H..    : /usr/bin/dpkg-realpath
+f = ... mci.H..    : /usr/bin/dpkg-split
+f = ... mci.H..    : /usr/bin/dpkg-statoverride
+f = ... mci.H..    : /usr/bin/dpkg-trigger
+f = ... mci.H..    : /usr/bin/update-alternatives
+d = ... mc.. ..    : /usr/lib/systemd/system
+f = ... .ci....    : /usr/lib/systemd/system/dpkg-db-backup.service
+f = ... .ci....    : /usr/lib/systemd/system/dpkg-db-backup.timer
+d = ... mc.. ..    : /usr/lib/x86_64-linux-gnu/security
+d = ... mc.. ..    : /usr/sbin
+f = ... mci.H..    : /usr/sbin/start-stop-daemon
+
+---------------------------------------------------
+Detailed information about changes:
+---------------------------------------------------
+
+Directory: /etc
+ Mtime     : 2026-12-17 17:46:39 +0000        | 2026-12-17 17:46:45 +0000
+ Ctime     : 2026-12-17 17:46:39 +0000        | 2026-12-17 17:46:45 +0000
+ Linkcount : 121                              | 123
+
+Directory: /etc/alternatives
+ Mtime     : 2026-12-17 17:46:19 +0000        | 2026-12-17 17:46:51 +0000
+ Ctime     : 2026-12-17 17:46:19 +0000        | 2026-12-17 17:46:51 +0000
+
+Directory: /etc/apt/apt.conf.d
+ Mtime     : 2026-12-08 19:54:55 +0000        | 2026-12-17 17:46:51 +0000
+ Ctime     : 2026-12-08 19:54:55 +0000        | 2026-12-17 17:46:51 +0000
+
+Directory: /etc/cron.d
+ Perm      : drwxr-xr-x                       | drwx------
+ Ctime     : 2026-12-17 17:46:39 +0000        | 2026-12-17 17:46:44 +0000
+ ACL       : A: user::rwx                     | A: user::rwx
+             A: group::r-x                    | A: group::---
+             A: other::r-x                    | A: other::---
+
+Directory: /etc/cron.daily
+ Perm      : drwxr-xr-x                       | drwx------
+ Mtime     : 2026-12-17 17:46:10 +0000        | 2026-12-17 17:46:55 +0000
+ Ctime     : 2026-12-17 17:46:10 +0000        | 2026-12-17 17:46:55 +0000
+ ACL       : A: user::rwx                     | A: user::rwx
+             A: group::r-x                    | A: group::---
+             A: other::r-x                    | A: other::---
+
+Directory: /etc/cron.hourly
+ Perm      : drwxr-xr-x                       | drwx------
+ Ctime     : 2026-12-08 19:49:45 +0000        | 2026-12-17 17:46:44 +0000
+ ACL       : A: user::rwx                     | A: user::rwx
+             A: group::r-x                    | A: group::---
+             A: other::r-x                    | A: other::---
+
+Directory: /etc/cron.monthly
+ Perm      : drwxr-xr-x                       | drwx------
+ Mtime     : 2026-08-26 05:01:42 +0000        | 2026-12-17 17:46:55 +0000
+ Ctime     : 2026-12-08 19:49:45 +0000        | 2026-12-17 17:46:55 +0000
+ ACL       : A: user::rwx                     | A: user::rwx
+             A: group::r-x                    | A: group::---
+             A: other::r-x                    | A: other::---
+
+Directory: /etc/cron.weekly
+ Perm      : drwxr-xr-x                       | drwx------
+ Mtime     : 2026-08-26 05:01:42 +0000        | 2026-12-17 17:46:55 +0000
+ Ctime     : 2026-12-08 19:49:45 +0000        | 2026-12-17 17:46:55 +0000
+ ACL       : A: user::rwx                     | A: user::rwx
+             A: group::r-x                    | A: group::---
+             A: other::r-x                    | A: other::---
+
+File: /etc/crontab
+ Perm      : -rw-r--r--                       | -rw-------
+ Ctime     : 2026-12-08 19:49:45 +0000        | 2026-12-17 17:46:44 +0000
+ ACL       : A: user::rw-                     | A: user::rw-
+             A: group::r--                    | A: group::---
+             A: other::r--                    | A: other::---
+
+Directory: /etc/default
+ Mtime     : 2026-12-17 17:45:40 +0000        | 2026-12-17 17:46:55 +0000
+ Ctime     : 2026-12-17 17:45:40 +0000        | 2026-12-17 17:46:55 +0000
+
+File: /etc/default/sysstat
+ Mtime     : 2026-08-26 04:51:16 +0000        | 2026-12-17 17:46:47 +0000
+ Ctime     : 2026-12-08 19:49:45 +0000        | 2026-12-17 17:46:47 +0000
+ Inode     : 525667                           | 526617
+
+File: /etc/default/ufw
+ Mtime     : 2025-12-06 11:04:40 +0000        | 2026-12-17 17:47:00 +0000
+ Ctime     : 2026-12-08 19:49:45 +0000        | 2026-12-17 17:47:00 +0000
+
+Directory: /etc/dpkg
+ Mtime     : 2026-08-26 04:45:27 +0000        | 2026-12-17 17:46:51 +0000
+ Ctime     : 2026-12-08 19:49:45 +0000        | 2026-12-17 17:46:51 +0000
+
+Directory: /etc/init.d
+ Mtime     : 2026-12-17 17:46:12 +0000        | 2026-12-17 17:46:45 +0000
+ Ctime     : 2026-12-17 17:46:12 +0000        | 2026-12-17 17:46:45 +0000
+
+File: /etc/issue
+ Size      : 26                               | 727
+ Mtime     : 2026-08-24 10:33:48 +0000        | 2026-12-17 17:46:44 +0000
+ Ctime     : 2026-12-08 19:49:45 +0000        | 2026-12-17 17:46:44 +0000
+ SHA512    : KKs8trTkY+TES1yNyUWAjoxHyR49MrOu | zJ6TPHK5A2+9k/+4jZkOXiyWsNt0XwWG
+             EazoDqErHzspA22JqUW8BtsPVKOYtmg2 | xVeW1rqRu/b+x415Y00XI1Y9fl/NhIIA
+             w0KMgan9ZCEQrfw/CSJDRQ==         | w5PbfDjxIghCT8gVx8RYXQ==
+
+File: /etc/issue.net
+ Size      : 19                               | 727
+ Mtime     : 2026-08-24 10:33:48 +0000        | 2026-12-17 17:46:44 +0000
+ Ctime     : 2026-12-08 19:49:45 +0000        | 2026-12-17 17:46:44 +0000
+ SHA512    : eFMeGBnOB0Gs8VbzZbm20S30LTdgF6dB | zJ6TPHK5A2+9k/+4jZkOXiyWsNt0XwWG
+             xLPkunjkXGCLMYGvzF9FMnAbgwhgDnkH | xVeW1rqRu/b+x415Y00XI1Y9fl/NhIIA
+             t309es70/xTgL9i+TzbZ5Q==         | w5PbfDjxIghCT8gVx8RYXQ==
+
+Directory: /etc/logcheck
+ Mtime     : 2026-08-26 04:46:38 +0000        | 2026-12-17 17:46:42 +0000
+ Ctime     : 2026-12-08 19:49:45 +0000        | 2026-12-17 17:46:42 +0000
+ Linkcount : 4                                | 5
+
+File: /etc/login.defs
+ Size      : 5939                             | 6001
+ Mtime     : 2026-02-02 20:45:24 +0000        | 2026-12-17 17:46:40 +0000
+ Ctime     : 2026-12-08 19:49:45 +0000        | 2026-12-17 17:46:40 +0000
+ SHA512    : fH/3lKns1eOvfJErztGFvD1Q7R7tjXV1 | wb0tow1a6orMw1OIaSvS+VKmw08HpNxG
+             w+aAGM2pxnsAUKGPMpOXa4xxlj1MUuh6 | CfB7fuyFytWjDPu4W1E+ztbJDFyKDH7m
+             QT8cL7qZfjQv2h2+3YI8LA==         | DFgDmtyHPRFM6fDSEy7AsA==
+
+Directory: /etc/logrotate.d
+ Mtime     : 2026-12-11 13:54:19 +0000        | 2026-12-17 17:46:51 +0000
+ Ctime     : 2026-12-11 13:54:19 +0000        | 2026-12-17 17:46:51 +0000
+
+Directory: /etc/modprobe.d
+ Mtime     : 2026-08-26 04:46:53 +0000        | 2026-12-17 17:46:44 +0000
+ Ctime     : 2026-12-08 19:49:45 +0000        | 2026-12-17 17:46:44 +0000
+
+Directory: /etc/pam.d
+ Mtime     : 2026-12-08 19:54:29 +0000        | 2026-12-17 17:46:58 +0000
+ Ctime     : 2026-12-08 19:54:29 +0000        | 2026-12-17 17:46:58 +0000
+
+File: /etc/pam.d/common-account
+ Mtime     : 2026-12-08 19:54:16 +0000        | 2026-12-17 17:46:58 +0000
+ Ctime     : 2026-12-08 19:54:16 +0000        | 2026-12-17 17:46:58 +0000
+ Inode     : 525820                           | 526600
+
+File: /etc/pam.d/common-auth
+ Mtime     : 2026-12-08 19:54:16 +0000        | 2026-12-17 17:46:58 +0000
+ Ctime     : 2026-12-08 19:54:16 +0000        | 2026-12-17 17:46:58 +0000
+ Inode     : 526015                           | 526624
+
+File: /etc/pam.d/common-password
+ Size      : 1620                             | 1693
+ Mtime     : 2026-12-08 19:54:16 +0000        | 2026-12-17 17:46:58 +0000
+ Ctime     : 2026-12-08 19:54:16 +0000        | 2026-12-17 17:46:58 +0000
+ Inode     : 525819                           | 526015
+ SHA512    : EKnuNvusqVEmBdtn720hz1W0cQO6kp8K | 3E0pN7lRdpfc6ZUGdyxhm+N111se37qu
+             VLWmHqJnDHLgT1KSWyX6zE7R2UTEhm1q | HWABgAH6qVu+g/u/vdSVwO3C2cNQ6pA7
+             N/O6oOejXbMx1TREvgpydA==         | LrziavzledgmlRcXat+nfQ==
+
+File: /etc/pam.d/common-session
+ Size      : 1427                             | 1459
+ Mtime     : 2026-12-08 19:54:16 +0000        | 2026-12-17 17:46:58 +0000
+ Ctime     : 2026-12-08 19:54:16 +0000        | 2026-12-17 17:46:58 +0000
+ Inode     : 525821                           | 525820
+ SHA512    : 256BcdlHs5t8cEjIIZsg3GEwBh8+tl+K | UMYROYpwNFYlnzTUS2bUY2aaIHdV3Hvp
+             K7Fe62Hxph+SSSDugcf70RuFiV2TlBEH | ZN25Xx4dqhE5qOMIRqTh5Edxjpo3q5k1
+             2uiFnTu6KAUhKgY6ZR54rg==         | 3+JpqU1K7HJRQo94H8wIlQ==
+
+File: /etc/pam.d/common-session-noninteractive
+ Size      : 1435                             | 1467
+ Mtime     : 2026-12-08 19:54:16 +0000        | 2026-12-17 17:46:58 +0000
+ Ctime     : 2026-12-08 19:54:16 +0000        | 2026-12-17 17:46:58 +0000
+ Inode     : 525822                           | 525819
+ SHA512    : fUqzPFYv7qPARB3HB/NGeBNIN650VBDx | VxaqUr6J6tnRGfPAOxejLfijb+k66hHG
+             k/4tZF8uxdvu0yjQDQfwk8TjtEZiHh6l | gXFxhspgNbueHCQKg416DH3zGvtg1ZtT
+             rqUQy32c0S1QbbTTQPIwfw==         | IdbVb8iw0E8b/Juks/l9Xg==
+
+Directory: /etc/rc0.d
+ Mtime     : 2026-12-17 17:46:13 +0000        | 2026-12-17 17:46:45 +0000
+ Ctime     : 2026-12-17 17:46:13 +0000        | 2026-12-17 17:46:45 +0000
+
+Directory: /etc/rc1.d
+ Mtime     : 2026-12-17 17:46:13 +0000        | 2026-12-17 17:46:45 +0000
+ Ctime     : 2026-12-17 17:46:13 +0000        | 2026-12-17 17:46:45 +0000
+
+Directory: /etc/rc2.d
+ Mtime     : 2026-12-17 17:46:13 +0000        | 2026-12-17 17:46:45 +0000
+ Ctime     : 2026-12-17 17:46:13 +0000        | 2026-12-17 17:46:45 +0000
+
+Directory: /etc/rc3.d
+ Mtime     : 2026-12-17 17:46:13 +0000        | 2026-12-17 17:46:45 +0000
+ Ctime     : 2026-12-17 17:46:13 +0000        | 2026-12-17 17:46:45 +0000
+
+Directory: /etc/rc4.d
+ Mtime     : 2026-12-17 17:46:13 +0000        | 2026-12-17 17:46:45 +0000
+ Ctime     : 2026-12-17 17:46:13 +0000        | 2026-12-17 17:46:45 +0000
+
+Directory: /etc/rc5.d
+ Mtime     : 2026-12-17 17:46:13 +0000        | 2026-12-17 17:46:45 +0000
+ Ctime     : 2026-12-17 17:46:13 +0000        | 2026-12-17 17:46:45 +0000
+
+Directory: /etc/rc6.d
+ Mtime     : 2026-12-17 17:46:13 +0000        | 2026-12-17 17:46:45 +0000
+ Ctime     : 2026-12-17 17:46:13 +0000        | 2026-12-17 17:46:45 +0000
+
+Directory: /etc/security
+ Mtime     : 2026-12-08 19:54:16 +0000        | 2026-12-17 17:46:42 +0000
+ Ctime     : 2026-12-08 19:54:16 +0000        | 2026-12-17 17:46:42 +0000
+
+Directory: /etc/security/limits.d
+ Mtime     : 2026-08-26 04:46:13 +0000        | 2026-12-17 17:46:40 +0000
+ Ctime     : 2026-12-08 19:49:45 +0000        | 2026-12-17 17:46:40 +0000
+
+Directory: /etc/ssh/sshd_config.d
+ Mtime     : 2026-12-08 21:32:38 +0000        | 2026-12-17 17:46:44 +0000
+ Ctime     : 2026-12-08 21:32:38 +0000        | 2026-12-17 17:46:44 +0000
+
+Directory: /etc/sysctl.d
+ Mtime     : 2026-08-26 04:45:49 +0000        | 2026-12-17 17:46:40 +0000
+ Ctime     : 2026-12-08 19:49:45 +0000        | 2026-12-17 17:46:40 +0000
+
+Directory: /etc/systemd
+ Mtime     : 2026-12-17 17:45:35 +0000        | 2026-12-17 17:46:40 +0000
+ Ctime     : 2026-12-17 17:45:35 +0000        | 2026-12-17 17:46:40 +0000
+ Linkcount : 7                                | 8
+
+Directory: /etc/systemd/system/multi-user.target.wants
+ Mtime     : 2026-12-17 17:46:13 +0000        | 2026-12-17 17:46:45 +0000
+ Ctime     : 2026-12-17 17:46:13 +0000        | 2026-12-17 17:46:45 +0000
+
+Directory: /etc/systemd/system/timers.target.wants
+ Mtime     : 2026-12-17 17:46:26 +0000        | 2026-12-17 17:46:55 +0000
+ Ctime     : 2026-12-17 17:46:26 +0000        | 2026-12-17 17:46:55 +0000
+
+File: /etc/ufw/after.rules
+ Mtime     : 2025-12-06 11:04:40 +0000        | 2026-12-17 17:47:00 +0000
+ Ctime     : 2026-12-08 19:49:45 +0000        | 2026-12-17 17:47:00 +0000
+
+File: /etc/ufw/after6.rules
+ Mtime     : 2025-12-06 11:04:40 +0000        | 2026-12-17 17:47:00 +0000
+ Ctime     : 2026-12-08 19:49:45 +0000        | 2026-12-17 17:47:00 +0000
+
+File: /etc/ufw/ufw.conf
+ Size      : 312                              | 313
+ Mtime     : 2026-08-26 04:51:19 +0000        | 2026-12-17 17:47:00 +0000
+ Ctime     : 2026-12-08 19:49:45 +0000        | 2026-12-17 17:47:00 +0000
+ SHA512    : 67Jzy07oNwTA/kppBUA+q6hdqC/hOpyD | mub7CSvYcKzDLsKwLpaPhVVV11T0Ve86
+             MvApHZuZe42WiyY+cswY564Zvyt/j2Mq | H9T+5V9+2pcb6RFZ9SiWXxTfwPng9K/o
+             zWkrWdifD351qvgQ/gylkQ==         | WWrginUnb2b6up42P8smuA==
+
+File: /etc/ufw/user.rules
+ Size      : 307                              | 1415
+ Mtime     : 2026-08-26 04:51:19 +0000        | 2026-12-17 17:47:00 +0000
+ Ctime     : 2026-12-08 19:49:45 +0000        | 2026-12-17 17:47:00 +0000
+ SHA512    : Uuj66XgtSTzk+fKt7qzhjclqll+jxp3q | rv0HXC4ujHrYdnK7qr1quB7Fxh08cqTZ
+             vk9z+P6jamObQc9t8WSqXh/pTQ5SpJgZ | SdFdAcPew41zTX4kMFzJcjTcXm7IIPah
+             nD0VD9n0uytZK9m3QGYVGA==         | L8zaszMokKx79+AAIYDGuA==
+
+File: /etc/ufw/user6.rules
+ Size      : 107                              | 1430
+ Mtime     : 2026-08-26 04:51:19 +0000        | 2026-12-17 17:47:00 +0000
+ Ctime     : 2026-12-08 19:49:45 +0000        | 2026-12-17 17:47:00 +0000
+ SHA512    : K2y4kQ6cN4VCFsIZ9LwT2avejigFNU+J | 7cWFY00QdhhE8ZFHoRnlLjTVkog0NXSU
+             Lwga4lnOG8ph5ulNbK/iVLgxrZH0DViT | akaQds5YxmsPSf/1NAusBwNZsmsvBgbs
+             Sr0gJ3SpND6ihuzf6CpGEg==         | AW4rfukoh8Vl33kXpNqtDg==
+
+Directory: /usr/bin
+ Mtime     : 2026-12-17 17:46:19 +0000        | 2026-12-17 17:46:51 +0000
+ Ctime     : 2026-12-17 17:46:19 +0000        | 2026-12-17 17:46:51 +0000
+
+File: /usr/bin/dpkg
+ Mtime     : 2026-03-31 14:52:44 +0000        | 2026-11-27 14:35:19 +0000
+ Ctime     : 2026-12-08 19:49:46 +0000        | 2026-12-17 17:46:51 +0000
+ Inode     : 454                              | 3825
+ SHA512    : /NjoesoD5f14ySM1sYL1p54ks+zQaxr+ | 26QMoj+jz/JCMJp093yavbeoNKOIuKCm
+             jB6ku2jqvTk0laSRd+eHmkRtWO8Jok5o | hg3OmF/YPP/0dKHo59XkD8Om7QtVLRAG
+             7f5iY+5yaKTUtNfAppCNBQ==         | G5PjCYJIj9nYyscIMWEHzw==
+
+File: /usr/bin/dpkg-deb
+ Mtime     : 2026-03-31 14:52:44 +0000        | 2026-11-27 14:35:19 +0000
+ Ctime     : 2026-12-08 19:49:46 +0000        | 2026-12-17 17:46:51 +0000
+ Inode     : 455                              | 3826
+ SHA512    : R1hjNO+pbAjzjoKn24/U8LyVQn2DEUIE | VrIhXlPlAYCWFR2eZF/pYjPuE4v3xXa3
+             H1wIXx+V55zkT6uIThrLfTkBULdSwp9B | DlnwMwRrTX6cyxEV+dJy0IdbfI+ysGeJ
+             cPoyK0pwHtsC1BvwX8yd/w==         | J9+o0I0wc7RjgOYxWl8HIA==
+
+File: /usr/bin/dpkg-divert
+ Mtime     : 2026-03-31 14:52:44 +0000        | 2026-11-27 14:35:19 +0000
+ Ctime     : 2026-12-08 19:49:46 +0000        | 2026-12-17 17:46:51 +0000
+ Inode     : 456                              | 3827
+ SHA512    : XoRN12ASZL1CJXeD5jn1Pj/xRnwegyQ3 | i854Wpaw8w9fu+FCJREIuWZbcvHJFOHE
+             +TxYyPPQ2LoKWyVj+fAr/hzpM0EoVGHy | JZVtKkMJcxxhp93VpmQthwasurW5/nVz
+             t8T8iXBxHiqOZLfAG+d+bw==         | PbPepHeU69ExS07dLMlBug==
+
+File: /usr/bin/dpkg-maintscript-helper
+ Mtime     : 2026-03-31 14:52:44 +0000        | 2026-11-27 14:35:19 +0000
+ Ctime     : 2026-12-08 19:49:46 +0000        | 2026-12-17 17:46:51 +0000
+ Inode     : 457                              | 3828
+
+File: /usr/bin/dpkg-query
+ Mtime     : 2026-03-31 14:52:44 +0000        | 2026-11-27 14:35:19 +0000
+ Ctime     : 2026-12-08 19:49:46 +0000        | 2026-12-17 17:46:51 +0000
+ Inode     : 458                              | 3829
+ SHA512    : Bwkn1oiqronN6TmH9eJC5W/zarsQpA6J | HaKFrsUgp9/qBz+dsyULKB7HzFRokow8
+             JQdkBNFM/0ScbTIADiED+zustsKnB4ev | p/1ufmqObUyle60+EHwH3GQNrnoGYiWT
+             X5IGdZYSUfuwnhDAVRcAiA==         | SBs5WWoYGfJqsNDRfpKlDQ==
+
+File: /usr/bin/dpkg-realpath
+ Mtime     : 2026-03-31 14:52:44 +0000        | 2026-11-27 14:35:19 +0000
+ Ctime     : 2026-12-08 19:49:46 +0000        | 2026-12-17 17:46:51 +0000
+ Inode     : 459                              | 3830
+ SHA512    : vNGwp4Io0cyDbGRV2IvkdC5rWX1slJx2 | +VS6UnoYjiG775ULjVmlZwV3Ti8nt6WU
+             h85SbZW/AP9JiZDVuK81p11whHPw+E76 | PAkBNOeIrim6yKdSFiS5FPkc0MJV/l/s
+             ihvdgFZ881//8TZU3N4xPg==         | NfFpf7xdQsq22uVkcCSbww==
+
+File: /usr/bin/dpkg-split
+ Mtime     : 2026-03-31 14:52:44 +0000        | 2026-11-27 14:35:19 +0000
+ Ctime     : 2026-12-08 19:49:46 +0000        | 2026-12-17 17:46:51 +0000
+ Inode     : 460                              | 3831
+ SHA512    : Qxgtz9GzdXdt5TE/GvDMUToST/4bJPe9 | 1WQIlw5w4m+9/pfthfxsgEj1qQrxKotk
+             2z4hqO9EWPNcLFEsmYl2lhnToyIcsrr2 | pUSkZoWuNIMx5CtDoeANpQ1HAfrcduKM
+             0+7bQ3qlBDWCrp+fbTgQFw==         | AYMRiLwHCqvyz6yK/xoYaQ==
+
+File: /usr/bin/dpkg-statoverride
+ Mtime     : 2026-03-31 14:52:44 +0000        | 2026-11-27 14:35:19 +0000
+ Ctime     : 2026-12-08 19:49:46 +0000        | 2026-12-17 17:46:51 +0000
+ Inode     : 461                              | 3832
+ SHA512    : xpmGwvzrIalhxeV30N8BSBRuVlaqfYYp | 3ajqtBlskX9nNuuBArG+gHixi1SbxmwZ
+             Nn3+l0rxJxn4Fr/cQhm6GCCu4OjMiyv4 | fdqvBdr4G3bxVcKIS9JLNiQ6Px7wF51y
+             fXSoU795wcVyqTeMqGF49Q==         | rjqxevr7T2fYt0zLzE+oxw==
+
+File: /usr/bin/dpkg-trigger
+ Mtime     : 2026-03-31 14:52:44 +0000        | 2026-11-27 14:35:19 +0000
+ Ctime     : 2026-12-08 19:49:46 +0000        | 2026-12-17 17:46:51 +0000
+ Inode     : 462                              | 3833
+ SHA512    : tFg8S6dF7AhRX00J64If57zVOm/oSJDw | ZMXLqjx0w11S9b5VwJMwF0EpzoZIekVJ
+             nooz3G7Ll0M1aiaaQa5HqalHYByb//7i | Af2vBrh3R1fkJhs+RsOwfTzJszH3FE9q
+             21IFA0bdlHWRLwz2uHRCFw==         | vgbZeMph9nTJmY1W24oNHA==
+
+File: /usr/bin/update-alternatives
+ Mtime     : 2026-03-31 14:52:44 +0000        | 2026-11-27 14:35:19 +0000
+ Ctime     : 2026-12-08 19:49:49 +0000        | 2026-12-17 17:46:51 +0000
+ Inode     : 1112                             | 3834
+ SHA512    : gP0oB13bWLQs61NCw6ddNtKzxgWUQogr | p6RNnSPZs39+C3kSoNi3BbGX2OQRGCDg
+             PiK0gapLlzdtTVizaHjlNKDp30LneCFl | H7nklYhsVGyTxS81Jx1sNEYyE8qLSCRO
+             7BGxYxNiu3lkYKsK0UOCGA==         | +TFVteDEn6SASWISpQ5zCg==
+
+Directory: /usr/lib/systemd/system
+ Mtime     : 2026-12-17 17:45:39 +0000        | 2026-12-17 17:46:51 +0000
+ Ctime     : 2026-12-17 17:45:39 +0000        | 2026-12-17 17:46:51 +0000
+
+File: /usr/lib/systemd/system/dpkg-db-backup.service
+ Ctime     : 2026-12-08 19:50:09 +0000        | 2026-12-17 17:46:51 +0000
+ Inode     : 153782                           | 133584
+
+File: /usr/lib/systemd/system/dpkg-db-backup.timer
+ Ctime     : 2026-12-08 19:50:09 +0000        | 2026-12-17 17:46:51 +0000
+ Inode     : 153783                           | 133585
+
+Directory: /usr/lib/x86_64-linux-gnu/security
+ Mtime     : 2026-12-08 19:54:16 +0000        | 2026-12-17 17:46:58 +0000
+ Ctime     : 2026-12-08 19:54:16 +0000        | 2026-12-17 17:46:58 +0000
+
+Directory: /usr/sbin
+ Mtime     : 2026-12-17 17:45:39 +0000        | 2026-12-17 17:46:51 +0000
+ Ctime     : 2026-12-17 17:45:39 +0000        | 2026-12-17 17:46:51 +0000
+
+File: /usr/sbin/start-stop-daemon
+ Mtime     : 2026-03-31 14:52:44 +0000        | 2026-11-27 14:35:19 +0000
+ Ctime     : 2026-12-08 19:50:20 +0000        | 2026-12-17 17:46:51 +0000
+ Inode     : 12530                            | 3835
+ SHA512    : nyRQR2K+KY8aDnEcTTyR4msh3h+WrM69 | fUBDIHCHkVEkcPpwNBUMvNkw30atREbK
+             9WWD6OpVn2SGoJXZRxSzH9aozFITe/K8 | rQlB716XWvlJT61DcUZIf4M3trFv7VT1
+             Oj4q/dISuuPA73XFDGOlQg==         | Oh0HFigsD4VMdhZGbhgd9g==
+
+
+---------------------------------------------------
+The attributes of the (uncompressed) database(s):
+---------------------------------------------------
+
+/var/lib/aide/projet12/aide.db.gz
+ SHA256    : gyhlYA+FD7ztpFnyO7qEAqUJ/Nxjc7kr
+             pO3JMuqyNAo=
+ SHA512    : ZTbK//BsU0MgXPeMQp6lFiUcvc3Lt++B
+             GkJbD+emGx5rivU6DfTHxPXSxeNjzu+c
+             YTcfcnUOqL22QrdCxTcBWw==
+ STRIBOG256: 0M7rL0rZJ/j0EeUAJQbtncG5qZ+dmev+
+             2wWzGEv9iSs=
+ STRIBOG512: tFyn6kl9sIV8lGUakxyr0gGM+I2SMifP
+             XPn7QED+Dgbzqh5ZYRmCz9JFrVKGZxUA
+             43XhoO1J6fafoz6MuO7pSA==
+ SHA512/256: OY0fSKh2c2ZD2mQLAMyoSACMgCF8euY9
+             DWdLXLxckdg=
+ SHA3-256  : 15JUqTs15TebVGB9YKcM2ihRV0DT9ETO
+             Xq4SEYk6P5Y=
+ SHA3-512  : z69IRv+L0bAgPeVkOVdgh9rP5IW6kgUZ
+             fESZAijOk2WQi3ZJADiyW8xruJdTakA8
+             CLomeGblFfDfVQf+h/v17A==
+
+
+End timestamp: 2026-12-17 17:47:01 +0000 (run time: 0m 1s)
+# --- code retour : 5 ---

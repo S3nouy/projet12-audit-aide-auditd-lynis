@@ -1,0 +1,7 @@
+# Commande  : lsattr /var/lib/aide/projet12/aide.db.gz /var/lib/aide/projet12/aide.db.gz.sha512
+# Horodatage: 2026-12-17T17:48:42+0000
+# Hôte      : ssh01
+# ---------------------------------------------------------------
+----i---------e------- /var/lib/aide/projet12/aide.db.gz
+----i---------e------- /var/lib/aide/projet12/aide.db.gz.sha512
+# --- code retour : 0 ---

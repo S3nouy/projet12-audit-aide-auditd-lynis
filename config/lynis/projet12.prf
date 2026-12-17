@@ -1,0 +1,22 @@
+# =============================================================================
+#  Profil Lynis — Projet 12
+#  Chargé en complément de default.prf via « --profile ».
+#
+#  Choix méthodologique : AUCUN test n'est désactivé (skip-test) pour
+#  « gonfler » l'indice de durcissement. Les constats non applicables au
+#  contexte du laboratoire sont traités par triage documenté
+#  (config/lynis/triage.csv) et apparaissent dans le rapport, avec leur
+#  justification.
+# =============================================================================
+
+# Rôle de la machine auditée
+machine-role=server
+
+# Pas de pause interactive entre les sections
+pause-between-tests=0
+
+# Afficher les tests non applicables à l'OS dans le journal
+log-tests-incorrect-os=yes
+
+# Sortie sans couleurs (preuves textuelles lisibles)
+colors=no

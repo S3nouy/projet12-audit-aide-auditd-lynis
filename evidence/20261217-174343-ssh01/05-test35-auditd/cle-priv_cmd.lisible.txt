@@ -1,0 +1,1 @@
+On ssh01 at 17:46:30 12/17/26 ser, acting as p12_auditeur, successfully executed /usr/bin/sudo 

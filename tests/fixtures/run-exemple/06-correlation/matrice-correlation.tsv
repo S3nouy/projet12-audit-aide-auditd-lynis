@@ -1,0 +1,2 @@
+fichier	detecte_par_aide	evenements_auditd	premier_evenement
+/etc/passwd	oui	3	At 10:05 vagrant, acting as root, successfully renamed /etc/passwd using useradd

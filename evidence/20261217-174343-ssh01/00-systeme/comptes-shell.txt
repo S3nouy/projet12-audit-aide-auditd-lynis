@@ -1,0 +1,10 @@
+# Commande  : awk -F: $7 !~ /(nologin|false)$/ {print $1":"$3":"$6":"$7} /etc/passwd
+# Horodatage: 2026-12-17T17:43:54+0000
+# Hôte      : ssh01
+# ---------------------------------------------------------------
+root:0:/root:/bin/bash
+sync:4:/bin:/bin/sync
+ser:1000:/home/ser:/bin/bash
+ahmed:1001:/home/ahmed:/bin/bash
+jalil:1002:/home/jalil:/bin/bash
+# --- code retour : 0 ---

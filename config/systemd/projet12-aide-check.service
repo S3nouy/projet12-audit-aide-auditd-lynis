@@ -1,0 +1,16 @@
+[Unit]
+Description=Projet 12 - Contrôle d'intégrité AIDE
+Documentation=file:///opt/projet12/README
+After=local-fs.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/projet12-aide-check
+# Codes 1 à 7 = modifications détectées : ce n'est pas un échec du service
+SuccessExitStatus=1 2 3 4 5 6 7
+Nice=19
+IOSchedulingClass=idle
+# Durcissement du service
+ProtectHome=read-only
+PrivateTmp=yes
+NoNewPrivileges=yes

@@ -1,0 +1,126 @@
+# Commande  : aide --config /etc/aide/aide.conf --check
+# Horodatage: 2026-12-17T17:46:26+0000
+# Hôte      : ssh01
+# ---------------------------------------------------------------
+WARNING: /etc/aide/aide.conf:23: special characters in group names are DEPRECATED. Update your config and only use alphanumeric characters (A-Za-z0-9) (line: 'P12_CRITIQUE = p+i+n+u+g+s+m+c+acl+xattrs+sha512')
+WARNING: /etc/aide/aide.conf:25: special characters in group names are DEPRECATED. Update your config and only use alphanumeric characters (A-Za-z0-9) (line: 'P12_PERMS    = p+i+n+u+g+acl+xattrs+ftype')
+WARNING: /etc/aide/aide.conf:27: special characters in group names are DEPRECATED. Update your config and only use alphanumeric characters (A-Za-z0-9) (line: 'P12_JOURNAL  = p+u+g+n+S')
+WARNING: /etc/aide/aide.conf:60: Using 'S' attribute is DEPRECATED and will be removed in the release after next. Update your config and use 'growing+s' instead (line: '/var/log/auth.log             P12_JOURNAL')
+Start timestamp: 2026-12-17 17:46:26 +0000 (AIDE 0.19.2)
+AIDE found differences between database and filesystem!!
+
+Summary:
+  Total number of entries:	13520
+  Added entries:		6
+  Removed entries:		1
+  Changed entries:		9
+
+---------------------------------------------------
+Added entries:
+---------------------------------------------------
+
+f++++++++++++++++++: /etc/cron.d/p12-persistance-test
+f++++++++++++++++++: /etc/systemd/system/projet12-aide-check.service
+f++++++++++++++++++: /etc/systemd/system/projet12-aide-check.timer
+l++++++++++++++++++: /etc/systemd/system/timers.target.wants/projet12-aide-check.timer
+f++++++++++++++++++: /opt/projet12/surveille/conf.d/.maj-cache.sh
+f++++++++++++++++++: /usr/local/sbin/projet12-aide-check
+
+---------------------------------------------------
+Removed entries:
+---------------------------------------------------
+
+f------------------: /opt/projet12/surveille/reference.txt
+
+---------------------------------------------------
+Changed entries:
+---------------------------------------------------
+
+d = ... mc.. ..    : /etc/cron.d
+d = ... mc.. ..    : /etc/systemd/system
+d = ... mc.. ..    : /etc/systemd/system/timers.target.wants
+d = ... mc.. ..    : /opt/projet12/surveille
+f > ... mci.H..    : /opt/projet12/surveille/application.conf
+d = ... mc.. ..    : /opt/projet12/surveille/conf.d
+f = ... .ci.H..    : /opt/projet12/surveille/conf.d/connexion.ini
+f = p.. .c...A.    : /opt/projet12/surveille/sauvegarde.sh
+d = ... mc.. ..    : /usr/local/sbin
+
+---------------------------------------------------
+Detailed information about changes:
+---------------------------------------------------
+
+Directory: /etc/cron.d
+ Mtime     : 2026-08-26 05:01:42 +0000        | 2026-12-17 17:46:26 +0000
+ Ctime     : 2026-12-08 19:49:45 +0000        | 2026-12-17 17:46:26 +0000
+
+Directory: /etc/systemd/system
+ Mtime     : 2026-12-11 13:06:33 +0000        | 2026-12-17 17:46:26 +0000
+ Ctime     : 2026-12-11 13:06:33 +0000        | 2026-12-17 17:46:26 +0000
+
+Directory: /etc/systemd/system/timers.target.wants
+ Mtime     : 2026-12-17 17:46:22 +0000        | 2026-12-17 17:46:26 +0000
+ Ctime     : 2026-12-17 17:46:22 +0000        | 2026-12-17 17:46:26 +0000
+
+Directory: /opt/projet12/surveille
+ Mtime     : 2026-12-17 17:46:23 +0000        | 2026-12-17 17:46:26 +0000
+ Ctime     : 2026-12-17 17:46:23 +0000        | 2026-12-17 17:46:26 +0000
+
+File: /opt/projet12/surveille/application.conf
+ Size      : 174                              | 183
+ Mtime     : 2026-12-17 17:46:23 +0000        | 2026-12-17 17:46:26 +0000
+ Ctime     : 2026-12-17 17:46:23 +0000        | 2026-12-17 17:46:26 +0000
+ Inode     : 404445                           | 404449
+ SHA512    : pAJTg+5DQKvVBnHIas2Pffsd9kiDfISU | wAAjK7xnTGmk6nMBqAT4bD6yuveXWll9
+             Hj8ffFS+fX0XNn3/b4m75XU7+6cN/+IM | ek///IpTwUMW0fOgEeznKcCHhVRAZvoY
+             lAl5hGjZiLqvfWYSlp4ovA==         | QMjsFFXq6087zGPiOcaVdQ==
+
+Directory: /opt/projet12/surveille/conf.d
+ Mtime     : 2026-12-17 17:46:23 +0000        | 2026-12-17 17:46:26 +0000
+ Ctime     : 2026-12-17 17:46:23 +0000        | 2026-12-17 17:46:26 +0000
+
+File: /opt/projet12/surveille/conf.d/connexion.ini
+ Ctime     : 2026-12-17 17:46:23 +0000        | 2026-12-17 17:46:26 +0000
+ Inode     : 404447                           | 404448
+ SHA512    : 4XkNLSfzEsvTnZ6XjriP73wmQjcYyHIG | qv902he5Bas5Rtg8+WpxZ6rt8ENFBiGV
+             e+K/aI588c52ZtPkOcMMPbF6RJRfexsY | l9UI4U8gLcW3sdKfc+JXB28Z2rzQ54r7
+             UXMPaknnMBNaW22M3vTOiw==         | kfrfbPVt9HQyqaq5X4GAIA==
+
+File: /opt/projet12/surveille/sauvegarde.sh
+ Perm      : -rwxr-x---                       | -rwsr-xr-x
+ Ctime     : 2026-12-17 17:46:23 +0000        | 2026-12-17 17:46:26 +0000
+ ACL       : A: user::rwx                     | A: user::rwx
+             A: group::r-x                    | A: group::r-x
+             A: other::---                    | A: other::r-x
+
+Directory: /usr/local/sbin
+ Mtime     : 2026-08-26 04:45:12 +0000        | 2026-12-17 17:46:26 +0000
+ Ctime     : 2026-12-08 19:50:18 +0000        | 2026-12-17 17:46:26 +0000
+
+
+---------------------------------------------------
+The attributes of the (uncompressed) database(s):
+---------------------------------------------------
+
+/var/lib/aide/projet12/aide.db.gz
+ SHA256    : jSa+v+97qtfuVyXIIKaPnWP30nyn2p72
+             kHQpQLiBj/4=
+ SHA512    : zsoxEdZZaKd2tQwkyo4GMAD+BkJYuOBu
+             ZIcZjREVP5/3KSegmPM1k4yw28AHcAoj
+             ACUAx8eG24+YgMDtXmcotw==
+ STRIBOG256: JukcbhYCrcV701TgRphC8lu1aMPhuBXe
+             GUjcn959k60=
+ STRIBOG512: wCXum62XCNhufeIWZkwkcR5zvZOG6ZDA
+             ixY0TVKBhTEtnNJx4y5lwS91OyDAhJYc
+             i6uFDk+882lgarebX/kELQ==
+ SHA512/256: bKWNgWUUurGASaN1f6kBdUzPqXQ8s16t
+             s/X5CcWWCf0=
+ SHA3-256  : UV0CuT6JTrRBM8hCbGBEpRbupwavR9Vt
+             MHM4hsLAn7M=
+ SHA3-512  : 5CO0wHhyz6sSsLlU4hqdShpm+YvoO26s
+             6c/RPjobpSlzAb74S1Y8KQJ6jJ34YxEG
+             MKrv/yNJEi7vL6SqJlOd7Q==
+
+
+End timestamp: 2026-12-17 17:46:28 +0000 (run time: 0m 2s)
+# --- code retour : 7 ---

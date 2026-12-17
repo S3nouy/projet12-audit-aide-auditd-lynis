@@ -1,0 +1,21 @@
+# Commande  : aureport --input-logs -ts 12/17/26 17:46:29 -k --summary
+# Horodatage: 2026-12-17T17:46:33+0000
+# Hôte      : ssh01
+# ---------------------------------------------------------------
+
+Key Summary Report
+===========================
+total  key
+===========================
+56  p12_evidence
+56  perm_mod
+34  delete
+18  identity
+18  audit_tools
+3  scope
+3  p12_watch
+2  aide_db
+1  users_changes
+1  p12_access_denied
+1  priv_cmd
+# --- code retour : 0 ---

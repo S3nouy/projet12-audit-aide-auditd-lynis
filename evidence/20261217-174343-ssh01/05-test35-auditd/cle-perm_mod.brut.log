@@ -1,0 +1,280 @@
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:29.665:6017) : proctitle=chown root:root /var/lib/aide/projet12/aide.db.gz 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:29.665:6017) : item=0 name=/var/lib/aide/projet12/aide.db.gz inode=133313 dev=fc:00 mode=file,600 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:29.665:6017) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:29.665:6017) : arch=x86_64 syscall=chown success=yes exit=0 a0=0x65285f0dd180 a1=root a2=0x0 a3=0x0 items=1 ppid=43775 pid=63841 auid=ser uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=1 comm=chown exe=/usr/lib/cargo/bin/coreutils/chown subj=unconfined key=perm_mod 
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:29.668:6018) : proctitle=chmod 0600 /var/lib/aide/projet12/aide.db.gz 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:29.668:6018) : item=0 name=/var/lib/aide/projet12/aide.db.gz inode=133313 dev=fc:00 mode=file,600 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:29.668:6018) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:29.668:6018) : arch=x86_64 syscall=chmod success=yes exit=0 a0=0x7ffd05c88898 a1=0600 a2=0x22 a3=0x0 items=1 ppid=43775 pid=63842 auid=ser uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=1 comm=chmod exe=/usr/lib/cargo/bin/coreutils/chmod subj=unconfined key=perm_mod 
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:29.674:6020) : proctitle=chmod 0600 /var/lib/aide/projet12/aide.db.gz.sha512 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:29.674:6020) : item=0 name=/var/lib/aide/projet12/aide.db.gz.sha512 inode=132550 dev=fc:00 mode=file,600 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:29.674:6020) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:29.674:6020) : arch=x86_64 syscall=chmod success=yes exit=0 a0=0x7ffec7ea1c38 a1=0600 a2=0x29 a3=0x0 items=1 ppid=43775 pid=63844 auid=ser uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=1 comm=chmod exe=/usr/lib/cargo/bin/coreutils/chmod subj=unconfined key=perm_mod 
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:29.685:6022) : proctitle=chmod 0600 /var/lib/aide/projet12/journal-des-mises-a-jour.log 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:29.685:6022) : item=0 name=/var/lib/aide/projet12/journal-des-mises-a-jour.log inode=132552 dev=fc:00 mode=file,644 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:29.685:6022) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:29.685:6022) : arch=x86_64 syscall=chmod success=yes exit=0 a0=0x7fffc7f9b9d8 a1=0600 a2=0x34 a3=0x0 items=1 ppid=43775 pid=63848 auid=ser uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=1 comm=chmod exe=/usr/lib/cargo/bin/coreutils/chmod subj=unconfined key=perm_mod 
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:30.752:6040) : proctitle=useradd -M -s /usr/sbin/nologin -c Projet12 compte temporaire p12_temporaire 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:30.752:6040) : item=0 name=(null) inode=524724 dev=fc:00 mode=file,644 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:30.752:6040) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:30.752:6040) : arch=x86_64 syscall=fchown success=yes exit=0 a0=0xc a1=0x0 a2=0x0 a3=0x1b6 items=1 ppid=43775 pid=63859 auid=ser uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=1 comm=useradd exe=/usr/sbin/useradd subj=unconfined key=perm_mod 
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:30.752:6041) : proctitle=useradd -M -s /usr/sbin/nologin -c Projet12 compte temporaire p12_temporaire 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:30.752:6041) : item=0 name=(null) inode=524724 dev=fc:00 mode=file,644 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:30.752:6041) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:30.752:6041) : arch=x86_64 syscall=fchmod success=yes exit=0 a0=0xc a1=0644 a2=0x0 a3=0x1b6 items=1 ppid=43775 pid=63859 auid=ser uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=1 comm=useradd exe=/usr/sbin/useradd subj=unconfined key=perm_mod 
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:30.752:6042) : proctitle=useradd -M -s /usr/sbin/nologin -c Projet12 compte temporaire p12_temporaire 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:30.752:6042) : item=0 name=(null) inode=526597 dev=fc:00 mode=file,000 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:30.752:6042) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:30.752:6042) : arch=x86_64 syscall=fchown success=yes exit=0 a0=0x5 a1=0x0 a2=0x0 a3=0x1b6 items=1 ppid=43775 pid=63859 auid=ser uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=1 comm=useradd exe=/usr/sbin/useradd subj=unconfined key=perm_mod 
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:30.752:6043) : proctitle=useradd -M -s /usr/sbin/nologin -c Projet12 compte temporaire p12_temporaire 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:30.752:6043) : item=0 name=(null) inode=526597 dev=fc:00 mode=file,000 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:30.752:6043) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:30.752:6043) : arch=x86_64 syscall=fchmod success=yes exit=0 a0=0x5 a1=0644 a2=0x0 a3=0x1b6 items=1 ppid=43775 pid=63859 auid=ser uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=1 comm=useradd exe=/usr/sbin/useradd subj=unconfined key=perm_mod 
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:30.753:6045) : proctitle=useradd -M -s /usr/sbin/nologin -c Projet12 compte temporaire p12_temporaire 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:30.753:6045) : item=0 name=(null) inode=526002 dev=fc:00 mode=file,640 ouid=root ogid=shadow rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:30.753:6045) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:30.753:6045) : arch=x86_64 syscall=fchown success=yes exit=0 a0=0x5 a1=0x0 a2=0x2a a3=0x1b6 items=1 ppid=43775 pid=63859 auid=ser uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=1 comm=useradd exe=/usr/sbin/useradd subj=unconfined key=perm_mod 
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:30.753:6046) : proctitle=useradd -M -s /usr/sbin/nologin -c Projet12 compte temporaire p12_temporaire 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:30.753:6046) : item=0 name=(null) inode=526002 dev=fc:00 mode=file,640 ouid=root ogid=shadow rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:30.753:6046) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:30.753:6046) : arch=x86_64 syscall=fchmod success=yes exit=0 a0=0x5 a1=0640 a2=0x2a a3=0x1b6 items=1 ppid=43775 pid=63859 auid=ser uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=1 comm=useradd exe=/usr/sbin/useradd subj=unconfined key=perm_mod 
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:30.753:6047) : proctitle=useradd -M -s /usr/sbin/nologin -c Projet12 compte temporaire p12_temporaire 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:30.753:6047) : item=0 name=(null) inode=526577 dev=fc:00 mode=file,000 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:30.753:6047) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:30.753:6047) : arch=x86_64 syscall=fchown success=yes exit=0 a0=0x5 a1=0x0 a2=0x2a a3=0x1b6 items=1 ppid=43775 pid=63859 auid=ser uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=1 comm=useradd exe=/usr/sbin/useradd subj=unconfined key=perm_mod 
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:30.753:6048) : proctitle=useradd -M -s /usr/sbin/nologin -c Projet12 compte temporaire p12_temporaire 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:30.753:6048) : item=0 name=(null) inode=526577 dev=fc:00 mode=file,000 ouid=root ogid=shadow rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:30.753:6048) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:30.753:6048) : arch=x86_64 syscall=fchmod success=yes exit=0 a0=0x5 a1=0640 a2=0x2a a3=0x1b6 items=1 ppid=43775 pid=63859 auid=ser uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=1 comm=useradd exe=/usr/sbin/useradd subj=unconfined key=perm_mod 
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:30.754:6050) : proctitle=useradd -M -s /usr/sbin/nologin -c Projet12 compte temporaire p12_temporaire 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:30.754:6050) : item=0 name=(null) inode=526572 dev=fc:00 mode=file,644 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:30.754:6050) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:30.754:6050) : arch=x86_64 syscall=fchown success=yes exit=0 a0=0x5 a1=0x0 a2=0x0 a3=0x1b6 items=1 ppid=43775 pid=63859 auid=ser uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=1 comm=useradd exe=/usr/sbin/useradd subj=unconfined key=perm_mod 
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:30.754:6051) : proctitle=useradd -M -s /usr/sbin/nologin -c Projet12 compte temporaire p12_temporaire 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:30.754:6051) : item=0 name=(null) inode=526572 dev=fc:00 mode=file,644 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:30.754:6051) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:30.754:6051) : arch=x86_64 syscall=fchmod success=yes exit=0 a0=0x5 a1=0644 a2=0x0 a3=0x1b6 items=1 ppid=43775 pid=63859 auid=ser uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=1 comm=useradd exe=/usr/sbin/useradd subj=unconfined key=perm_mod 
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:30.754:6052) : proctitle=useradd -M -s /usr/sbin/nologin -c Projet12 compte temporaire p12_temporaire 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:30.754:6052) : item=0 name=(null) inode=526570 dev=fc:00 mode=file,000 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:30.754:6052) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:30.754:6052) : arch=x86_64 syscall=fchown success=yes exit=0 a0=0x5 a1=0x0 a2=0x0 a3=0x1b6 items=1 ppid=43775 pid=63859 auid=ser uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=1 comm=useradd exe=/usr/sbin/useradd subj=unconfined key=perm_mod 
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:30.755:6053) : proctitle=useradd -M -s /usr/sbin/nologin -c Projet12 compte temporaire p12_temporaire 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:30.755:6053) : item=0 name=(null) inode=526570 dev=fc:00 mode=file,000 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:30.755:6053) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:30.755:6053) : arch=x86_64 syscall=fchmod success=yes exit=0 a0=0x5 a1=0644 a2=0x0 a3=0x1b6 items=1 ppid=43775 pid=63859 auid=ser uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=1 comm=useradd exe=/usr/sbin/useradd subj=unconfined key=perm_mod 
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:30.755:6055) : proctitle=useradd -M -s /usr/sbin/nologin -c Projet12 compte temporaire p12_temporaire 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:30.755:6055) : item=0 name=(null) inode=525006 dev=fc:00 mode=file,640 ouid=root ogid=shadow rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:30.755:6055) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:30.755:6055) : arch=x86_64 syscall=fchown success=yes exit=0 a0=0x5 a1=0x0 a2=0x2a a3=0x1b6 items=1 ppid=43775 pid=63859 auid=ser uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=1 comm=useradd exe=/usr/sbin/useradd subj=unconfined key=perm_mod 
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:30.755:6056) : proctitle=useradd -M -s /usr/sbin/nologin -c Projet12 compte temporaire p12_temporaire 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:30.755:6056) : item=0 name=(null) inode=525006 dev=fc:00 mode=file,640 ouid=root ogid=shadow rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:30.755:6056) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:30.755:6056) : arch=x86_64 syscall=fchmod success=yes exit=0 a0=0x5 a1=0640 a2=0x2a a3=0x1b6 items=1 ppid=43775 pid=63859 auid=ser uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=1 comm=useradd exe=/usr/sbin/useradd subj=unconfined key=perm_mod 
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:30.756:6057) : proctitle=useradd -M -s /usr/sbin/nologin -c Projet12 compte temporaire p12_temporaire 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:30.756:6057) : item=0 name=(null) inode=526578 dev=fc:00 mode=file,000 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:30.756:6057) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:30.756:6057) : arch=x86_64 syscall=fchown success=yes exit=0 a0=0x5 a1=0x0 a2=0x2a a3=0x1b6 items=1 ppid=43775 pid=63859 auid=ser uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=1 comm=useradd exe=/usr/sbin/useradd subj=unconfined key=perm_mod 
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:30.756:6058) : proctitle=useradd -M -s /usr/sbin/nologin -c Projet12 compte temporaire p12_temporaire 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:30.756:6058) : item=0 name=(null) inode=526578 dev=fc:00 mode=file,000 ouid=root ogid=shadow rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:30.756:6058) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:30.756:6058) : arch=x86_64 syscall=fchmod success=yes exit=0 a0=0x5 a1=0640 a2=0x2a a3=0x1b6 items=1 ppid=43775 pid=63859 auid=ser uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=1 comm=useradd exe=/usr/sbin/useradd subj=unconfined key=perm_mod 
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:30.756:6060) : proctitle=useradd -M -s /usr/sbin/nologin -c Projet12 compte temporaire p12_temporaire 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:30.756:6060) : item=0 name=(null) inode=524725 dev=fc:00 mode=file,644 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:30.756:6060) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:30.756:6060) : arch=x86_64 syscall=fchown success=yes exit=0 a0=0x5 a1=0x0 a2=0x0 a3=0x1b6 items=1 ppid=43775 pid=63859 auid=ser uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=1 comm=useradd exe=/usr/sbin/useradd subj=unconfined key=perm_mod 
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:30.756:6061) : proctitle=useradd -M -s /usr/sbin/nologin -c Projet12 compte temporaire p12_temporaire 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:30.756:6061) : item=0 name=(null) inode=524725 dev=fc:00 mode=file,644 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:30.756:6061) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:30.756:6061) : arch=x86_64 syscall=fchmod success=yes exit=0 a0=0x5 a1=0644 a2=0x0 a3=0x1b6 items=1 ppid=43775 pid=63859 auid=ser uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=1 comm=useradd exe=/usr/sbin/useradd subj=unconfined key=perm_mod 
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:30.757:6062) : proctitle=useradd -M -s /usr/sbin/nologin -c Projet12 compte temporaire p12_temporaire 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:30.757:6062) : item=0 name=(null) inode=526569 dev=fc:00 mode=file,000 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:30.757:6062) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:30.757:6062) : arch=x86_64 syscall=fchown success=yes exit=0 a0=0x5 a1=0x0 a2=0x0 a3=0x1b6 items=1 ppid=43775 pid=63859 auid=ser uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=1 comm=useradd exe=/usr/sbin/useradd subj=unconfined key=perm_mod 
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:30.757:6063) : proctitle=useradd -M -s /usr/sbin/nologin -c Projet12 compte temporaire p12_temporaire 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:30.757:6063) : item=0 name=(null) inode=526569 dev=fc:00 mode=file,000 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:30.757:6063) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:30.757:6063) : arch=x86_64 syscall=fchmod success=yes exit=0 a0=0x5 a1=0644 a2=0x0 a3=0x1b6 items=1 ppid=43775 pid=63859 auid=ser uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=1 comm=useradd exe=/usr/sbin/useradd subj=unconfined key=perm_mod 
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:30.757:6065) : proctitle=useradd -M -s /usr/sbin/nologin -c Projet12 compte temporaire p12_temporaire 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:30.757:6065) : item=0 name=(null) inode=525010 dev=fc:00 mode=file,644 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:30.757:6065) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:30.757:6065) : arch=x86_64 syscall=fchown success=yes exit=0 a0=0x5 a1=0x0 a2=0x0 a3=0x1b6 items=1 ppid=43775 pid=63859 auid=ser uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=1 comm=useradd exe=/usr/sbin/useradd subj=unconfined key=perm_mod 
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:30.757:6066) : proctitle=useradd -M -s /usr/sbin/nologin -c Projet12 compte temporaire p12_temporaire 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:30.757:6066) : item=0 name=(null) inode=525010 dev=fc:00 mode=file,644 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:30.757:6066) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:30.757:6066) : arch=x86_64 syscall=fchmod success=yes exit=0 a0=0x5 a1=0644 a2=0x0 a3=0x1b6 items=1 ppid=43775 pid=63859 auid=ser uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=1 comm=useradd exe=/usr/sbin/useradd subj=unconfined key=perm_mod 
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:30.758:6067) : proctitle=useradd -M -s /usr/sbin/nologin -c Projet12 compte temporaire p12_temporaire 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:30.758:6067) : item=0 name=(null) inode=526273 dev=fc:00 mode=file,000 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:30.758:6067) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:30.758:6067) : arch=x86_64 syscall=fchown success=yes exit=0 a0=0x5 a1=0x0 a2=0x0 a3=0x1b6 items=1 ppid=43775 pid=63859 auid=ser uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=1 comm=useradd exe=/usr/sbin/useradd subj=unconfined key=perm_mod 
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:30.758:6068) : proctitle=useradd -M -s /usr/sbin/nologin -c Projet12 compte temporaire p12_temporaire 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:30.758:6068) : item=0 name=(null) inode=526273 dev=fc:00 mode=file,000 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:30.758:6068) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:30.758:6068) : arch=x86_64 syscall=fchmod success=yes exit=0 a0=0x5 a1=0644 a2=0x0 a3=0x1b6 items=1 ppid=43775 pid=63859 auid=ser uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=1 comm=useradd exe=/usr/sbin/useradd subj=unconfined key=perm_mod 
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:30.764:6081) : proctitle=usermod -c Projet12 compte temporaire (modifie) p12_temporaire 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:30.764:6081) : item=0 name=(null) inode=524724 dev=fc:00 mode=file,644 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:30.764:6081) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:30.764:6081) : arch=x86_64 syscall=fchown success=yes exit=0 a0=0x7 a1=0x0 a2=0x0 a3=0x1b6 items=1 ppid=43775 pid=63864 auid=ser uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=1 comm=usermod exe=/usr/sbin/usermod subj=unconfined key=perm_mod 
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:30.764:6082) : proctitle=usermod -c Projet12 compte temporaire (modifie) p12_temporaire 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:30.764:6082) : item=0 name=(null) inode=524724 dev=fc:00 mode=file,644 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:30.764:6082) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:30.764:6082) : arch=x86_64 syscall=fchmod success=yes exit=0 a0=0x7 a1=0644 a2=0x0 a3=0x1b6 items=1 ppid=43775 pid=63864 auid=ser uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=1 comm=usermod exe=/usr/sbin/usermod subj=unconfined key=perm_mod 
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:30.764:6083) : proctitle=usermod -c Projet12 compte temporaire (modifie) p12_temporaire 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:30.764:6083) : item=0 name=(null) inode=526592 dev=fc:00 mode=file,000 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:30.764:6083) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:30.764:6083) : arch=x86_64 syscall=fchown success=yes exit=0 a0=0x5 a1=0x0 a2=0x0 a3=0x1b6 items=1 ppid=43775 pid=63864 auid=ser uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=1 comm=usermod exe=/usr/sbin/usermod subj=unconfined key=perm_mod 
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:30.764:6084) : proctitle=usermod -c Projet12 compte temporaire (modifie) p12_temporaire 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:30.764:6084) : item=0 name=(null) inode=526592 dev=fc:00 mode=file,000 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:30.764:6084) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:30.764:6084) : arch=x86_64 syscall=fchmod success=yes exit=0 a0=0x5 a1=0644 a2=0x0 a3=0x1b6 items=1 ppid=43775 pid=63864 auid=ser uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=1 comm=usermod exe=/usr/sbin/usermod subj=unconfined key=perm_mod 
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:30.791:6101) : proctitle=userdel p12_temporaire 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:30.791:6101) : item=0 name=(null) inode=524724 dev=fc:00 mode=file,644 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:30.791:6101) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:30.791:6101) : arch=x86_64 syscall=fchown success=yes exit=0 a0=0xc a1=0x0 a2=0x0 a3=0x1b6 items=1 ppid=43775 pid=63869 auid=ser uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=1 comm=userdel exe=/usr/sbin/userdel subj=unconfined key=perm_mod 
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:30.791:6102) : proctitle=userdel p12_temporaire 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:30.791:6102) : item=0 name=(null) inode=524724 dev=fc:00 mode=file,644 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:30.791:6102) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:30.791:6102) : arch=x86_64 syscall=fchmod success=yes exit=0 a0=0xc a1=0644 a2=0x0 a3=0x1b6 items=1 ppid=43775 pid=63869 auid=ser uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=1 comm=userdel exe=/usr/sbin/userdel subj=unconfined key=perm_mod 
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:30.791:6103) : proctitle=userdel p12_temporaire 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:30.791:6103) : item=0 name=(null) inode=526597 dev=fc:00 mode=file,000 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:30.791:6103) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:30.791:6103) : arch=x86_64 syscall=fchown success=yes exit=0 a0=0x5 a1=0x0 a2=0x0 a3=0x1b6 items=1 ppid=43775 pid=63869 auid=ser uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=1 comm=userdel exe=/usr/sbin/userdel subj=unconfined key=perm_mod 
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:30.791:6104) : proctitle=userdel p12_temporaire 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:30.791:6104) : item=0 name=(null) inode=526597 dev=fc:00 mode=file,000 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:30.791:6104) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:30.791:6104) : arch=x86_64 syscall=fchmod success=yes exit=0 a0=0x5 a1=0644 a2=0x0 a3=0x1b6 items=1 ppid=43775 pid=63869 auid=ser uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=1 comm=userdel exe=/usr/sbin/userdel subj=unconfined key=perm_mod 
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:30.792:6107) : proctitle=userdel p12_temporaire 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:30.792:6107) : item=0 name=(null) inode=526002 dev=fc:00 mode=file,640 ouid=root ogid=shadow rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:30.792:6107) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:30.792:6107) : arch=x86_64 syscall=fchown success=yes exit=0 a0=0x5 a1=0x0 a2=0x2a a3=0x1b6 items=1 ppid=43775 pid=63869 auid=ser uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=1 comm=userdel exe=/usr/sbin/userdel subj=unconfined key=perm_mod 
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:30.792:6108) : proctitle=userdel p12_temporaire 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:30.792:6108) : item=0 name=(null) inode=526002 dev=fc:00 mode=file,640 ouid=root ogid=shadow rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:30.792:6108) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:30.792:6108) : arch=x86_64 syscall=fchmod success=yes exit=0 a0=0x5 a1=0640 a2=0x2a a3=0x1b6 items=1 ppid=43775 pid=63869 auid=ser uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=1 comm=userdel exe=/usr/sbin/userdel subj=unconfined key=perm_mod 
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:30.792:6109) : proctitle=userdel p12_temporaire 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:30.792:6109) : item=0 name=(null) inode=525990 dev=fc:00 mode=file,000 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:30.792:6109) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:30.792:6109) : arch=x86_64 syscall=fchown success=yes exit=0 a0=0x5 a1=0x0 a2=0x2a a3=0x1b6 items=1 ppid=43775 pid=63869 auid=ser uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=1 comm=userdel exe=/usr/sbin/userdel subj=unconfined key=perm_mod 
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:30.793:6110) : proctitle=userdel p12_temporaire 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:30.793:6110) : item=0 name=(null) inode=525990 dev=fc:00 mode=file,000 ouid=root ogid=shadow rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:30.793:6110) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:30.793:6110) : arch=x86_64 syscall=fchmod success=yes exit=0 a0=0x5 a1=0640 a2=0x2a a3=0x1b6 items=1 ppid=43775 pid=63869 auid=ser uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=1 comm=userdel exe=/usr/sbin/userdel subj=unconfined key=perm_mod 
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:30.793:6113) : proctitle=userdel p12_temporaire 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:30.793:6113) : item=0 name=(null) inode=526572 dev=fc:00 mode=file,644 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:30.793:6113) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:30.793:6113) : arch=x86_64 syscall=fchown success=yes exit=0 a0=0x5 a1=0x0 a2=0x0 a3=0x1b6 items=1 ppid=43775 pid=63869 auid=ser uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=1 comm=userdel exe=/usr/sbin/userdel subj=unconfined key=perm_mod 
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:30.793:6114) : proctitle=userdel p12_temporaire 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:30.793:6114) : item=0 name=(null) inode=526572 dev=fc:00 mode=file,644 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:30.793:6114) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:30.793:6114) : arch=x86_64 syscall=fchmod success=yes exit=0 a0=0x5 a1=0644 a2=0x0 a3=0x1b6 items=1 ppid=43775 pid=63869 auid=ser uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=1 comm=userdel exe=/usr/sbin/userdel subj=unconfined key=perm_mod 
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:30.794:6115) : proctitle=userdel p12_temporaire 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:30.794:6115) : item=0 name=(null) inode=526577 dev=fc:00 mode=file,000 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:30.794:6115) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:30.794:6115) : arch=x86_64 syscall=fchown success=yes exit=0 a0=0x5 a1=0x0 a2=0x0 a3=0x1b6 items=1 ppid=43775 pid=63869 auid=ser uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=1 comm=userdel exe=/usr/sbin/userdel subj=unconfined key=perm_mod 
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:30.794:6116) : proctitle=userdel p12_temporaire 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:30.794:6116) : item=0 name=(null) inode=526577 dev=fc:00 mode=file,000 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:30.794:6116) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:30.794:6116) : arch=x86_64 syscall=fchmod success=yes exit=0 a0=0x5 a1=0644 a2=0x0 a3=0x1b6 items=1 ppid=43775 pid=63869 auid=ser uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=1 comm=userdel exe=/usr/sbin/userdel subj=unconfined key=perm_mod 
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:30.794:6119) : proctitle=userdel p12_temporaire 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:30.794:6119) : item=0 name=(null) inode=525006 dev=fc:00 mode=file,640 ouid=root ogid=shadow rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:30.794:6119) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:30.794:6119) : arch=x86_64 syscall=fchown success=yes exit=0 a0=0x5 a1=0x0 a2=0x2a a3=0x1b6 items=1 ppid=43775 pid=63869 auid=ser uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=1 comm=userdel exe=/usr/sbin/userdel subj=unconfined key=perm_mod 
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:30.794:6120) : proctitle=userdel p12_temporaire 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:30.794:6120) : item=0 name=(null) inode=525006 dev=fc:00 mode=file,640 ouid=root ogid=shadow rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:30.794:6120) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:30.794:6120) : arch=x86_64 syscall=fchmod success=yes exit=0 a0=0x5 a1=0640 a2=0x2a a3=0x1b6 items=1 ppid=43775 pid=63869 auid=ser uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=1 comm=userdel exe=/usr/sbin/userdel subj=unconfined key=perm_mod 
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:30.795:6121) : proctitle=userdel p12_temporaire 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:30.795:6121) : item=0 name=(null) inode=526570 dev=fc:00 mode=file,000 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:30.795:6121) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:30.795:6121) : arch=x86_64 syscall=fchown success=yes exit=0 a0=0x5 a1=0x0 a2=0x2a a3=0x1b6 items=1 ppid=43775 pid=63869 auid=ser uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=1 comm=userdel exe=/usr/sbin/userdel subj=unconfined key=perm_mod 
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:30.795:6122) : proctitle=userdel p12_temporaire 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:30.795:6122) : item=0 name=(null) inode=526570 dev=fc:00 mode=file,000 ouid=root ogid=shadow rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:30.795:6122) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:30.795:6122) : arch=x86_64 syscall=fchmod success=yes exit=0 a0=0x5 a1=0640 a2=0x2a a3=0x1b6 items=1 ppid=43775 pid=63869 auid=ser uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=1 comm=userdel exe=/usr/sbin/userdel subj=unconfined key=perm_mod 
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:30.796:6125) : proctitle=userdel p12_temporaire 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:30.796:6125) : item=0 name=(null) inode=524725 dev=fc:00 mode=file,644 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:30.796:6125) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:30.796:6125) : arch=x86_64 syscall=fchown success=yes exit=0 a0=0x5 a1=0x0 a2=0x0 a3=0x1b6 items=1 ppid=43775 pid=63869 auid=ser uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=1 comm=userdel exe=/usr/sbin/userdel subj=unconfined key=perm_mod 
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:30.796:6126) : proctitle=userdel p12_temporaire 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:30.796:6126) : item=0 name=(null) inode=524725 dev=fc:00 mode=file,644 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:30.796:6126) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:30.796:6126) : arch=x86_64 syscall=fchmod success=yes exit=0 a0=0x5 a1=0644 a2=0x0 a3=0x1b6 items=1 ppid=43775 pid=63869 auid=ser uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=1 comm=userdel exe=/usr/sbin/userdel subj=unconfined key=perm_mod 
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:30.796:6127) : proctitle=userdel p12_temporaire 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:30.796:6127) : item=0 name=(null) inode=526578 dev=fc:00 mode=file,000 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:30.796:6127) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:30.796:6127) : arch=x86_64 syscall=fchown success=yes exit=0 a0=0x5 a1=0x0 a2=0x0 a3=0x1b6 items=1 ppid=43775 pid=63869 auid=ser uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=1 comm=userdel exe=/usr/sbin/userdel subj=unconfined key=perm_mod 
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:30.796:6128) : proctitle=userdel p12_temporaire 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:30.796:6128) : item=0 name=(null) inode=526578 dev=fc:00 mode=file,000 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:30.796:6128) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:30.796:6128) : arch=x86_64 syscall=fchmod success=yes exit=0 a0=0x5 a1=0644 a2=0x0 a3=0x1b6 items=1 ppid=43775 pid=63869 auid=ser uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=1 comm=userdel exe=/usr/sbin/userdel subj=unconfined key=perm_mod 
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:30.797:6131) : proctitle=userdel p12_temporaire 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:30.797:6131) : item=0 name=(null) inode=525010 dev=fc:00 mode=file,644 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:30.797:6131) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:30.797:6131) : arch=x86_64 syscall=fchown success=yes exit=0 a0=0x5 a1=0x0 a2=0x0 a3=0x1b6 items=1 ppid=43775 pid=63869 auid=ser uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=1 comm=userdel exe=/usr/sbin/userdel subj=unconfined key=perm_mod 
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:30.797:6132) : proctitle=userdel p12_temporaire 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:30.797:6132) : item=0 name=(null) inode=525010 dev=fc:00 mode=file,644 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:30.797:6132) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:30.797:6132) : arch=x86_64 syscall=fchmod success=yes exit=0 a0=0x5 a1=0644 a2=0x0 a3=0x1b6 items=1 ppid=43775 pid=63869 auid=ser uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=1 comm=userdel exe=/usr/sbin/userdel subj=unconfined key=perm_mod 
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:30.797:6133) : proctitle=userdel p12_temporaire 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:30.797:6133) : item=0 name=(null) inode=526569 dev=fc:00 mode=file,000 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:30.797:6133) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:30.797:6133) : arch=x86_64 syscall=fchown success=yes exit=0 a0=0x5 a1=0x0 a2=0x0 a3=0x1b6 items=1 ppid=43775 pid=63869 auid=ser uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=1 comm=userdel exe=/usr/sbin/userdel subj=unconfined key=perm_mod 
+----
+node=ssh01 type=PROCTITLE msg=audit(12/17/26 17:46:30.797:6134) : proctitle=userdel p12_temporaire 
+node=ssh01 type=PATH msg=audit(12/17/26 17:46:30.797:6134) : item=0 name=(null) inode=526569 dev=fc:00 mode=file,000 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+node=ssh01 type=CWD msg=audit(12/17/26 17:46:30.797:6134) : cwd=/home/ser/projet12-audit-aide-auditd-lynis 
+node=ssh01 type=SYSCALL msg=audit(12/17/26 17:46:30.797:6134) : arch=x86_64 syscall=fchmod success=yes exit=0 a0=0x5 a1=0644 a2=0x0 a3=0x1b6 items=1 ppid=43775 pid=63869 auid=ser uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts0 ses=1 comm=userdel exe=/usr/sbin/userdel subj=unconfined key=perm_mod 
